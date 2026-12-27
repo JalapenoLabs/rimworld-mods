@@ -87,8 +87,10 @@ mods/<mod-name>/
 └── README.md
 ```
 
-The version folder (`1.6/`) is the RimWorld version target. Future versions (`1.7/` etc.)
-would add parallel folders.
+The version folder (`1.6/`) is the RimWorld version target. The game loads the newest version
+folder at or below its own version, so RimWorld 1.7 loads `1.6/` when there is no `1.7/`. A mod
+that works unchanged on both ships only `1.6/` and lists 1.6 and 1.7 in `supportedVersions`. Add
+a parallel folder (`1.7/`) only when a version needs different content.
 
 ---
 

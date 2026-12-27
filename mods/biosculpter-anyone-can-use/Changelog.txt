@@ -1,0 +1,3 @@
+# Changelog
+
+2026.12.26 - Initial release. Biosculpter pods never biotune, so anyone can use any pod. Pods already biotuned in an existing save are released on load.
