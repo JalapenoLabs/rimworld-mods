@@ -4,6 +4,9 @@
   <!-- Tooltip of the Unassign button. PAWN is the colonist the pod is biotuned to. -->
   <BiosculpterAnyoneCanUse.Desc>Uvolní tuto komoru ({PAWN_labelShort}), aby ji mohl využít kdokoli.</BiosculpterAnyoneCanUse.Desc>
 
+  <!-- Title of the confirmation. -->
+  <BiosculpterAnyoneCanUse.Title>Zrušit přiřazení k bioplastické komoře</BiosculpterAnyoneCanUse.Title>
+
   <!-- Confirmation text. BONUS is the speed bonus being given up, such as "25%". -->
   <BiosculpterAnyoneCanUse.Confirm>Tato komora je biologicky přizpůsobená ({PAWN_labelShort}), díky čemuž jsou cykly o {BONUS} rychlejší.\n\nPo zrušení přiřazení může komoru využít kdokoli, ale příští cyklus poběží normální rychlostí. Komora se pak biologicky přizpůsobí tomu, kdo tento cyklus dokončí.</BiosculpterAnyoneCanUse.Confirm>
 

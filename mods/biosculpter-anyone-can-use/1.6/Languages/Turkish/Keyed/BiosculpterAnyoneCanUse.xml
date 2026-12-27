@@ -4,6 +4,9 @@
   <!-- Tooltip of the Unassign button. PAWN is the colonist the pod is biotuned to. -->
   <BiosculpterAnyoneCanUse.Desc>Herkesin kullanabilmesi için bu kapsülün atamasını kaldırır ({PAWN_labelShort}).</BiosculpterAnyoneCanUse.Desc>
 
+  <!-- Title of the confirmation. -->
+  <BiosculpterAnyoneCanUse.Title>Biyoşekillendirici kapsülün atamasını kaldır</BiosculpterAnyoneCanUse.Title>
+
   <!-- Confirmation text. BONUS is the speed bonus being given up, such as "25%". -->
   <BiosculpterAnyoneCanUse.Confirm>Bu kapsül biyolojik olarak uyumlanmış ({PAWN_labelShort}); bu sayede döngüler {BONUS} daha hızlı.\n\nAtamayı kaldırırsan kapsülü herkes kullanabilir, ancak sonraki döngü normal hızda ilerler. Ardından kapsül, o döngüyü tamamlayan kişiyle uyumlanır.</BiosculpterAnyoneCanUse.Confirm>
 

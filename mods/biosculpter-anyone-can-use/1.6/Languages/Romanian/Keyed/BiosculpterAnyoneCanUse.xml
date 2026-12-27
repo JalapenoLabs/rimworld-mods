@@ -4,6 +4,9 @@
   <!-- Tooltip of the Unassign button. PAWN is the colonist the pod is biotuned to. -->
   <BiosculpterAnyoneCanUse.Desc>Eliberează această capsulă de {PAWN_labelShort}, ca oricine să o poată folosi.</BiosculpterAnyoneCanUse.Desc>
 
+  <!-- Title of the confirmation. -->
+  <BiosculpterAnyoneCanUse.Title>Anulează atribuirea capsulei de biosculptare</BiosculpterAnyoneCanUse.Title>
+
   <!-- Confirmation text. BONUS is the speed bonus being given up, such as "25%". -->
   <BiosculpterAnyoneCanUse.Confirm>Această capsulă este biotunată la {PAWN_labelShort}, ceea ce face ciclurile cu {BONUS} mai rapide.\n\nDacă anulezi atribuirea, oricine poate folosi capsula, dar următorul ciclu va rula la viteză normală. Apoi capsula se va biotuna la cel care termină acel ciclu.</BiosculpterAnyoneCanUse.Confirm>
 

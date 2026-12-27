@@ -4,6 +4,9 @@
   <!-- Tooltip of the Unassign button. PAWN is the colonist the pod is biotuned to. -->
   <BiosculpterAnyoneCanUse.Desc>Uvoľní túto kapsulu ({PAWN_labelShort}), aby ju mohol použiť ktokoľvek.</BiosculpterAnyoneCanUse.Desc>
 
+  <!-- Title of the confirmation. -->
+  <BiosculpterAnyoneCanUse.Title>Zrušiť priradenie k biosochárskej kapsule</BiosculpterAnyoneCanUse.Title>
+
   <!-- Confirmation text. BONUS is the speed bonus being given up, such as "25%". -->
   <BiosculpterAnyoneCanUse.Confirm>Táto kapsula je biologicky prispôsobená ({PAWN_labelShort}), vďaka čomu sú cykly o {BONUS} rýchlejšie.\n\nPo zrušení priradenia môže kapsulu použiť ktokoľvek, ale ďalší cyklus pobeží normálnou rýchlosťou. Kapsula sa potom biologicky prispôsobí tomu, kto tento cyklus dokončí.</BiosculpterAnyoneCanUse.Confirm>
 

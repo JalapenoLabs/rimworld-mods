@@ -74,7 +74,7 @@ public static class CompBiosculpterPod_CompGetGizmosExtra_Patch {
         Find.WindowStack.Add(Dialog_MessageBox.CreateConfirmation(
             text,
             () => pod.SetBiotuned(null),
-            title: "BuildingUnassign".Translate()
+            title: "BiosculpterAnyoneCanUse.Title".Translate()
         ));
     }
 }

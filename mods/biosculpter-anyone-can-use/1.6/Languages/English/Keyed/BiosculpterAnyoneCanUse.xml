@@ -4,6 +4,9 @@
   <!-- Tooltip of the Unassign button. PAWN is the colonist the pod is biotuned to. -->
   <BiosculpterAnyoneCanUse.Desc>Release this pod from {PAWN_labelShort} so anyone can use it.</BiosculpterAnyoneCanUse.Desc>
 
+  <!-- Title of the confirmation. -->
+  <BiosculpterAnyoneCanUse.Title>Unassign from biosculpter pod</BiosculpterAnyoneCanUse.Title>
+
   <!-- Confirmation text. BONUS is the speed bonus being given up, such as "25%". -->
   <BiosculpterAnyoneCanUse.Confirm>This pod is biotuned to {PAWN_labelShort}, which makes cycles {BONUS} faster.\n\nUnassigning it lets anyone use the pod, but the next cycle runs at normal speed. The pod then biotunes to whoever finishes that cycle.</BiosculpterAnyoneCanUse.Confirm>
 

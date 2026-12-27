@@ -4,6 +4,9 @@
   <!-- Tooltip of the Unassign button. PAWN is the colonist the pod is biotuned to. -->
   <BiosculpterAnyoneCanUse.Desc>Zwalnia tę kapsułę ({PAWN_labelShort}), aby każdy mógł z niej korzystać.</BiosculpterAnyoneCanUse.Desc>
 
+  <!-- Title of the confirmation. -->
+  <BiosculpterAnyoneCanUse.Title>Anuluj przydział do kapsuły biorzeźbiarskiej</BiosculpterAnyoneCanUse.Title>
+
   <!-- Confirmation text. BONUS is the speed bonus being given up, such as "25%". -->
   <BiosculpterAnyoneCanUse.Confirm>Ta kapsuła jest dostrojona biologicznie ({PAWN_labelShort}), dzięki czemu cykle są o {BONUS} szybsze.\n\nPo anulowaniu przydziału każdy może korzystać z kapsuły, ale następny cykl przebiegnie z normalną prędkością. Potem kapsuła dostroi się do osoby, która ukończy ten cykl.</BiosculpterAnyoneCanUse.Confirm>
 

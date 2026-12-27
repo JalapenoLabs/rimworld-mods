@@ -4,6 +4,9 @@
   <!-- Tooltip of the Unassign button. PAWN is the colonist the pod is biotuned to. -->
   <BiosculpterAnyoneCanUse.Desc>Gibt diese Kapsel von {PAWN_labelShort} frei, sodass jeder sie benutzen kann.</BiosculpterAnyoneCanUse.Desc>
 
+  <!-- Title of the confirmation. -->
+  <BiosculpterAnyoneCanUse.Title>Zuweisung zur Bioformerkapsel aufheben</BiosculpterAnyoneCanUse.Title>
+
   <!-- Confirmation text. BONUS is the speed bonus being given up, such as "25%". -->
   <BiosculpterAnyoneCanUse.Confirm>Diese Kapsel ist biologisch auf {PAWN_labelShort} abgestimmt, wodurch Zyklen {BONUS} schneller ablaufen.\n\nWenn du die Zuweisung aufhebst, kann jeder die Kapsel benutzen, aber der nächste Zyklus läuft mit normaler Geschwindigkeit. Danach stimmt sich die Kapsel auf die Person ab, die diesen Zyklus abschließt.</BiosculpterAnyoneCanUse.Confirm>
 

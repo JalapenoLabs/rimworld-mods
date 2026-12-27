@@ -4,6 +4,9 @@
   <!-- Tooltip of the Unassign button. PAWN is the colonist the pod is biotuned to. -->
   <BiosculpterAnyoneCanUse.Desc>Vabasta see kapsel ({PAWN_labelShort}), et igaüks saaks seda kasutada.</BiosculpterAnyoneCanUse.Desc>
 
+  <!-- Title of the confirmation. -->
+  <BiosculpterAnyoneCanUse.Title>Tühista bioskulptori kapsli määrang</BiosculpterAnyoneCanUse.Title>
+
   <!-- Confirmation text. BONUS is the speed bonus being given up, such as "25%". -->
   <BiosculpterAnyoneCanUse.Confirm>See kapsel on bioloogiliselt häälestatud ({PAWN_labelShort}), mistõttu on tsüklid {BONUS} kiiremad.\n\nMäärangu tühistamisel saab kapslit kasutada igaüks, kuid järgmine tsükkel kulgeb tavakiirusel. Seejärel häälestub kapsel sellele, kes tsükli lõpetab.</BiosculpterAnyoneCanUse.Confirm>
 

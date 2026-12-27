@@ -4,6 +4,9 @@
   <!-- Tooltip of the Unassign button. PAWN is the colonist the pod is biotuned to. -->
   <BiosculpterAnyoneCanUse.Desc>이 생체 재구축기에서 {PAWN_labelShort}의 할당을 취소하여 누구나 사용할 수 있게 합니다.</BiosculpterAnyoneCanUse.Desc>
 
+  <!-- Title of the confirmation. -->
+  <BiosculpterAnyoneCanUse.Title>생체 재구축기 할당 취소</BiosculpterAnyoneCanUse.Title>
+
   <!-- Confirmation text. BONUS is the speed bonus being given up, such as "25%". -->
   <BiosculpterAnyoneCanUse.Confirm>이 생체 재구축기는 {PAWN_labelShort}에게 맞춤 조정되어 주기가 {BONUS} 더 빠릅니다.\n\n할당을 취소하면 누구나 사용할 수 있지만, 다음 주기는 보통 속도로 진행됩니다. 그 후에는 해당 주기를 완료한 사람에게 맞춤 조정됩니다.</BiosculpterAnyoneCanUse.Confirm>
 

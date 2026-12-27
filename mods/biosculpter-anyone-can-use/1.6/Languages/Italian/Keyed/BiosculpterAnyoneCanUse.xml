@@ -4,6 +4,9 @@
   <!-- Tooltip of the Unassign button. PAWN is the colonist the pod is biotuned to. -->
   <BiosculpterAnyoneCanUse.Desc>Libera questa capsula da {PAWN_labelShort}, così chiunque può usarla.</BiosculpterAnyoneCanUse.Desc>
 
+  <!-- Title of the confirmation. -->
+  <BiosculpterAnyoneCanUse.Title>Rimuovi dalla capsula bioscultore</BiosculpterAnyoneCanUse.Title>
+
   <!-- Confirmation text. BONUS is the speed bonus being given up, such as "25%". -->
   <BiosculpterAnyoneCanUse.Confirm>Questa capsula è biosintonizzata su {PAWN_labelShort}, il che rende i cicli più veloci del {BONUS}.\n\nSe rimuovi l'assegnazione, chiunque può usare la capsula, ma il prossimo ciclo procederà a velocità normale. Poi la capsula si biosintonizzerà su chi completa quel ciclo.</BiosculpterAnyoneCanUse.Confirm>
 

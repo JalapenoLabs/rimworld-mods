@@ -4,6 +4,9 @@
   <!-- Tooltip of the Unassign button. PAWN is the colonist the pod is biotuned to. -->
   <BiosculpterAnyoneCanUse.Desc>Αποδεσμεύει αυτόν τον θάλαμο ({PAWN_labelShort}), ώστε να μπορεί να τον χρησιμοποιήσει οποιοσδήποτε.</BiosculpterAnyoneCanUse.Desc>
 
+  <!-- Title of the confirmation. -->
+  <BiosculpterAnyoneCanUse.Title>Κατάργηση ανάθεσης από τον θάλαμο βιογλυπτικής</BiosculpterAnyoneCanUse.Title>
+
   <!-- Confirmation text. BONUS is the speed bonus being given up, such as "25%". -->
   <BiosculpterAnyoneCanUse.Confirm>Αυτός ο θάλαμος είναι βιοσυντονισμένος ({PAWN_labelShort}), κάτι που κάνει τους κύκλους {BONUS} ταχύτερους.\n\nΑν καταργήσετε την ανάθεση, οποιοσδήποτε θα μπορεί να χρησιμοποιήσει τον θάλαμο, αλλά ο επόμενος κύκλος θα τρέξει με κανονική ταχύτητα. Έπειτα ο θάλαμος θα βιοσυντονιστεί με όποιον ολοκληρώσει αυτόν τον κύκλο.</BiosculpterAnyoneCanUse.Confirm>
 

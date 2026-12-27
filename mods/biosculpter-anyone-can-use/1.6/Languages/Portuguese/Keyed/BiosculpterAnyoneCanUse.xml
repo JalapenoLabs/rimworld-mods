@@ -4,6 +4,9 @@
   <!-- Tooltip of the Unassign button. PAWN is the colonist the pod is biotuned to. -->
   <BiosculpterAnyoneCanUse.Desc>Liberta esta cápsula de {PAWN_labelShort} para que qualquer pessoa a possa usar.</BiosculpterAnyoneCanUse.Desc>
 
+  <!-- Title of the confirmation. -->
+  <BiosculpterAnyoneCanUse.Title>Retirar atribuição da cápsula de bioescultura</BiosculpterAnyoneCanUse.Title>
+
   <!-- Confirmation text. BONUS is the speed bonus being given up, such as "25%". -->
   <BiosculpterAnyoneCanUse.Confirm>Esta cápsula está biossintonizada com {PAWN_labelShort}, o que torna os ciclos {BONUS} mais rápidos.\n\nSe retirares a atribuição, qualquer pessoa pode usar a cápsula, mas o próximo ciclo decorre à velocidade normal. Depois, a cápsula biossintoniza-se com quem terminar esse ciclo.</BiosculpterAnyoneCanUse.Confirm>
 

@@ -4,6 +4,9 @@
   <!-- Tooltip of the Unassign button. PAWN is the colonist the pod is biotuned to. -->
   <BiosculpterAnyoneCanUse.Desc>Felszabadítja ezt a gépet ({PAWN_labelShort}), hogy bárki használhassa.</BiosculpterAnyoneCanUse.Desc>
 
+  <!-- Title of the confirmation. -->
+  <BiosculpterAnyoneCanUse.Title>Testátalakító gép hozzárendelésének törlése</BiosculpterAnyoneCanUse.Title>
+
   <!-- Confirmation text. BONUS is the speed bonus being given up, such as "25%". -->
   <BiosculpterAnyoneCanUse.Confirm>Ez a gép biohangolva van ({PAWN_labelShort}), ezért a ciklusok {BONUS}-kal gyorsabbak.\n\nA hozzárendelés törlése után bárki használhatja a gépet, de a következő ciklus normál sebességgel fut. Ezután a gép ahhoz biohangolódik, aki azt a ciklust befejezi.</BiosculpterAnyoneCanUse.Confirm>
 

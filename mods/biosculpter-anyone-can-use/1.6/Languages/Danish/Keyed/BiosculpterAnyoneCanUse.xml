@@ -4,6 +4,9 @@
   <!-- Tooltip of the Unassign button. PAWN is the colonist the pod is biotuned to. -->
   <BiosculpterAnyoneCanUse.Desc>Frigør kapslen fra {PAWN_labelShort}, så alle kan bruge den.</BiosculpterAnyoneCanUse.Desc>
 
+  <!-- Title of the confirmation. -->
+  <BiosculpterAnyoneCanUse.Title>Fjern tildeling fra biosculpterkapslen</BiosculpterAnyoneCanUse.Title>
+
   <!-- Confirmation text. BONUS is the speed bonus being given up, such as "25%". -->
   <BiosculpterAnyoneCanUse.Confirm>Kapslen er biotunet til {PAWN_labelShort}, hvilket gør cyklusser {BONUS} hurtigere.\n\nHvis du fjerner tildelingen, kan alle bruge kapslen, men den næste cyklus kører med normal hastighed. Derefter biotuner kapslen sig til den, der fuldfører cyklussen.</BiosculpterAnyoneCanUse.Confirm>
 

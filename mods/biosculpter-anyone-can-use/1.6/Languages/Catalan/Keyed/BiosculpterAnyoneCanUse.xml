@@ -4,6 +4,9 @@
   <!-- Tooltip of the Unassign button. PAWN is the colonist the pod is biotuned to. -->
   <BiosculpterAnyoneCanUse.Desc>Allibera aquesta càpsula de {PAWN_labelShort} perquè qualsevol la pugui fer servir.</BiosculpterAnyoneCanUse.Desc>
 
+  <!-- Title of the confirmation. -->
+  <BiosculpterAnyoneCanUse.Title>Treu l’assignació de la càpsula bioescultora</BiosculpterAnyoneCanUse.Title>
+
   <!-- Confirmation text. BONUS is the speed bonus being given up, such as "25%". -->
   <BiosculpterAnyoneCanUse.Confirm>Aquesta càpsula està biocalibrada per a {PAWN_labelShort}, i això fa que els cicles vagin un {BONUS} més de pressa.\n\nSi en treus l’assignació, qualsevol podrà fer servir la càpsula, però el cicle següent anirà a velocitat normal. Després, la càpsula es biocalibrarà per a qui acabi aquell cicle.</BiosculpterAnyoneCanUse.Confirm>
 

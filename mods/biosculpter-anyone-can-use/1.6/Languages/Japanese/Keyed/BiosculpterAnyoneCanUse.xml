@@ -4,6 +4,9 @@
   <!-- Tooltip of the Unassign button. PAWN is the colonist the pod is biotuned to. -->
   <BiosculpterAnyoneCanUse.Desc>このポッドの{PAWN_labelShort}への割り当てを解除し,誰でも使用できるようにします.</BiosculpterAnyoneCanUse.Desc>
 
+  <!-- Title of the confirmation. -->
+  <BiosculpterAnyoneCanUse.Title>生体改造ポッドの割り当て解除</BiosculpterAnyoneCanUse.Title>
+
   <!-- Confirmation text. BONUS is the speed bonus being given up, such as "25%". -->
   <BiosculpterAnyoneCanUse.Confirm>このポッドは{PAWN_labelShort}に合わせて生体調整されており,サイクルが{BONUS}速くなっています.\n\n解除すると誰でも使用できるようになりますが,次のサイクルは通常の速度になります.その後,ポッドはそのサイクルを完了した人に合わせて生体調整されます.</BiosculpterAnyoneCanUse.Confirm>
 
