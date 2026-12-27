@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Tooltip of the Unassign button. PAWN is the colonist the pod is biotuned to. -->
+  <BiosculpterAnyoneCanUse.Desc>Vapauta tämä kapseli ({PAWN_labelShort}), jotta kuka tahansa voi käyttää sitä.</BiosculpterAnyoneCanUse.Desc>
+
+  <!-- Confirmation text. BONUS is the speed bonus being given up, such as "25%". -->
+  <BiosculpterAnyoneCanUse.Confirm>Tämä kapseli on biovirittynyt ({PAWN_labelShort}), minkä ansiosta syklit ovat {BONUS} nopeampia.\n\nKun asetus poistetaan, kuka tahansa voi käyttää kapselia, mutta seuraava sykli etenee normaalilla nopeudella. Sen jälkeen kapseli biovirittyy sille, joka saa syklin valmiiksi.</BiosculpterAnyoneCanUse.Confirm>
+
+  <!-- Added to the confirmation when the pod's automatic age reversal is on. -->
+  <BiosculpterAnyoneCanUse.AgeReversal>Myös automaattinen nuorennus ({PAWN_labelShort}) kytkeytyy pois.</BiosculpterAnyoneCanUse.AgeReversal>
+
+</LanguageData>

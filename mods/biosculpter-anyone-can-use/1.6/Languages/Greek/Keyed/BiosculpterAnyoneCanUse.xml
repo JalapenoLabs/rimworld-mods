@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Tooltip of the Unassign button. PAWN is the colonist the pod is biotuned to. -->
+  <BiosculpterAnyoneCanUse.Desc>Αποδεσμεύει αυτόν τον θάλαμο ({PAWN_labelShort}), ώστε να μπορεί να τον χρησιμοποιήσει οποιοσδήποτε.</BiosculpterAnyoneCanUse.Desc>
+
+  <!-- Confirmation text. BONUS is the speed bonus being given up, such as "25%". -->
+  <BiosculpterAnyoneCanUse.Confirm>Αυτός ο θάλαμος είναι βιοσυντονισμένος ({PAWN_labelShort}), κάτι που κάνει τους κύκλους {BONUS} ταχύτερους.\n\nΑν καταργήσετε την ανάθεση, οποιοσδήποτε θα μπορεί να χρησιμοποιήσει τον θάλαμο, αλλά ο επόμενος κύκλος θα τρέξει με κανονική ταχύτητα. Έπειτα ο θάλαμος θα βιοσυντονιστεί με όποιον ολοκληρώσει αυτόν τον κύκλο.</BiosculpterAnyoneCanUse.Confirm>
+
+  <!-- Added to the confirmation when the pod's automatic age reversal is on. -->
+  <BiosculpterAnyoneCanUse.AgeReversal>Θα απενεργοποιηθεί και η αυτόματη αναστροφή ηλικίας ({PAWN_labelShort}).</BiosculpterAnyoneCanUse.AgeReversal>
+
+</LanguageData>

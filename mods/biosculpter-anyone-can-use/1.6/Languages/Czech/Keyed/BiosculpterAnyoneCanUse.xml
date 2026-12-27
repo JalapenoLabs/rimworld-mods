@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Tooltip of the Unassign button. PAWN is the colonist the pod is biotuned to. -->
+  <BiosculpterAnyoneCanUse.Desc>Uvolní tuto komoru ({PAWN_labelShort}), aby ji mohl využít kdokoli.</BiosculpterAnyoneCanUse.Desc>
+
+  <!-- Confirmation text. BONUS is the speed bonus being given up, such as "25%". -->
+  <BiosculpterAnyoneCanUse.Confirm>Tato komora je biologicky přizpůsobená ({PAWN_labelShort}), díky čemuž jsou cykly o {BONUS} rychlejší.\n\nPo zrušení přiřazení může komoru využít kdokoli, ale příští cyklus poběží normální rychlostí. Komora se pak biologicky přizpůsobí tomu, kdo tento cyklus dokončí.</BiosculpterAnyoneCanUse.Confirm>
+
+  <!-- Added to the confirmation when the pod's automatic age reversal is on. -->
+  <BiosculpterAnyoneCanUse.AgeReversal>Vypne se také automatické omlazování ({PAWN_labelShort}).</BiosculpterAnyoneCanUse.AgeReversal>
+
+</LanguageData>

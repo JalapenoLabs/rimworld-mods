@@ -30,13 +30,13 @@
 
   <packageId>jalapenolabs.rimworld.biosculpteranyonecanuse</packageId>
   <url>https://github.com/JalapenoLabs/rimworld-mods</url>
-  <description>Biosculpter pods no longer lock themselves to one person.
+  <description>Adds an "Unassign" button to biosculpter pods, so anyone can use a pod that is locked to someone else.
 
-In the base game, a pod "biotunes" to whoever finishes a cycle in it, and nobody else can use it for 80 days. With this mod, pods never biotune. When one colonist climbs out, anyone else can climb in.
+In the base game, a pod "biotunes" to whoever finishes a cycle in it. Their cycles run 25% faster, but nobody else can use the pod for 80 days. Select a biotuned pod and click Unassign to release it right away.
 
-Works on existing saves: pods that are already biotuned are released when you load the game. Safe to add or remove mid-save.
+A confirmation shows what you give up: the next cycle runs at normal speed, and the pod then biotunes to whoever finishes it. Pods you leave alone work exactly as in the base game and keep their bonus.
 
-Two perks belong to biotuning, so they go away with it: the 25% faster cycles for the biotuned pawn, and the automatic age reversal toggle. Age reversal itself still works, you just start it yourself.
+Works on existing saves. Safe to add or remove mid-save. Translated into every language RimWorld supports.
 
 Requires Harmony and the Ideology DLC.</description>
 </ModMetaData>

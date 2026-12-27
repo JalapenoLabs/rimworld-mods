@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Tooltip of the Unassign button. PAWN is the colonist the pod is biotuned to. -->
+  <BiosculpterAnyoneCanUse.Desc>解除此塑體艙與{PAWN_labelShort}的生物配對，讓任何人都可以使用。</BiosculpterAnyoneCanUse.Desc>
+
+  <!-- Confirmation text. BONUS is the speed bonus being given up, such as "25%". -->
+  <BiosculpterAnyoneCanUse.Confirm>此塑體艙已與{PAWN_labelShort}進行生物配對，療程加快{BONUS}。\n\n解除後，任何人都可以使用此塑體艙，但下一次療程將以正常速度進行。之後，塑體艙會與完成該療程的人進行生物配對。</BiosculpterAnyoneCanUse.Confirm>
+
+  <!-- Added to the confirmation when the pod's automatic age reversal is on. -->
+  <BiosculpterAnyoneCanUse.AgeReversal>{PAWN_labelShort}的自動逆齡也會關閉。</BiosculpterAnyoneCanUse.AgeReversal>
+
+</LanguageData>

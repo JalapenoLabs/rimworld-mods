@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Tooltip of the Unassign button. PAWN is the colonist the pod is biotuned to. -->
+  <BiosculpterAnyoneCanUse.Desc>Libère cette capsule de {PAWN_labelShort} pour que n'importe qui puisse l'utiliser.</BiosculpterAnyoneCanUse.Desc>
+
+  <!-- Confirmation text. BONUS is the speed bonus being given up, such as "25%". -->
+  <BiosculpterAnyoneCanUse.Confirm>Cette capsule est bioajustée à {PAWN_labelShort}, ce qui rend les cycles {BONUS} plus rapides.\n\nSi vous la libérez, n'importe qui pourra l'utiliser, mais le prochain cycle se déroulera à vitesse normale. La capsule se bioajustera ensuite à la personne qui terminera ce cycle.</BiosculpterAnyoneCanUse.Confirm>
+
+  <!-- Added to the confirmation when the pod's automatic age reversal is on. -->
+  <BiosculpterAnyoneCanUse.AgeReversal>Le rajeunissement automatique pour {PAWN_labelShort} sera aussi désactivé.</BiosculpterAnyoneCanUse.AgeReversal>
+
+</LanguageData>

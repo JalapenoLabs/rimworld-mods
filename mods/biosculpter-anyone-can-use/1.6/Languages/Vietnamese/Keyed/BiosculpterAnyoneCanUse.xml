@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Tooltip of the Unassign button. PAWN is the colonist the pod is biotuned to. -->
+  <BiosculpterAnyoneCanUse.Desc>Bỏ chỉ định {PAWN_labelShort} khỏi kén này để bất kỳ ai cũng có thể dùng.</BiosculpterAnyoneCanUse.Desc>
+
+  <!-- Confirmation text. BONUS is the speed bonus being given up, such as "25%". -->
+  <BiosculpterAnyoneCanUse.Confirm>Kén này được điều chỉnh sinh học cho {PAWN_labelShort}, giúp các chu kỳ nhanh hơn {BONUS}.\n\nKhi bỏ chỉ định, bất kỳ ai cũng có thể dùng kén, nhưng chu kỳ tiếp theo sẽ chạy ở tốc độ bình thường. Sau đó, kén sẽ điều chỉnh sinh học cho người hoàn thành chu kỳ đó.</BiosculpterAnyoneCanUse.Confirm>
+
+  <!-- Added to the confirmation when the pod's automatic age reversal is on. -->
+  <BiosculpterAnyoneCanUse.AgeReversal>Tính năng tự động đảo ngược độ tuổi cho {PAWN_labelShort} cũng sẽ tắt.</BiosculpterAnyoneCanUse.AgeReversal>
+
+</LanguageData>

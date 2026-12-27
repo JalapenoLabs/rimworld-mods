@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Tooltip of the Unassign button. PAWN is the colonist the pod is biotuned to. -->
+  <BiosculpterAnyoneCanUse.Desc>このポッドの{PAWN_labelShort}への割り当てを解除し,誰でも使用できるようにします.</BiosculpterAnyoneCanUse.Desc>
+
+  <!-- Confirmation text. BONUS is the speed bonus being given up, such as "25%". -->
+  <BiosculpterAnyoneCanUse.Confirm>このポッドは{PAWN_labelShort}に合わせて生体調整されており,サイクルが{BONUS}速くなっています.\n\n解除すると誰でも使用できるようになりますが,次のサイクルは通常の速度になります.その後,ポッドはそのサイクルを完了した人に合わせて生体調整されます.</BiosculpterAnyoneCanUse.Confirm>
+
+  <!-- Added to the confirmation when the pod's automatic age reversal is on. -->
+  <BiosculpterAnyoneCanUse.AgeReversal>{PAWN_labelShort}の自動年齢反転もオフになります.</BiosculpterAnyoneCanUse.AgeReversal>
+
+</LanguageData>

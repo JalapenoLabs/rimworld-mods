@@ -1,34 +1,32 @@
 # Biosculpter Pod - Anyone Can Use
 
-A RimWorld mod that stops biosculpter pods from locking themselves to one person.
+A RimWorld mod that adds an **Unassign** button to biosculpter pods, so anyone
+can use a pod that is locked to someone else.
 
-In the base game, a pod "biotunes" to whoever finishes a cycle in it, and nobody
-else can use it for 80 days. With this mod, pods never biotune.
+In the base game, a pod "biotunes" to whoever finishes a cycle in it. Their
+cycles run 25% faster, but nobody else can use the pod for 80 days. Unassigning
+releases the pod right away. Pods you leave alone keep their owner and bonus.
 
 Requires **Harmony** and the **Ideology** DLC. Supports RimWorld 1.6 and 1.7.
-Safe to add or remove mid-save: pods that are already biotuned are released when
-the save loads.
+Safe to add or remove mid-save.
 
 ## How it works
 
-Every change of a pod's owner goes through one method,
-`CompBiosculpterPod.SetBiotuned`. A Harmony prefix clears its argument, which
-covers both ways a pod gets an owner:
+One Harmony postfix on `CompBiosculpterPod.CompGetGizmosExtra` adds the button
+when the pod is biotuned. It opens a confirmation that states the speed bonus
+being given up, read from the pod's def so it stays right when another mod
+changes it. Confirming calls vanilla's own `SetBiotuned(null)`, the same call the
+game makes when biotuning expires.
 
-- **A cycle finishes.** Vanilla tunes the pod to its occupant; now it stays untuned.
-- **A save loads.** Vanilla re-applies each pod's saved owner through the same
-  method, so pods tuned before the mod was added are released.
+- **While someone is inside**, the button is disabled. The pod biotunes to its
+  occupant again when the cycle ends, so unassigning would only slow it down.
+- **Automatic age reversal** belongs to the biotuned pawn, so vanilla turns it off
+  too. The confirmation says so when it is on.
+- **The next cycle biotunes the pod again**, to whoever finishes it, as in the
+  base game.
 
-A second patch removes "(and biotuning)" from the inspect pane of a running pod, in
-every language. The building's description also drops biotuning: an XML patch
-replaces the English text, and `1.6/Languages/` replaces Ideology's translation in
-the other 28 languages RimWorld supports.
-
-### What goes away with biotuning
-
-- The 25% faster cycles for the biotuned pawn.
-- The automatic age reversal toggle, which vanilla only offers for the biotuned
-  pawn. Age reversal cycles can still be started by hand.
+The button's label and icon are vanilla's own. The other text is in
+`1.6/Languages/`, for all 29 languages RimWorld supports.
 
 ## Building
 

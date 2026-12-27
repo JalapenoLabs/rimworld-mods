@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Tooltip of the Unassign button. PAWN is the colonist the pod is biotuned to. -->
+  <BiosculpterAnyoneCanUse.Desc>Release this pod from {PAWN_labelShort} so anyone can use it.</BiosculpterAnyoneCanUse.Desc>
+
+  <!-- Confirmation text. BONUS is the speed bonus being given up, such as "25%". -->
+  <BiosculpterAnyoneCanUse.Confirm>This pod is biotuned to {PAWN_labelShort}, which makes cycles {BONUS} faster.\n\nUnassigning it lets anyone use the pod, but the next cycle runs at normal speed. The pod then biotunes to whoever finishes that cycle.</BiosculpterAnyoneCanUse.Confirm>
+
+  <!-- Added to the confirmation when the pod's automatic age reversal is on. -->
+  <BiosculpterAnyoneCanUse.AgeReversal>Automatic age reversal for {PAWN_labelShort} will also turn off.</BiosculpterAnyoneCanUse.AgeReversal>
+
+</LanguageData>
