@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 
 <Patch>
-  <!-- The vanilla description explains biotuning, which this mod removes. -->
+  <!-- The vanilla description explains biotuning, which this mod removes. This is the English text; every other
+       language replaces Ideology's own translation through Languages/. -->
   <Operation Class="PatchOperationReplace">
     <xpath>Defs/ThingDef[defName="BiosculpterPod"]/description</xpath>
     <value>

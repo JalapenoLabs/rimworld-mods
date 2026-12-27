@@ -19,8 +19,10 @@ covers both ways a pod gets an owner:
 - **A save loads.** Vanilla re-applies each pod's saved owner through the same
   method, so pods tuned before the mod was added are released.
 
-A second patch removes "(and biotuning)" from the inspect pane of a running pod,
-and an XML patch drops biotuning from the building's English description.
+A second patch removes "(and biotuning)" from the inspect pane of a running pod, in
+every language. The building's description also drops biotuning: an XML patch
+replaces the English text, and `1.6/Languages/` replaces Ideology's translation in
+the other 28 languages RimWorld supports.
 
 ### What goes away with biotuning
 
