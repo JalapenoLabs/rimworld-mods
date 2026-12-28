@@ -146,9 +146,10 @@ mod's own repo) or `../../binaries/0Harmony.dll` (the shared copy at the monorep
 
 ### `callable-build-mod.yml`
 Reusable (`workflow_call`) workflow. Accepts `mod` and `version` inputs. Runs:
-1. Checkout with submodules
+1. Checkout, then `.github/scripts/fetch-submodules.sh` for `RimworldForCICD` and the mod itself when it is a
+   submodule. The script limits each download to 3 minutes and tries 3 times, because GitHub fetches sometimes stall
 2. Setup .NET 9 and Go
-3. `mage build <mod>` via `magefile/mage-action@v4`
+3. `mage build <mod>`, run as `go run github.com/magefile/mage` so CI uses the version pinned in `go.mod`
 4. Install `xmllint` and validate all `.xml` files under `<version>/` and `About/`
 5. Print a coloured pass/fail summary; exit non-zero if any step failed
 

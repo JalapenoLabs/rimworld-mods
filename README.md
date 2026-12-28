@@ -25,11 +25,11 @@ the root so individual mod repos stay lean.
 | [Git](https://git-scm.com/) | Any | Submodule support |
 | [.NET SDK](https://dotnet.microsoft.com/download) | 9.0+ | Compiling mod assemblies |
 | [Go](https://go.dev/) | 1.23+ | Running Mage |
-| [Mage](https://magefile.org/) | Latest | Build task runner |
+| [Mage](https://magefile.org/) | Pinned in `go.mod` | Build task runner |
 
-Install Mage:
+Install Mage from the repo root, so Go picks the version pinned in `go.mod`:
 ```shell
-go install github.com/magefile/mage@latest
+go install github.com/magefile/mage
 ```
 
 ---

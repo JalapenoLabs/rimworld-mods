@@ -50,13 +50,14 @@ jobs:
       ZIP_NAME: ${{ inputs.mod }}-${{ inputs.version }}.zip
 
     steps:
-      # Full recursive checkout is required so the mod files and RimworldForCICD
-      # submodule are both present for the build and packaging steps.
-      - name: Checkout (with submodules)
+      - name: Checkout
         uses: actions/checkout@v4
         with:
           ssh-key: ${{ secrets.SSH_PRIVATE_KEY }}
-          submodules: recursive
+
+      # Packaging copies the committed mod files, so it needs only the mod itself.
+      - name: Fetch the mod if it is a submodule
+        run: bash .github/scripts/fetch-submodules.sh "$MOD_DIR"
 
       # Catch bad inputs early before any file work begins.
       # Fails with a descriptive error if the mod directory or version folder

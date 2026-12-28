@@ -45,18 +45,24 @@ jobs:
       #        Setup Phase        #
       # ######################### #
 
-      - name: Checkout (with submodules)
+      - name: Checkout
         id: checkout
         continue-on-error: true
         uses: actions/checkout@v4
         with:
           ssh-key: ${{ secrets.SSH_PRIVATE_KEY }}
-          submodules: recursive
+
+      # RimworldForCICD holds the game assemblies every mod compiles against.
+      - name: Fetch submodules
+        id: submodules
+        continue-on-error: true
+        if: steps.checkout.outcome == 'success'
+        run: bash .github/scripts/fetch-submodules.sh RimworldForCICD "mods/${{ inputs.mod }}"
 
       - name: Setup .NET
         id: setup_dotnet
         continue-on-error: true
-        if: steps.checkout.outcome == 'success'
+        if: steps.submodules.outcome == 'success'
         uses: actions/setup-dotnet@v4
         with:
           dotnet-version: '9.0.x'
@@ -64,7 +70,7 @@ jobs:
       - name: Setup Go
         id: setup_go
         continue-on-error: true
-        if: steps.checkout.outcome == 'success'
+        if: steps.submodules.outcome == 'success'
         uses: actions/setup-go@v5
         with:
           go-version-file: go.mod
@@ -73,14 +79,13 @@ jobs:
       #        Build Phase        #
       # ######################### #
 
+      # Runs the Mage version pinned in go.mod. The Mage action looks its version up
+      # online in every job, and that lookup fails whenever GitHub throttles it.
       - name: Build ${{ inputs.mod }}
         id: build
         continue-on-error: true
         if: steps.setup_go.outcome == 'success' && steps.setup_dotnet.outcome == 'success'
-        uses: magefile/mage-action@v4
-        with:
-          version: latest
-          args: build ${{ inputs.mod }}
+        run: go run github.com/magefile/mage build "${{ inputs.mod }}"
 
       # ######################### #
       #      Validation Phase     #
@@ -89,13 +94,13 @@ jobs:
       - name: Validate mod structure
         id: validate_structure
         continue-on-error: true
-        if: steps.checkout.outcome == 'success'
+        if: steps.submodules.outcome == 'success'
         run: bash .github/scripts/validate-mod.sh ${{ inputs.mod }}
 
       - name: Install xmllint
         id: install_xmllint
         continue-on-error: true
-        if: steps.checkout.outcome == 'success'
+        if: steps.submodules.outcome == 'success'
         run: sudo apt-get install -y libxml2-utils
 
       # Recursively validate every .xml file under the version folder and About/.
@@ -142,6 +147,7 @@ jobs:
           echo -e "${BOLD}${{ inputs.mod }} @ ${{ inputs.version }}${NC}"
           echo "────────────────────────────────"
           report "Checkout"           "${{ steps.checkout.outcome }}"
+          report "Fetch submodules"   "${{ steps.submodules.outcome }}"
           report "Setup .NET"         "${{ steps.setup_dotnet.outcome }}"
           report "Setup Go"           "${{ steps.setup_go.outcome }}"
           report "Build"              "${{ steps.build.outcome }}"
