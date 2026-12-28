@@ -8,6 +8,7 @@
 #   Required files  — mod.csproj, README.md, Changelog.txt, LICENSE,
 #                     About/About.xml, About/Manifest.xml, About/ModIcon.png,
 #                     About/preview.png (case-insensitive)
+#   Metadata        — About/About.xml has a <modVersion>
 #   Consistency     — .editorconfig matches root, .gitignore matches template
 #
 # Exit codes: 0 = all checks passed, 1 = one or more checks failed.
@@ -95,6 +96,15 @@ require_file      "About/About.xml"
 require_file      "About/Manifest.xml"
 # require_file      "About/ModIcon.png"
 require_file_icase "About" "preview.png" "About/preview.png"
+
+echo ""
+echo "── Metadata ────────────────────────────────────────────────────────────────"
+# release.yml stamps the release date into this element, so it has to exist.
+if grep -qE '<modVersion>[^<]+</modVersion>' "$MOD_DIR/About/About.xml" 2>/dev/null; then
+  pass "About/About.xml has a modVersion"
+else
+  fail "About/About.xml has a modVersion  →  add <modVersion>YYYY.M.D</modVersion>"
+fi
 
 echo ""
 echo "── Consistency checks ──────────────────────────────────────────────────────"

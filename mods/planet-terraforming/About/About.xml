@@ -2,6 +2,7 @@
 <ModMetaData>
   <name>Terraformation</name>
   <author>JalapenoLabs</author>
+  <modVersion>2026.11.11</modVersion>
   <packageId>jalapenolabs.rimworld.terraformation</packageId>
   <supportedVersions>
     <li>1.6</li>

@@ -92,6 +92,9 @@ jobs:
           cp -r "$MOD_DIR/About"       "$RELEASE_DIR/"
           cp -r "$VERSION_DIR"         "$RELEASE_DIR/"
 
+          # The C# source sits inside the version folder, but is never distributed.
+          rm -rf "$RELEASE_DIR/${{ inputs.version }}/Source"
+
           # Optional — copy only if present in this mod
           [ -d "$MOD_DIR/Textures" ]       && cp -r "$MOD_DIR/Textures"      "$RELEASE_DIR/"
           [ -f "$MOD_DIR/README.md" ]      && cp    "$MOD_DIR/README.md"     "$RELEASE_DIR/"

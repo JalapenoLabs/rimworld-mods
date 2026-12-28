@@ -168,7 +168,8 @@ is picked up with no workflow edit once its `mod.csproj` exists.
 `workflow_dispatch` only. Inputs: `mod`, `version`. Two jobs:
 1. **build** — calls `callable-build-mod.yml`; must pass before packaging proceeds
 2. **package** — assembles a `release/` folder with only distributable files (`About/`,
-   version folder, `Textures/`, `README.md`), zips it, uploads as a workflow artifact
+   version folder without `Source/`, `Textures/`, `README.md`, `Changelog.txt`), zips it, uploads
+   as a workflow artifact
 
 Only files explicitly copied in the "Assemble release folder" step end up in the zip.
 
@@ -268,8 +269,8 @@ The 29 language folder names are exact RimWorld identifiers (e.g. `ChineseSimpli
   `../../RimworldForCICD/Managed/`. One `..` only reaches `mods/`.
 - **`0`-prefix files are not build outputs** — never delete files starting with `0` during
   clean operations.
-- **Release folder content** — only `About/`, the version folder, `Textures/`, and
-  `README.md` are distributed. Never include source code, `.csproj`, `.github/`, or CI
+- **Release folder content** — only `About/`, the version folder without its `Source/`, `Textures/`,
+  `README.md`, and `Changelog.txt` are distributed. Never include source code, `.csproj`, `.github/`, or CI
   configs in a release.
 - **`dev.log`** — local test output written by `/test-mod`. Gitignored. Never commit it.
 - **`legacy/`** — archived, do not depend on or modify these files.
@@ -286,7 +287,8 @@ The 29 language folder names are exact RimWorld identifiers (e.g. `ChineseSimpli
 1. Create `mods/<mod>/` in-tree. Copy the shape of a recent mod such as
    `mods/what-work-type/`.
 2. Give it everything `.github/scripts/validate-mod.sh` requires: `mod.csproj`, `README.md`,
-   `Changelog.txt`, `LICENSE`, `About/About.xml`, `About/Manifest.xml`, `About/Preview.png`,
+   `Changelog.txt`, `LICENSE`, `About/About.xml` with a `<modVersion>` (`YYYY.M.D`, which the
+   release workflow stamps with the release date), `About/Manifest.xml`, `About/Preview.png`,
    an `.editorconfig` identical to the root one, and a `.gitignore` identical to
    `.github/templates/mod.gitignore`.
 3. `mod.csproj` sits at the mod root with `EnableDefaultCompileItems=false` and correct paths
