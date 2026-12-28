@@ -1,8 +1,8 @@
 # rimworld-mods
 
-Monorepo for [JalapenoLabs](https://www.jalapenolabs.io/) RimWorld mods. All mods live here as
-git submodules. Build tooling, CI/CD, and AI-assisted developer workflows are centralised at
-the root so individual mod repos stay lean.
+Monorepo for [JalapenoLabs](https://www.jalapenolabs.io/) RimWorld mods. Most mods live directly in
+this repo, and a few are git submodules with their own public repos. Build tooling, CI/CD, and
+AI-assisted developer workflows are centralised at the root so individual mods stay lean.
 
 ---
 
@@ -73,10 +73,12 @@ The compiled `.dll` is written to `mods/<mod>/1.6/Assemblies/`.
 
 ```
 rimworld-mods/
-├── mods/
+├── mods/                      # one folder per mod
 │   ├── electricity-meter/     # submodule
 │   ├── fishing-is-fun/        # submodule
-│   └── project-zero-dawn/     # submodule
+│   ├── lava-power-pumps/      # submodule
+│   ├── project-zero-dawn/     # submodule
+│   └── .../                   # every other mod lives in this repo
 ├── RimworldForCICD/           # submodule — managed DLLs for building
 ├── binaries/
 │   └── 0Harmony.dll           # shared Harmony library
@@ -173,17 +175,19 @@ and RimWorld version. The workflow builds, validates, and uploads a ready-to-shi
 
 ## Adding a new mod
 
-1. Add the mod repo as a submodule under `mods/`:
+1. Create `mods/<mod>/` in this repo, copying the shape of a recent mod such as
+   `mods/what-work-type/`. Never copy `About/PublishedFileId.txt`: it ties a mod to its Steam
+   Workshop listing, so a copied one would overwrite the other mod's listing on upload.
+2. Check it has every required file:
    ```shell
-   git submodule add git@github.com:JalapenoLabs/rimworld-<mod>.git mods/<mod>
+   bash .github/scripts/validate-mod.sh <mod>
    ```
-2. Ensure `mods/<mod>/mod.csproj` exists at the mod root (Mage discovers mods by this file).
-3. Add the mod to the matrix in `.github/workflows/main.yml`.
-4. Commit and push.
+3. Build it with `mage build <mod>`, then commit the compiled DLL in `1.6/Assemblies/` and push.
+   CI finds the new mod by its `mod.csproj`, with no workflow changes.
 
 ---
 
 ## License
 
-Each mod is licensed individually — see the `LICENSE` file in each submodule.
+Each mod is licensed individually — see the `LICENSE` file in each mod's folder.
 Build tooling and CI configuration in this repo are MIT licensed.

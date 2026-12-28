@@ -285,7 +285,8 @@ The 29 language folder names are exact RimWorld identifiers (e.g. `ChineseSimpli
 ## Adding a new mod
 
 1. Create `mods/<mod>/` in-tree. Copy the shape of a recent mod such as
-   `mods/what-work-type/`.
+   `mods/what-work-type/`, but never its `About/PublishedFileId.txt`. That file ties a mod to its
+   Steam Workshop listing, so a copied one would overwrite the other mod's listing on upload.
 2. Give it everything `.github/scripts/validate-mod.sh` requires: `mod.csproj`, `README.md`,
    `Changelog.txt`, `LICENSE`, `About/About.xml` with a `<modVersion>` (`YYYY.M.D`, which the
    release workflow stamps with the release date), `About/Manifest.xml`, `About/Preview.png`,
