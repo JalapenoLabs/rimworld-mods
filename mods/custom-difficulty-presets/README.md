@@ -1,6 +1,6 @@
 # Neb's Custom Difficulty Presets
 
-![Presets on the storyteller page](Art/workshop-page/pick-a-preset.png)
+![Presets on the storyteller page](Art/workshop-page/storyteller-page.png)
 
 A RimWorld mod that saves the difficulty you set up on the storyteller page as
 a named preset, so you can reuse it in every game.
