@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Button on the storyteller page. Opens the save window. -->
+  <CustomDifficultyPresets.Save>Guardar preajuste...</CustomDifficultyPresets.Save>
+
+  <!-- Button on the storyteller page. Opens the list to load, rename or delete presets. -->
+  <CustomDifficultyPresets.Manage>Administrar preajustes...</CustomDifficultyPresets.Manage>
+
+  <!-- Tooltip of the save button. -->
+  <CustomDifficultyPresets.SaveTip>Guarda todas las opciones de dificultad de esta página, del juego base, los DLC y los mods, para volver a usarlas en cualquier partida.</CustomDifficultyPresets.SaveTip>
+
+  <!-- Added to that tooltip when other mods are included. {0} is the list of mod names. -->
+  <CustomDifficultyPresets.SaveTipMods>Estos mods guardan la dificultad en sus propias opciones, así que el preajuste incluye todas sus opciones: {0}</CustomDifficultyPresets.SaveTipMods>
+
+  <!-- Tooltip of a preset in the difficulty list. {0} is its name. -->
+  <CustomDifficultyPresets.PresetTip>Aplicar tu preajuste "{0}".</CustomDifficultyPresets.PresetTip>
+
+  <!-- Tooltip of the delete button. -->
+  <CustomDifficultyPresets.DeleteTip>Eliminar este preajuste.</CustomDifficultyPresets.DeleteTip>
+
+  <!-- Shown in the manage window when there are no presets. -->
+  <CustomDifficultyPresets.None>Todavía no tienes preajustes guardados.</CustomDifficultyPresets.None>
+
+  <!-- Message when a preset file is damaged. {0} is its name. -->
+  <CustomDifficultyPresets.LoadFailed>No se pudo cargar el preajuste "{0}". Los detalles están en el registro.</CustomDifficultyPresets.LoadFailed>
+
+</LanguageData>

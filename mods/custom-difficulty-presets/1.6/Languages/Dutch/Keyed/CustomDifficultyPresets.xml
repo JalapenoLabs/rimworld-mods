@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Button on the storyteller page. Opens the save window. -->
+  <CustomDifficultyPresets.Save>Voorinstelling opslaan...</CustomDifficultyPresets.Save>
+
+  <!-- Button on the storyteller page. Opens the list to load, rename or delete presets. -->
+  <CustomDifficultyPresets.Manage>Voorinstellingen beheren...</CustomDifficultyPresets.Manage>
+
+  <!-- Tooltip of the save button. -->
+  <CustomDifficultyPresets.SaveTip>Sla alle moeilijkheidsinstellingen op deze pagina op, van het basisspel, DLC en mods, zodat je ze in elk spel opnieuw kunt gebruiken.</CustomDifficultyPresets.SaveTip>
+
+  <!-- Added to that tooltip when other mods are included. {0} is the list of mod names. -->
+  <CustomDifficultyPresets.SaveTipMods>Deze mods bewaren hun moeilijkheid in hun eigen instellingen, dus de voorinstelling bevat al hun instellingen: {0}</CustomDifficultyPresets.SaveTipMods>
+
+  <!-- Tooltip of a preset in the difficulty list. {0} is its name. -->
+  <CustomDifficultyPresets.PresetTip>Pas je voorinstelling "{0}" toe.</CustomDifficultyPresets.PresetTip>
+
+  <!-- Tooltip of the delete button. -->
+  <CustomDifficultyPresets.DeleteTip>Verwijder deze voorinstelling.</CustomDifficultyPresets.DeleteTip>
+
+  <!-- Shown in the manage window when there are no presets. -->
+  <CustomDifficultyPresets.None>Je hebt nog geen opgeslagen voorinstellingen.</CustomDifficultyPresets.None>
+
+  <!-- Message when a preset file is damaged. {0} is its name. -->
+  <CustomDifficultyPresets.LoadFailed>Kan de voorinstelling "{0}" niet laden. De details staan in het logboek.</CustomDifficultyPresets.LoadFailed>
+
+</LanguageData>

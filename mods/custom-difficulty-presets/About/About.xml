@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ModMetaData>
+  <name>Custom Difficulty Presets</name>
+  <author>JalapenoLabs</author>
+  <modVersion>2026.12.28</modVersion>
+
+  <supportedVersions>
+    <li>1.6</li>
+    <li>1.7</li>
+  </supportedVersions>
+
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>Ludeon.RimWorld</li>
+  </loadAfter>
+
+  <packageId>jalapenolabs.rimworld.customdifficultypresets</packageId>
+  <url>https://github.com/JalapenoLabs/rimworld-mods</url>
+  <description>Save your custom difficulty once and reuse it in every game.
+
+Set up your difficulty on the storyteller page and click "Save preset...". Your presets are listed right under "Custom..." on that page, one click away. "Manage presets..." lets you load, rename and delete them. Works when starting a new game and when changing the storyteller mid-game.
+
+A preset includes every difficulty setting your game has: the base game, every DLC (Anomaly settings included), and settings other mods add. Nothing is hand-mapped, so new DLC and mods are picked up on their own.
+
+Some mods, such as Hard Burn, keep their difficulty in their own mod settings and add a button for it to this page. Presets include those too. Nothing marks which of a mod's settings are about difficulty, so all of that mod's settings are saved and restored. Hover the save button to see which mods are included.
+
+The storyteller and the reload or commitment mode are not part of a preset.
+
+Safe to add or remove at any time. Translated into every language RimWorld supports. Requires Harmony.</description>
+</ModMetaData>

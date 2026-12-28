@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Button on the storyteller page. Opens the save window. -->
+  <CustomDifficultyPresets.Save>프리셋 저장...</CustomDifficultyPresets.Save>
+
+  <!-- Button on the storyteller page. Opens the list to load, rename or delete presets. -->
+  <CustomDifficultyPresets.Manage>프리셋 관리...</CustomDifficultyPresets.Manage>
+
+  <!-- Tooltip of the save button. -->
+  <CustomDifficultyPresets.SaveTip>기본 게임, DLC, 모드를 포함한 이 페이지의 모든 난이도 설정을 저장하여 어떤 게임에서든 다시 사용할 수 있습니다.</CustomDifficultyPresets.SaveTip>
+
+  <!-- Added to that tooltip when other mods are included. {0} is the list of mod names. -->
+  <CustomDifficultyPresets.SaveTipMods>다음 모드는 난이도를 자체 모드 설정에 저장하므로 프리셋에 해당 모드의 모든 설정이 포함됩니다: {0}</CustomDifficultyPresets.SaveTipMods>
+
+  <!-- Tooltip of a preset in the difficulty list. {0} is its name. -->
+  <CustomDifficultyPresets.PresetTip>프리셋 "{0}"을(를) 적용합니다.</CustomDifficultyPresets.PresetTip>
+
+  <!-- Tooltip of the delete button. -->
+  <CustomDifficultyPresets.DeleteTip>이 프리셋을 삭제합니다.</CustomDifficultyPresets.DeleteTip>
+
+  <!-- Shown in the manage window when there are no presets. -->
+  <CustomDifficultyPresets.None>아직 저장된 프리셋이 없습니다.</CustomDifficultyPresets.None>
+
+  <!-- Message when a preset file is damaged. {0} is its name. -->
+  <CustomDifficultyPresets.LoadFailed>프리셋 "{0}"을(를) 불러올 수 없습니다. 자세한 내용은 로그를 확인하세요.</CustomDifficultyPresets.LoadFailed>
+
+</LanguageData>

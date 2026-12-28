@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Button on the storyteller page. Opens the save window. -->
+  <CustomDifficultyPresets.Save>Salvesta eelseadistus...</CustomDifficultyPresets.Save>
+
+  <!-- Button on the storyteller page. Opens the list to load, rename or delete presets. -->
+  <CustomDifficultyPresets.Manage>Halda eelseadistusi...</CustomDifficultyPresets.Manage>
+
+  <!-- Tooltip of the save button. -->
+  <CustomDifficultyPresets.SaveTip>Salvesta kõik selle lehe raskusastme seaded, nii põhimängust, DLC-dest kui ka modidest, et saaksid neid igas mängus uuesti kasutada.</CustomDifficultyPresets.SaveTip>
+
+  <!-- Added to that tooltip when other mods are included. {0} is the list of mod names. -->
+  <CustomDifficultyPresets.SaveTipMods>Need modid hoiavad raskusastet oma seadetes, seega sisaldab eelseadistus kõiki nende seadeid: {0}</CustomDifficultyPresets.SaveTipMods>
+
+  <!-- Tooltip of a preset in the difficulty list. {0} is its name. -->
+  <CustomDifficultyPresets.PresetTip>Rakenda oma eelseadistus "{0}".</CustomDifficultyPresets.PresetTip>
+
+  <!-- Tooltip of the delete button. -->
+  <CustomDifficultyPresets.DeleteTip>Kustuta see eelseadistus.</CustomDifficultyPresets.DeleteTip>
+
+  <!-- Shown in the manage window when there are no presets. -->
+  <CustomDifficultyPresets.None>Sul pole veel salvestatud eelseadistusi.</CustomDifficultyPresets.None>
+
+  <!-- Message when a preset file is damaged. {0} is its name. -->
+  <CustomDifficultyPresets.LoadFailed>Eelseadistust "{0}" ei õnnestunud laadida. Üksikasjad on logis.</CustomDifficultyPresets.LoadFailed>
+
+</LanguageData>

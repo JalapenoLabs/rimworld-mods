@@ -14,6 +14,7 @@ AI-assisted developer workflows are centralised at the root so individual mods s
 | [electricity-meter](mods/electricity-meter) | Researchable building that shows a full power breakdown for any grid | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3542488017) |
 | [project-zero-dawn](mods/project-zero-dawn) | Horizon Zero Dawn–inspired mechs, factions, cosmetics, and events *(alpha)* | — |
 | [biosculpter-anyone-can-use](mods/biosculpter-anyone-can-use) | Adds an Unassign button to biosculpter pods, so anyone can use a biotuned pod | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3864807577) |
+| [custom-difficulty-presets](mods/custom-difficulty-presets) | Saves custom difficulty as named presets on the storyteller page, DLC and modded settings included | — |
 | [synced-storyteller](mods/synced-storyteller) | Seeds the storyteller from the world seed so two games get the same events on the same days | — |
 
 ---

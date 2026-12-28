@@ -1,0 +1,3 @@
+# Changelog
+
+2026.12.28 - Initial release. Save, load, rename and delete difficulty presets on the storyteller page, including DLC and modded difficulty settings.

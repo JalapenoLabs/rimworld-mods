@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Button on the storyteller page. Opens the save window. -->
+  <CustomDifficultyPresets.Save>Αποθήκευση προεπιλογής...</CustomDifficultyPresets.Save>
+
+  <!-- Button on the storyteller page. Opens the list to load, rename or delete presets. -->
+  <CustomDifficultyPresets.Manage>Διαχείριση προεπιλογών...</CustomDifficultyPresets.Manage>
+
+  <!-- Tooltip of the save button. -->
+  <CustomDifficultyPresets.SaveTip>Αποθηκεύει όλες τις ρυθμίσεις δυσκολίας αυτής της σελίδας, από το βασικό παιχνίδι, τα DLC και τα mod, ώστε να τις χρησιμοποιήσετε ξανά σε οποιοδήποτε παιχνίδι.</CustomDifficultyPresets.SaveTip>
+
+  <!-- Added to that tooltip when other mods are included. {0} is the list of mod names. -->
+  <CustomDifficultyPresets.SaveTipMods>Αυτά τα mod κρατούν τη δυσκολία στις δικές τους ρυθμίσεις, οπότε η προεπιλογή περιλαμβάνει όλες τις ρυθμίσεις τους: {0}</CustomDifficultyPresets.SaveTipMods>
+
+  <!-- Tooltip of a preset in the difficulty list. {0} is its name. -->
+  <CustomDifficultyPresets.PresetTip>Εφαρμογή της προεπιλογής σας "{0}".</CustomDifficultyPresets.PresetTip>
+
+  <!-- Tooltip of the delete button. -->
+  <CustomDifficultyPresets.DeleteTip>Διαγραφή αυτής της προεπιλογής.</CustomDifficultyPresets.DeleteTip>
+
+  <!-- Shown in the manage window when there are no presets. -->
+  <CustomDifficultyPresets.None>Δεν έχετε ακόμη αποθηκευμένες προεπιλογές.</CustomDifficultyPresets.None>
+
+  <!-- Message when a preset file is damaged. {0} is its name. -->
+  <CustomDifficultyPresets.LoadFailed>Δεν ήταν δυνατή η φόρτωση της προεπιλογής "{0}". Οι λεπτομέρειες βρίσκονται στο αρχείο καταγραφής.</CustomDifficultyPresets.LoadFailed>
+
+</LanguageData>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Button on the storyteller page. Opens the save window. -->
+  <CustomDifficultyPresets.Save>Lagre forhåndsinnstilling...</CustomDifficultyPresets.Save>
+
+  <!-- Button on the storyteller page. Opens the list to load, rename or delete presets. -->
+  <CustomDifficultyPresets.Manage>Administrer forhåndsinnstillinger...</CustomDifficultyPresets.Manage>
+
+  <!-- Tooltip of the save button. -->
+  <CustomDifficultyPresets.SaveTip>Lagre alle vanskelighetsinnstillinger på denne siden, fra grunnspillet, DLC og modder, så du kan bruke dem igjen i et hvilket som helst spill.</CustomDifficultyPresets.SaveTip>
+
+  <!-- Added to that tooltip when other mods are included. {0} is the list of mod names. -->
+  <CustomDifficultyPresets.SaveTipMods>Disse moddene lagrer vanskelighetsgraden i sine egne innstillinger, så forhåndsinnstillingen omfatter alle innstillingene deres: {0}</CustomDifficultyPresets.SaveTipMods>
+
+  <!-- Tooltip of a preset in the difficulty list. {0} is its name. -->
+  <CustomDifficultyPresets.PresetTip>Bruk forhåndsinnstillingen "{0}".</CustomDifficultyPresets.PresetTip>
+
+  <!-- Tooltip of the delete button. -->
+  <CustomDifficultyPresets.DeleteTip>Slett denne forhåndsinnstillingen.</CustomDifficultyPresets.DeleteTip>
+
+  <!-- Shown in the manage window when there are no presets. -->
+  <CustomDifficultyPresets.None>Du har ingen lagrede forhåndsinnstillinger ennå.</CustomDifficultyPresets.None>
+
+  <!-- Message when a preset file is damaged. {0} is its name. -->
+  <CustomDifficultyPresets.LoadFailed>Kunne ikke laste inn forhåndsinnstillingen "{0}". Detaljene står i loggen.</CustomDifficultyPresets.LoadFailed>
+
+</LanguageData>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Button on the storyteller page. Opens the save window. -->
+  <CustomDifficultyPresets.Save>Voreinstellung speichern...</CustomDifficultyPresets.Save>
+
+  <!-- Button on the storyteller page. Opens the list to load, rename or delete presets. -->
+  <CustomDifficultyPresets.Manage>Voreinstellungen verwalten...</CustomDifficultyPresets.Manage>
+
+  <!-- Tooltip of the save button. -->
+  <CustomDifficultyPresets.SaveTip>Speichert alle Schwierigkeitseinstellungen dieser Seite, aus Grundspiel, DLCs und Mods, damit du sie in jedem Spiel wiederverwenden kannst.</CustomDifficultyPresets.SaveTip>
+
+  <!-- Added to that tooltip when other mods are included. {0} is the list of mod names. -->
+  <CustomDifficultyPresets.SaveTipMods>Diese Mods speichern ihre Schwierigkeit in ihren eigenen Einstellungen, daher enthält die Voreinstellung alle ihre Einstellungen: {0}</CustomDifficultyPresets.SaveTipMods>
+
+  <!-- Tooltip of a preset in the difficulty list. {0} is its name. -->
+  <CustomDifficultyPresets.PresetTip>Deine Voreinstellung "{0}" anwenden.</CustomDifficultyPresets.PresetTip>
+
+  <!-- Tooltip of the delete button. -->
+  <CustomDifficultyPresets.DeleteTip>Diese Voreinstellung löschen.</CustomDifficultyPresets.DeleteTip>
+
+  <!-- Shown in the manage window when there are no presets. -->
+  <CustomDifficultyPresets.None>Du hast noch keine gespeicherten Voreinstellungen.</CustomDifficultyPresets.None>
+
+  <!-- Message when a preset file is damaged. {0} is its name. -->
+  <CustomDifficultyPresets.LoadFailed>Die Voreinstellung "{0}" konnte nicht geladen werden. Details stehen im Log.</CustomDifficultyPresets.LoadFailed>
+
+</LanguageData>
