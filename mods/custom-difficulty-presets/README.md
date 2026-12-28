@@ -1,4 +1,6 @@
-# Custom Difficulty Presets
+# Neb's Custom Difficulty Presets
+
+![Presets on the storyteller page](Art/workshop-page/pick-a-preset.png)
 
 A RimWorld mod that saves the difficulty you set up on the storyteller page as
 a named preset, so you can reuse it in every game.
@@ -8,6 +10,8 @@ a named preset, so you can reuse it in every game.
 - **Save preset...** and **Manage presets...** sit below that list, and again
   beside "Set to standard playstyle..." in the custom settings.
 - The manage window loads, renames and deletes presets.
+
+![The manage window](Art/workshop-page/manage-presets.png)
 
 Works on the new-game page and on the in-game storyteller page. Requires
 **Harmony**. Supports RimWorld 1.6 and 1.7. Safe to add or remove at any time.
@@ -59,3 +63,7 @@ mage build custom-difficulty-presets
 
 The compiled assembly is written to `1.6/Assemblies/CustomDifficultyPresets.dll`.
 RimWorld 1.7 loads the `1.6/` folder because the mod has no `1.7/` folder.
+
+## Support
+
+[![Join Jalapeno Labs on Patreon](https://raw.githubusercontent.com/JalapenoLabs/VolcanoidMods/main/branding/patreon-banner.png)](https://www.jalapenolabs.io/patreon)

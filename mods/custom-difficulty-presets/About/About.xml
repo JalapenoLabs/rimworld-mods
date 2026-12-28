@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 
 <ModMetaData>
-  <name>Custom Difficulty Presets</name>
+  <name>Neb's Custom Difficulty Presets</name>
   <author>JalapenoLabs</author>
   <modVersion>2026.12.28</modVersion>
 
@@ -25,15 +25,40 @@
 
   <packageId>jalapenolabs.rimworld.customdifficultypresets</packageId>
   <url>https://github.com/JalapenoLabs/rimworld-mods</url>
-  <description>Save your custom difficulty once and reuse it in every game.
+  <description>Set up your difficulty once, save it, and reuse it in every game.
 
-Set up your difficulty on the storyteller page and click "Save preset...". Your presets are listed right under "Custom..." on that page, one click away. "Manage presets..." lets you load, rename and delete them. Works when starting a new game and when changing the storyteller mid-game.
+Vanilla forgets your custom difficulty every time you start over. This mod adds real presets to the storyteller page: save them, load them, rename them, delete them. Have as many as you like.
 
-A preset includes every difficulty setting your game has: the base game, every DLC (Anomaly settings included), and settings other mods add. Nothing is hand-mapped, so new DLC and mods are picked up on their own.
+[img]https://raw.githubusercontent.com/JalapenoLabs/rimworld-mods/main/mods/custom-difficulty-presets/Art/workshop-page/pick-a-preset.png[/img]
 
-Some mods, such as Hard Burn, keep their difficulty in their own mod settings and add a button for it to this page. Presets include those too. Nothing marks which of a mod's settings are about difficulty, so all of that mod's settings are saved and restored. Hover the save button to see which mods are included.
+[h2]How it works[/h2]
+[list]
+[*]Choose Custom..., set the sliders how you like them, and click Save preset...
+[*]Your presets are listed right under Custom... on the storyteller page. Click one to apply it.
+[*]Manage presets... opens the list to load, rename or delete them.
+[*]It works when you start a new game, and on the storyteller page of a game in progress.
+[/list]
+[img]https://raw.githubusercontent.com/JalapenoLabs/rimworld-mods/main/mods/custom-difficulty-presets/Art/workshop-page/manage-presets.png[/img]
 
-The storyteller and the reload or commitment mode are not part of a preset.
+[h2]What a preset saves[/h2]
+Every difficulty setting your game has. Nothing is hand-mapped, so new DLC and mods are picked up on their own.
+[img]https://raw.githubusercontent.com/JalapenoLabs/rimworld-mods/main/mods/custom-difficulty-presets/Art/workshop-page/what-is-saved.png[/img]
 
-Safe to add or remove at any time. Translated into every language RimWorld supports. Requires Harmony.</description>
+[h2]Good to know[/h2]
+[list]
+[*]Some mods, such as Hard Burn, keep their difficulty in their own mod settings and only add a button to this page. All of that mod's settings are saved and restored, because nothing marks which ones are about difficulty. Hover over Save preset... to see which mods are included.
+[*]A mod whose difficulty settings are only in its own settings menu, with nothing on the storyteller page, is not included.
+[*]The storyteller itself and the reload or commitment mode are not part of a preset.
+[*]Presets are files in the DifficultyPresets folder of your save data, so you can share them with friends.
+[*]Safe to add or remove at any time.
+[*]Translated into every language RimWorld supports.
+[/list]
+
+[h2]Links[/h2]
+[list]
+[*][url=https://github.com/JalapenoLabs/rimworld-mods/tree/main/mods/custom-difficulty-presets]Source code on GitHub[/url]
+[*][url=https://www.jalapenolabs.io/patreon]Support Jalapeno Labs on Patreon[/url]
+[/list]
+
+[url=https://www.jalapenolabs.io/patreon][img]https://raw.githubusercontent.com/JalapenoLabs/VolcanoidMods/main/branding/patreon-banner.png[/img][/url]</description>
 </ModMetaData>

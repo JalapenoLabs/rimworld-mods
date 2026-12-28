@@ -1,5 +1,5 @@
 /*************************************************************************
- * Custom Difficulty Presets — a RimWorld mod by JalapenoLabs.
+ * Neb's Custom Difficulty Presets — a RimWorld mod by JalapenoLabs.
  *
  * Saves the difficulty you set up on the storyteller page as a named preset,
  * and lists your presets under "Custom..." on that same page.

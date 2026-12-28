@@ -272,6 +272,8 @@ The 29 language folder names are exact RimWorld identifiers (e.g. `ChineseSimpli
 - **Release folder content** — only `About/`, the version folder without its `Source/`, `Textures/`,
   `README.md`, and `Changelog.txt` are distributed. Never include source code, `.csproj`, `.github/`, or CI
   configs in a release.
+- **Workshop descriptions** — every mod's Steam Workshop description ends with the clickable Patreon banner:
+  `[url=https://www.jalapenolabs.io/patreon][img]https://raw.githubusercontent.com/JalapenoLabs/VolcanoidMods/main/branding/patreon-banner.png[/img][/url]`
 - **`dev.log`** — local test output written by `/test-mod`. Gitignored. Never commit it.
 - **`legacy/`** — archived, do not depend on or modify these files.
 - **Source art** — each mod keeps raw art in `mods/<mod>/Art/` (outside the release set), authored with the
