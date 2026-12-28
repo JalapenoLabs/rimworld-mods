@@ -4,7 +4,7 @@
   <!-- Button on the storyteller page. Opens the save window. -->
   <CustomDifficultyPresets.Save>프리셋 저장...</CustomDifficultyPresets.Save>
 
-  <!-- Button on the storyteller page. Opens the list to load, rename or delete presets. -->
+  <!-- Button on the storyteller page, 220 pixels wide. Opens the list to load, rename or delete presets. -->
   <CustomDifficultyPresets.Manage>프리셋 관리...</CustomDifficultyPresets.Manage>
 
   <!-- Tooltip of the save button. -->

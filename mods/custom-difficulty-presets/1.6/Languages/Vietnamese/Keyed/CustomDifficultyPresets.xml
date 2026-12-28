@@ -4,7 +4,7 @@
   <!-- Button on the storyteller page. Opens the save window. -->
   <CustomDifficultyPresets.Save>Lưu thiết lập...</CustomDifficultyPresets.Save>
 
-  <!-- Button on the storyteller page. Opens the list to load, rename or delete presets. -->
+  <!-- Button on the storyteller page, 220 pixels wide. Opens the list to load, rename or delete presets. -->
   <CustomDifficultyPresets.Manage>Quản lý thiết lập...</CustomDifficultyPresets.Manage>
 
   <!-- Tooltip of the save button. -->

@@ -7,8 +7,9 @@ a named preset, so you can reuse it in every game.
 
 - Presets are listed under **Custom...** on the storyteller page. Click one to
   apply it.
-- **Save preset...** and **Manage presets...** sit below that list, and again
-  beside "Set to standard playstyle..." in the custom settings.
+- **Save preset...** sits beside "Set to standard playstyle...", which shows
+  while Custom is selected.
+- **Manage presets...** sits next to it, and in the page's header.
 - The manage window loads, renames and deletes presets.
 
 ![The manage window](Art/workshop-page/manage-presets.png)

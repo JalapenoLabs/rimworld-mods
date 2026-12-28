@@ -4,8 +4,8 @@
   <!-- Button on the storyteller page. Opens the save window. -->
   <CustomDifficultyPresets.Save>Voreinstellung speichern...</CustomDifficultyPresets.Save>
 
-  <!-- Button on the storyteller page. Opens the list to load, rename or delete presets. -->
-  <CustomDifficultyPresets.Manage>Voreinstellungen verwalten...</CustomDifficultyPresets.Manage>
+  <!-- Button on the storyteller page, 220 pixels wide. Opens the list to load, rename or delete presets. -->
+  <CustomDifficultyPresets.Manage>Voreinstellungen...</CustomDifficultyPresets.Manage>
 
   <!-- Tooltip of the save button. -->
   <CustomDifficultyPresets.SaveTip>Speichert alle Schwierigkeitseinstellungen dieser Seite, aus Grundspiel, DLCs und Mods, damit du sie in jedem Spiel wiederverwenden kannst.</CustomDifficultyPresets.SaveTip>

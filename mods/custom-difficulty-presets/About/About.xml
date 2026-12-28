@@ -33,9 +33,9 @@ Vanilla forgets your custom difficulty every time you start over. This mod adds 
 
 [h2]How it works[/h2]
 [list]
-[*]Choose Custom..., set the sliders how you like them, and click Save preset...
+[*]Choose Custom..., set the sliders how you like them, and click Save preset... just above them.
 [*]Your presets are listed right under Custom... on the storyteller page. Click one to apply it.
-[*]Manage presets... opens the list to load, rename or delete them.
+[*]Manage presets..., at the top of the page, opens the list to load, rename or delete them.
 [*]It works when you start a new game, and on the storyteller page of a game in progress.
 [/list]
 [img]https://raw.githubusercontent.com/JalapenoLabs/rimworld-mods/main/mods/custom-difficulty-presets/Art/workshop-page/manage-presets.png[/img]
