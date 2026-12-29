@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ModMetaData>
+  <name>Neb's Always Strip Before Butchering</name>
+  <author>JalapenoLabs</author>
+  <modVersion>2026.12.29</modVersion>
+
+  <supportedVersions>
+    <li>1.6</li>
+    <li>1.7</li>
+  </supportedVersions>
+
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>Ludeon.RimWorld</li>
+  </loadAfter>
+
+  <packageId>jalapenolabs.rimworld.alwaysstripbeforebutchering</packageId>
+  <url>https://github.com/JalapenoLabs/rimworld-mods</url>
+  <description>When a colonist butchers a person, they strip the body first.
+
+In the base game the body stays dressed until butchering is finished. With this mod, everything it carries drops beside the table as soon as the body is on it, before the first cut. If the butcher is interrupted, the clothes are already off.
+
+[h2]Good to know[/h2]
+[list]
+[*]Applies to people only. Animals and mechanoids are butchered as usual.
+[*]Drops what a normal strip order drops: clothes, weapons and inventory.
+[*]Takes no extra work time.
+[*]Clothes worn at death are still tainted.
+[*]Works with butchering recipes and workbenches from other mods.
+[*]Safe to add or remove mid-save.
+[/list]
+
+Requires Harmony.
+
+[h2]Links[/h2]
+[list]
+[*][url=https://github.com/JalapenoLabs/rimworld-mods/tree/main/mods/always-strip-before-butchering]Source code on GitHub[/url]
+[*][url=https://www.jalapenolabs.io/patreon]Support Jalapeno Labs on Patreon[/url]
+[/list]
+
+[url=https://www.jalapenolabs.io/patreon][img]https://raw.githubusercontent.com/JalapenoLabs/VolcanoidMods/main/branding/patreon-banner.png[/img][/url]</description>
+</ModMetaData>

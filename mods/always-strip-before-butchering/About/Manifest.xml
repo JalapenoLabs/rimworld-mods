@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Manifest>
+  <identifier>jalapenolabs.rimworld.alwaysstripbeforebutchering</identifier>
+  <version>0.0.1</version>
+  <targetVersions>
+    <li>1.6.0</li>
+    <li>1.7.0</li>
+  </targetVersions>
+  <dependencies>
+  </dependencies>
+  <incompatibleWith>
+  </incompatibleWith>
+  <loadBefore>
+  </loadBefore>
+  <loadAfter>
+  </loadAfter>
+  <manifestUri>https://raw.githubusercontent.com/JalapenoLabs/rimworld-mods/main/mods/always-strip-before-butchering/About/Manifest.xml</manifestUri>
+  <downloadUri>https://github.com/JalapenoLabs/rimworld-mods</downloadUri>
+</Manifest>

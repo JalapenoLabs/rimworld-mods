@@ -1,0 +1,3 @@
+# Changelog
+
+2026.12.29 - Initial release. Colonists strip a person's body as soon as it is on the butcher table, before butchering starts.
