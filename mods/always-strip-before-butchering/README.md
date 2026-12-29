@@ -1,5 +1,7 @@
 # Neb's Always Strip Before Butchering
 
+**[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3866069629)**
+
 A RimWorld mod that makes colonists strip a person's body before they butcher it.
 
 In the base game the body stays dressed until butchering is finished. With this
