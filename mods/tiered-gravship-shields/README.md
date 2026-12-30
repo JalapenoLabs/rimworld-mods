@@ -6,11 +6,11 @@ gravship upgrades. The vanilla generator becomes tier 1.
 Requires the **Odyssey** DLC. Supports RimWorld 1.6 and 1.7. Safe to add to an
 existing save.
 
-| Tier | Shield points | Power | Shield color | Share of upgrade rewards |
-|------|---------------|-------|--------------|--------------------------|
-| 1 (vanilla) | 500 | 200 W | Grey | 23% |
-| 2 | 1,000 | 400 W | Blue | 9% |
-| 3 | 2,000 | 800 W | Amber | 3.5% |
+| Tier | Shield points | Radius | Power | Shield color | Share of upgrade rewards |
+|------|---------------|--------|-------|--------------|--------------------------|
+| 1 (vanilla) | 500 | 24.9 | 200 W | Grey | 23% |
+| 2 | 1,000 | 32.9 | 400 W | Blue | 9% |
+| 3 | 2,000 | 40.9 | 800 W | Amber | 3.5% |
 
 Every tier charges from empty in about 7.5 in-game hours.
 
@@ -28,6 +28,9 @@ The mod is XML only.
   containers on orbital platforms and in ancient reactors.
 - **Two per tier.** The game counts `maxSimultaneous` per def, so the limit is two
   generators of each tier and not two in total.
+- **Radius.** Vanilla substructure reaches at most 35.8 tiles from the grav engine: a grav
+  field extender sits up to 18.9 tiles away and adds 16.9. Tier 3 covers that when it
+  stands near the engine.
 - **Charge time.** The game's code adds 2 points per interval, and the interval is set
   in the def: 75 ticks in vanilla, 38 for tier 2 and 19 for tier 3. The bigger shields
   fill in the same time, and drain in the same time without power.

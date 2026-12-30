@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Workshop cover. The tier 2 and tier 3 generators are the real sprites, linked from assets/. Tier 1 is redrawn
-     here in the same style, so the repository holds no copy of the vanilla texture. -->
+     here in the same style, so the repository holds no copy of the vanilla texture. The
+     bubbles keep the tiers' real proportions, 24.9 : 32.9 : 40.9. -->
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="720" viewBox="0 0 1280 720">
   <defs>
     <linearGradient id="space" x1="0" y1="0" x2="1" y2="1">
@@ -30,7 +31,7 @@
     <path d="M88 176V452M180 176V452M272 176V452M364 176V452M456 176V452M548 176V452M640 176V452M732 176V452M824 176V452M916 176V452M1008 176V452M1100 176V452M1192 176V452M40 268H1240M40 360H1240" stroke="#2a2e32" stroke-width="3"/>
   </g>
 
-  <g id="tier-1" transform="translate(131 219) scale(0.99)">
+  <g id="tier-1" transform="translate(151 239) scale(0.78125)">
     <path d="M6 0H186L192 6V186L186 192H6L0 186V6Z" fill="#0a0b0a"/>
     <path d="M7 3.5H185L188.5 7V185L185 188.5H7L3.5 185V7Z" fill="#585b5e"/>
     <path d="M56 11H136V22L164 51H176V133H164L136 162V173H56V162L28 133H16V51H28L56 22Z" fill="#3b3e40"/>
@@ -40,16 +41,16 @@
     <ellipse cx="96" cy="33" rx="29" ry="22" fill="#282926" stroke="#43453a" stroke-width="3"/>
     <path d="M77 166V134Q77 118 96 118Q115 118 115 134V166Z" fill="#343436" stroke="#55565a" stroke-width="3"/>
   </g>
-  <image id="tier-2" x="545" y="219" width="190" height="190" xlink:href="assets/tier-2/top.svg"/>
-  <image id="tier-3" x="959" y="219" width="190" height="190" xlink:href="assets/tier-3/top.svg"/>
+  <image id="tier-2" x="565" y="239" width="150" height="150" xlink:href="assets/tier-2/top.svg"/>
+  <image id="tier-3" x="979" y="239" width="150" height="150" xlink:href="assets/tier-3/top.svg"/>
 
   <g id="bubbles">
-    <circle cx="226" cy="314" r="188" fill="url(#bubble-grey)"/>
-    <circle cx="226" cy="314" r="188" fill="none" stroke="#c4c8cc" stroke-width="9" opacity="0.35" filter="url(#soft)"/>
-    <circle cx="226" cy="314" r="188" fill="none" stroke="#c4c8cc" stroke-width="3" opacity="0.85"/>
-    <circle cx="640" cy="314" r="188" fill="url(#bubble-blue)"/>
-    <circle cx="640" cy="314" r="188" fill="none" stroke="#7fc0ff" stroke-width="10.5" opacity="0.35" filter="url(#soft)"/>
-    <circle cx="640" cy="314" r="188" fill="none" stroke="#7fc0ff" stroke-width="4.5" opacity="0.85"/>
+    <circle cx="226" cy="314" r="114.5" fill="url(#bubble-grey)"/>
+    <circle cx="226" cy="314" r="114.5" fill="none" stroke="#c4c8cc" stroke-width="9" opacity="0.35" filter="url(#soft)"/>
+    <circle cx="226" cy="314" r="114.5" fill="none" stroke="#c4c8cc" stroke-width="3" opacity="0.85"/>
+    <circle cx="640" cy="314" r="151.2" fill="url(#bubble-blue)"/>
+    <circle cx="640" cy="314" r="151.2" fill="none" stroke="#7fc0ff" stroke-width="10.5" opacity="0.35" filter="url(#soft)"/>
+    <circle cx="640" cy="314" r="151.2" fill="none" stroke="#7fc0ff" stroke-width="4.5" opacity="0.85"/>
     <circle cx="1054" cy="314" r="188" fill="url(#bubble-amber)"/>
     <circle cx="1054" cy="314" r="188" fill="none" stroke="#ffc862" stroke-width="12" opacity="0.35" filter="url(#soft)"/>
     <circle cx="1054" cy="314" r="188" fill="none" stroke="#ffc862" stroke-width="6" opacity="0.85"/>

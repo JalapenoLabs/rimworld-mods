@@ -20,7 +20,6 @@
     <pathCost>20</pathCost>
     <canOverlapZones>false</canOverlapZones>
     <terrainAffordanceNeeded>Substructure</terrainAffordanceNeeded>
-    <specialDisplayRadius>24.9</specialDisplayRadius>
     <comps>
       <li Class="CompProperties_GravshipFacility">
         <requiresLOS>false</requiresLOS>
@@ -53,10 +52,11 @@
   <ThingDef ParentName="TieredGravshipShieldBase">
     <defName>GravshipShieldGeneratorT2</defName>
     <label>gravship shield generator (tier 2)</label>
-    <description>An advanced gravship shielding device with twice the shield capacity of the standard model. Its reinforced grav-field projectors sustain heavier impacts before collapsing. Those inside can still shoot out.\n\nIt must be charged before use. It can't be built, only found as a rare gravship upgrade. One gravship can support two tier 2 shield generators.</description>
+    <description>An advanced gravship shielding device with twice the shield capacity of the standard model and a wider field. Its reinforced grav-field projectors sustain heavier impacts before collapsing. Those inside can still shoot out.\n\nIt must be charged before use. It can't be built, only found as a rare gravship upgrade. One gravship can support two tier 2 shield generators.</description>
     <graphicData>
       <texPath>Things/Building/GravshipShieldGeneratorT2</texPath>
     </graphicData>
+    <specialDisplayRadius>32.9</specialDisplayRadius><!-- keep equal to the shield radius below -->
     <statBases>
       <MaxHitPoints>300</MaxHitPoints>
       <Mass>100</Mass>
@@ -73,7 +73,7 @@
       </li>
       <li Class="CompProperties_ProjectileInterceptor">
         <compClass>CompGravshipShieldGenerator</compClass>
-        <radius>24.9</radius>
+        <radius>32.9</radius><!-- tier 1: 24.9 -->
         <interceptGroundProjectiles>true</interceptGroundProjectiles>
         <interceptAirProjectiles>true</interceptAirProjectiles>
         <color>(0.2, 0.4, 0.8)</color><!-- blue; tier 1 is grey -->
@@ -99,10 +99,11 @@
   <ThingDef ParentName="TieredGravshipShieldBase">
     <defName>GravshipShieldGeneratorT3</defName>
     <label>gravship shield generator (tier 3)</label>
-    <description>The pinnacle of portable grav-field shielding. It can absorb four times the punishment of a standard model before failing. Those inside can still shoot out.\n\nIt must be charged before use. It can't be built, only found as a rare gravship upgrade. One gravship can support two tier 3 shield generators.</description>
+    <description>The pinnacle of portable grav-field shielding. It can absorb four times the punishment of a standard model before failing, and its field is wide enough for the largest gravships. Those inside can still shoot out.\n\nIt must be charged before use. It can't be built, only found as a rare gravship upgrade. One gravship can support two tier 3 shield generators.</description>
     <graphicData>
       <texPath>Things/Building/GravshipShieldGeneratorT3</texPath>
     </graphicData>
+    <specialDisplayRadius>40.9</specialDisplayRadius><!-- keep equal to the shield radius below -->
     <statBases>
       <MaxHitPoints>350</MaxHitPoints>
       <Mass>120</Mass>
@@ -119,7 +120,7 @@
       </li>
       <li Class="CompProperties_ProjectileInterceptor">
         <compClass>CompGravshipShieldGenerator</compClass>
-        <radius>24.9</radius>
+        <radius>40.9</radius><!-- tier 1: 24.9. Covers the largest vanilla ship, 35.8 tiles from its engine -->
         <interceptGroundProjectiles>true</interceptGroundProjectiles>
         <interceptAirProjectiles>true</interceptAirProjectiles>
         <color>(0.8, 0.6, 0.1)</color><!-- amber -->
