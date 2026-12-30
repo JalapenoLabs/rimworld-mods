@@ -1,5 +1,7 @@
 # Neb's Fridge Hoppers
 
+**[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3866243759)**
+
 A RimWorld mod that adds a powered hopper. While it has power, the food inside
 stays at -10°C and does not spoil.
 
