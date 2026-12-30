@@ -2,7 +2,9 @@
 <Defs>
 
   <!-- Everything the higher tiers share with vanilla's GravshipShieldGenerator. Each tier adds its own power and
-       shield comps, because RimWorld appends inherited comps and cannot override one field inside them. -->
+       shield comps, because RimWorld appends inherited comps and cannot override one field inside them.
+       The tiers are spelled out in the defNames: the game joins a defName with the thing's ID number and reads the
+       trailing digits back on load, so a defName ending in a digit corrupts the ID. -->
   <ThingDef Name="TieredGravshipShieldBase" ParentName="GravshipComponentBase" Abstract="True">
     <graphicData>
       <graphicClass>Graphic_Single</graphicClass>
@@ -50,11 +52,11 @@
 
   <!-- Tier 2: twice the shield capacity and power draw of the vanilla generator. -->
   <ThingDef ParentName="TieredGravshipShieldBase">
-    <defName>GravshipShieldGeneratorT2</defName>
+    <defName>GravshipShieldGeneratorTierTwo</defName>
     <label>gravship shield generator (tier 2)</label>
     <description>An advanced gravship shielding device with twice the shield capacity of the standard model and a wider field. Its reinforced grav-field projectors sustain heavier impacts before collapsing. Those inside can still shoot out.\n\nIt must be charged before use. It can't be built, only found as a rare gravship upgrade. One gravship can support two tier 2 shield generators.</description>
     <graphicData>
-      <texPath>Things/Building/GravshipShieldGeneratorT2</texPath>
+      <texPath>Things/Building/GravshipShieldGeneratorTierTwo</texPath>
     </graphicData>
     <specialDisplayRadius>32.9</specialDisplayRadius><!-- keep equal to the shield radius below -->
     <statBases>
@@ -97,11 +99,11 @@
 
   <!-- Tier 3: four times the shield capacity and power draw of the vanilla generator. -->
   <ThingDef ParentName="TieredGravshipShieldBase">
-    <defName>GravshipShieldGeneratorT3</defName>
+    <defName>GravshipShieldGeneratorTierThree</defName>
     <label>gravship shield generator (tier 3)</label>
     <description>The pinnacle of portable grav-field shielding. It can absorb four times the punishment of a standard model before failing, and its field is wide enough for the largest gravships. Those inside can still shoot out.\n\nIt must be charged before use. It can't be built, only found as a rare gravship upgrade. One gravship can support two tier 3 shield generators.</description>
     <graphicData>
-      <texPath>Things/Building/GravshipShieldGeneratorT3</texPath>
+      <texPath>Things/Building/GravshipShieldGeneratorTierThree</texPath>
     </graphicData>
     <specialDisplayRadius>40.9</specialDisplayRadius><!-- keep equal to the shield radius below -->
     <statBases>

@@ -16,8 +16,8 @@ Measured from vanilla's `GravshipShieldGenerator` (192 x 192, 64 px per tile).
 Run from the mod folder:
 
 ```shell
-rsvg-convert -w 384 -h 384 Art/assets/tier-2/top.svg -o 1.6/Textures/Things/Building/GravshipShieldGeneratorT2.png
-rsvg-convert -w 384 -h 384 Art/assets/tier-3/top.svg -o 1.6/Textures/Things/Building/GravshipShieldGeneratorT3.png
+rsvg-convert -w 384 -h 384 Art/assets/tier-2/top.svg -o 1.6/Textures/Things/Building/GravshipShieldGeneratorTierTwo.png
+rsvg-convert -w 384 -h 384 Art/assets/tier-3/top.svg -o 1.6/Textures/Things/Building/GravshipShieldGeneratorTierThree.png
 rsvg-convert -w 1280 -h 720 Art/Preview.svg -o About/Preview.png
 ```
 

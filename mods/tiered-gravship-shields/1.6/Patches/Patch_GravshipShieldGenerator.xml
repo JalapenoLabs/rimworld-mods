@@ -14,8 +14,8 @@
   <Operation Class="PatchOperationAdd">
     <xpath>Defs/ThingDef/comps/li/linkableFacilities[li="GravshipShieldGenerator"]</xpath>
     <value>
-      <li>GravshipShieldGeneratorT2</li>
-      <li>GravshipShieldGeneratorT3</li>
+      <li>GravshipShieldGeneratorTierTwo</li>
+      <li>GravshipShieldGeneratorTierThree</li>
     </value>
   </Operation>
 
@@ -30,7 +30,7 @@
           <fixedParams>
             <filter>
               <thingDefs>
-                <li>GravshipShieldGeneratorT2</li>
+                <li>GravshipShieldGeneratorTierTwo</li>
               </thingDefs>
             </filter>
             <countRange>1</countRange>
@@ -43,7 +43,7 @@
           <fixedParams>
             <filter>
               <thingDefs>
-                <li>GravshipShieldGeneratorT3</li>
+                <li>GravshipShieldGeneratorTierThree</li>
               </thingDefs>
             </filter>
             <countRange>1</countRange>
