@@ -1,5 +1,7 @@
 # Neb's Tiered Gravship Shields
 
+**[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3866243593)**
+
 A RimWorld mod that adds two stronger gravship shield generators, found as rare
 gravship upgrades. The vanilla generator becomes tier 1.
 
