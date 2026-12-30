@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <!-- Drawn with an additive shader, so dark areas are invisible. The game spins it. -->
+  <defs>
+    <radialGradient id="halo">
+      <stop offset="0" stop-color="#ff5a2e" stop-opacity="0.95"/>
+      <stop offset="0.35" stop-color="#ff3a1c" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#c81408" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="core">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.5" stop-color="#ffe0b8"/>
+      <stop offset="1" stop-color="#ff7a3c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ray">
+      <stop offset="0" stop-color="#ffd9b0"/>
+      <stop offset="0.4" stop-color="#ff7a45" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#ff3a1c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="64" cy="64" r="44" fill="url(#halo)"/>
+  <g fill="url(#ray)">
+    <ellipse cx="64" cy="64" rx="62" ry="3.500"/>
+    <ellipse cx="64" cy="64" rx="3.500" ry="62"/>
+    <ellipse cx="64" cy="64" rx="42" ry="3" transform="rotate(45 64 64)"/>
+    <ellipse cx="64" cy="64" rx="42" ry="3" transform="rotate(-45 64 64)"/>
+    <ellipse cx="64" cy="64" rx="30" ry="2.500" transform="rotate(20 64 64)"/>
+    <ellipse cx="64" cy="64" rx="30" ry="2.500" transform="rotate(-70 64 64)"/>
+  </g>
+  <circle cx="64" cy="64" r="17" fill="url(#core)"/>
+</svg>

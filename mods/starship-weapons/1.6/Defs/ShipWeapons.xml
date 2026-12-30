@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Both weapons go inside the hull. The grav engine link is what tells a weapon which cells are its own ship, and
+       its maxSimultaneous is the limit per ship. Patches/GravEngine.xml adds them to the engine's list. -->
+  <ThingDef Name="StarshipWeapons_ShipWeaponBase" ParentName="BuildingBase" Abstract="True">
+    <techLevel>Spacer</techLevel>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <tickerType>Normal</tickerType>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <fillPercent>0.5</fillPercent>
+    <canOverlapZones>false</canOverlapZones>
+    <castEdgeShadows>true</castEdgeShadows>
+    <stealable>false</stealable>
+    <rotatable>true</rotatable>
+    <genericMarketSellable>false</genericMarketSellable>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <terrainAffordanceNeeded>Substructure</terrainAffordanceNeeded>
+    <designationCategory>Odyssey</designationCategory>
+    <uiOrder>2300</uiOrder>
+    <constructionSkillPrerequisite>8</constructionSkillPrerequisite>
+    <thingCategories>
+      <li>BuildingsSecurity</li>
+    </thingCategories>
+    <statBases>
+      <Flammability>0.3</Flammability>
+      <Beauty>-10</Beauty>
+      <Mass>80</Mass>
+    </statBases>
+    <building>
+      <ai_combatDangerous>true</ai_combatDangerous>
+    </building>
+    <comps>
+      <li Class="CompProperties_Forbiddable"/>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="CompProperties_Breakdownable"/>
+      <li Class="CompProperties_Stunnable">
+        <affectedDamageDefs>
+          <li>Stun</li>
+          <li>EMP</li>
+        </affectedDamageDefs>
+      </li>
+    </comps>
+    <placeWorkers>
+      <li>PlaceWorker_TurretTop</li>
+    </placeWorkers>
+  </ThingDef>
+
+  <!-- ================================ Phaser array ================================ -->
+
+  <ThingDef ParentName="StarshipWeapons_ShipWeaponBase">
+    <defName>StarshipWeapons_PhaserArray</defName>
+    <label>phaser array</label>
+    <description>A crewed beam weapon for gravships. It sits inside the hull and fires out through the top of the ship, so the ship around it never blocks the shot. The beam sweeps across the target, burning everything it passes over.\n\nIt reaches across the whole map but can't aim at anything close. Walls and rock outside the ship stop the beam. A better shooter keeps it on target, and it must recharge between shots.\n\nWorks in space. A gravship can support four phaser arrays.</description>
+    <thingClass>StarshipWeapons.Building_PhaserArray</thingClass>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Building/StarshipWeapons/PhaserArray_Base</texPath>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <uiIconPath>Things/Building/StarshipWeapons/PhaserArray_MenuIcon</uiIconPath>
+    <size>(2,2)</size>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <WorkToBuild>8000</WorkToBuild>
+    </statBases>
+    <costList>
+      <Steel>150</Steel>
+      <Plasteel>100</Plasteel>
+      <GravlitePanel>40</GravlitePanel>
+      <ComponentSpacer>4</ComponentSpacer>
+    </costList>
+    <building>
+      <turretGunDef>StarshipWeapons_PhaserEmitter</turretGunDef>
+      <turretBurstWarmupTime>3</turretBurstWarmupTime>
+      <turretBurstCooldownTime>14</turretBurstCooldownTime>
+      <turretTopDrawSize>1.2</turretTopDrawSize>
+    </building>
+    <comps>
+      <li Class="CompProperties_Mannable">
+        <manWorkType>Violent</manWorkType>
+      </li>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>1500</basePowerConsumption>
+        <idlePowerDraw>100</idlePowerDraw>
+        <shortCircuitInRain>false</shortCircuitInRain>
+      </li>
+      <li Class="CompProperties_GravshipFacility">
+        <requiresLOS>false</requiresLOS>
+        <maxSimultaneous>4</maxSimultaneous>
+        <maxDistance>500</maxDistance>
+      </li>
+    </comps>
+    <placeWorkers>
+      <li>PlaceWorker_PreventInteractionSpotOverlap</li>
+    </placeWorkers>
+    <researchPrerequisites>
+      <li>StarshipWeapons_Phasers</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseArtilleryWeapon">
+    <defName>StarshipWeapons_PhaserEmitter</defName>
+    <label>phaser emitter</label>
+    <description>The beam emitter of a phaser array.</description>
+    <techLevel>Spacer</techLevel>
+    <graphicData>
+      <texPath>Things/Building/StarshipWeapons/PhaserArray_Emitter</texPath>
+    </graphicData>
+    <verbs>
+      <li>
+        <verbClass>StarshipWeapons.Verb_PhaserBeam</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <requireLineOfSight>false</requireLineOfSight>
+        <minRange>29.9</minRange>
+        <range>500</range>
+        <burstShotCount>12</burstShotCount>
+        <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+        <showBurstShotStats>false</showBurstShotStats>
+        <beamDamageDef>StarshipWeapons_PhaserBurn</beamDamageDef>
+        <beamWidth>5</beamWidth>
+        <beamCurvature>0.6</beamCurvature>
+        <!-- How many cells off target an unskilled gunner's sweep can land at long range. -->
+        <beamMaxDeviation>4</beamMaxDeviation>
+        <beamMoteDef>StarshipWeapons_Mote_PhaserBeam</beamMoteDef>
+        <beamEndEffecterDef>StarshipWeapons_PhaserImpact</beamEndEffecterDef>
+        <beamGroundFleckDef>StarshipWeapons_Fleck_PhaserScorch</beamGroundFleckDef>
+        <beamFleckChancePerTick>0.32</beamFleckChancePerTick>
+        <!-- From the middle of the array to the emitter's lens. -->
+        <beamStartOffset>0.45</beamStartOffset>
+        <beamChanceToStartFire>0.1</beamChanceToStartFire>
+        <beamChanceToAttachFire>0.2</beamChanceToAttachFire>
+        <beamFireSizeRange>0.3~0.6</beamFireSizeRange>
+        <highlightColor>(1, 0.3, 0.25)</highlightColor>
+        <soundCastBeam>StarshipWeapons_PhaserBeam</soundCastBeam>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+      </li>
+    </verbs>
+  </ThingDef>
+
+  <!-- ============================== Photon launcher =============================== -->
+
+  <ThingDef ParentName="StarshipWeapons_ShipWeaponBase">
+    <defName>StarshipWeapons_PhotonLauncher</defName>
+    <label>photon launcher</label>
+    <description>A gravship torpedo launcher with six tubes. It sits inside the hull and launches up over the ship, so it works under a roof. It fires photon torpedoes or any mortar shell, more than twice as accurately as a mortar.\n\nHaulers load the tubes ahead of time and nobody needs to man it. Order a target and it launches one salvo. It never fires by itself. Like a mortar, it can't hit anything close or under a mountain.\n\nWorks in space. A gravship can support two photon launchers.</description>
+    <thingClass>StarshipWeapons.Building_PhotonLauncher</thingClass>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Building/StarshipWeapons/PhotonLauncher_Base</texPath>
+      <drawSize>(2,3)</drawSize>
+    </graphicData>
+    <uiIconPath>Things/Building/StarshipWeapons/PhotonLauncher_MenuIcon</uiIconPath>
+    <size>(2,3)</size>
+    <statBases>
+      <MaxHitPoints>350</MaxHitPoints>
+      <WorkToBuild>9000</WorkToBuild>
+    </statBases>
+    <costList>
+      <Steel>250</Steel>
+      <Plasteel>80</Plasteel>
+      <GravlitePanel>40</GravlitePanel>
+      <ComponentIndustrial>6</ComponentIndustrial>
+      <ComponentSpacer>2</ComponentSpacer>
+    </costList>
+    <inspectorTabs>
+      <li>ITab_Shells</li>
+    </inspectorTabs>
+    <building>
+      <turretGunDef>StarshipWeapons_PhotonTubes</turretGunDef>
+      <turretBurstWarmupTime>3</turretBurstWarmupTime>
+      <turretBurstCooldownTime>12</turretBurstCooldownTime>
+      <turretTopDrawSize>0.7</turretTopDrawSize>
+      <fixedStorageSettings>
+        <filter>
+          <categories>
+            <li>MortarShells</li>
+            <li>StarshipWeapons_Torpedoes</li>
+          </categories>
+        </filter>
+      </fixedStorageSettings>
+      <defaultStorageSettings>
+        <filter>
+          <categories>
+            <li>MortarShells</li>
+            <li>StarshipWeapons_Torpedoes</li>
+          </categories>
+          <disallowedThingDefs>
+            <li>Shell_Firefoam</li>
+            <li>Shell_AntigrainWarhead</li>
+          </disallowedThingDefs>
+        </filter>
+      </defaultStorageSettings>
+    </building>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>250</basePowerConsumption>
+        <shortCircuitInRain>false</shortCircuitInRain>
+      </li>
+      <li Class="CompProperties_GravshipFacility">
+        <requiresLOS>false</requiresLOS>
+        <maxSimultaneous>2</maxSimultaneous>
+        <maxDistance>500</maxDistance>
+      </li>
+      <li Class="StarshipWeapons.CompProperties_TorpedoMagazine">
+        <capacity>6</capacity>
+        <roundDrawSize>0.62</roundDrawSize>
+        <tubePositions>
+          <li>(-0.5, -0.8)</li>
+          <li>(0.5, -0.8)</li>
+          <li>(-0.5, -0.05)</li>
+          <li>(0.5, -0.05)</li>
+          <li>(-0.5, 0.7)</li>
+          <li>(0.5, 0.7)</li>
+        </tubePositions>
+      </li>
+    </comps>
+    <researchPrerequisites>
+      <li>StarshipWeapons_PhotonTorpedoes</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseArtilleryWeapon">
+    <defName>StarshipWeapons_PhotonTubes</defName>
+    <label>photon tubes</label>
+    <description>The launch tubes of a photon launcher.</description>
+    <techLevel>Spacer</techLevel>
+    <graphicData>
+      <texPath>Things/Building/StarshipWeapons/PhotonLauncher_Sensor</texPath>
+    </graphicData>
+    <verbs>
+      <li>
+        <verbClass>StarshipWeapons.Verb_LaunchTorpedo</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <requireLineOfSight>false</requireLineOfSight>
+        <minRange>29.9</minRange>
+        <range>500</range>
+        <!-- A mortar's is 9. -->
+        <forcedMissRadius>4</forcedMissRadius>
+        <!-- The salvo size set on the launcher decides how many it fires. -->
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>40</ticksBetweenBurstShots>
+        <showBurstShotStats>false</showBurstShotStats>
+        <soundCast>StarshipWeapons_TorpedoLaunch</soundCast>
+        <muzzleFlashScale>9</muzzleFlashScale>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+      </li>
+    </verbs>
+  </ThingDef>
+
+</Defs>

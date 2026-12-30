@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- Hard Burn's weapon component is what puts a building into its ship battles. Both weapons fire over their own
+       hull, so they cover every direction. HardBurnCompat.cs handles the gunner and the torpedo tubes. -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="StarshipWeapons_PhaserArray"]/comps</xpath>
+    <value>
+      <li Class="HardBurn.CompProperties_HBShipWeapon" MayRequire="cjessop.hardburnoverhaul">
+        <role>Laser</role>
+        <encounterPoints>110</encounterPoints>
+        <projectile>StarshipWeapons_HB_Phaser</projectile>
+        <fireSound>HB_Shot_PulseLaser</fireSound>
+        <beamColor>(1, 0.2, 0.14)</beamColor>
+        <muzzleSpeed>300000000</muzzleSpeed>
+        <cooldownSeconds>10</cooldownSeconds>
+        <sigmaMilliradians>0.05</sigmaMilliradians>
+        <maxRangeKm>45</maxRangeKm>
+        <arcHalfWidthDeg>180</arcHalfWidthDeg>
+        <heatPerShotMJ>45</heatPerShotMJ>
+        <ammoPerShot>0</ammoPerShot>
+        <cookOffDamagePerRound>0</cookOffDamagePerRound>
+      </li>
+    </value>
+  </Operation>
+
+  <!-- ammoPerShot is 0 because the rounds are in our own tubes. Hard Burn would look for them in a fuel tank. -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="StarshipWeapons_PhotonLauncher"]/comps</xpath>
+    <value>
+      <li Class="HardBurn.CompProperties_HBShipWeapon" MayRequire="cjessop.hardburnoverhaul">
+        <role>Torpedo</role>
+        <encounterPoints>110</encounterPoints>
+        <projectile>StarshipWeapons_HB_Shell</projectile>
+        <fireSound>StarshipWeapons_TorpedoLaunch</fireSound>
+        <muzzleSpeed>400</muzzleSpeed>
+        <cooldownSeconds>15</cooldownSeconds>
+        <maxRangeKm>80</maxRangeKm>
+        <arcHalfWidthDeg>180</arcHalfWidthDeg>
+        <salvo>1</salvo>
+        <torpedoAccel>220</torpedoAccel>
+        <torpedoFuelSeconds>40</torpedoFuelSeconds>
+        <torpedoLaunchSpeed>400</torpedoLaunchSpeed>
+        <seekerQuality>0.75</seekerQuality>
+        <heatPerShotMJ>1</heatPerShotMJ>
+        <ammoPerShot>0</ammoPerShot>
+        <cookOffDamagePerRound>0</cookOffDamagePerRound>
+      </li>
+    </value>
+  </Operation>
+
+  <!-- What each kind of round becomes. Any other shell, modded ones included, counts as a plain mortar shell. -->
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/ThingDef[defName="StarshipWeapons_PhotonTorpedo"]</xpath>
+    <value>
+      <li Class="HardBurn.HB_AmmoExtension" MayRequire="cjessop.hardburnoverhaul">
+        <projectile>StarshipWeapons_HB_PhotonTorpedo</projectile>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/ThingDef[defName="Shell_EMP"]</xpath>
+    <value>
+      <li Class="HardBurn.HB_AmmoExtension" MayRequire="cjessop.hardburnoverhaul">
+        <projectile>StarshipWeapons_HB_EmpShell</projectile>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/ThingDef[defName="Shell_AntigrainWarhead"]</xpath>
+    <value>
+      <li Class="HardBurn.HB_AmmoExtension" MayRequire="cjessop.hardburnoverhaul">
+        <projectile>StarshipWeapons_HB_AntigrainShell</projectile>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/ThingDef[defName="Shell_Smoke"]</xpath>
+    <value>
+      <li Class="HardBurn.HB_AmmoExtension" MayRequire="cjessop.hardburnoverhaul">
+        <projectile>StarshipWeapons_HB_InertShell</projectile>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/ThingDef[defName="Shell_Firefoam"]</xpath>
+    <value>
+      <li Class="HardBurn.HB_AmmoExtension" MayRequire="cjessop.hardburnoverhaul">
+        <projectile>StarshipWeapons_HB_InertShell</projectile>
+      </li>
+    </value>
+  </Operation>
+
+</Patch>

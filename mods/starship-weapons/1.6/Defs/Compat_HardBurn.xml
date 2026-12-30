@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- What the weapons do to an enemy ship in a Hard Burn battle. Patches/HardBurn.xml puts them to use. -->
+
+  <!-- Hard Burn's pulse laser pierces 35 mm. Its beams get their energy from this mass at the speed of light: 4 MJ. -->
+  <HardBurn.HB_ProjectileDef MayRequire="cjessop.hardburnoverhaul">
+    <defName>StarshipWeapons_HB_Phaser</defName>
+    <label>phaser beam</label>
+    <description>A sustained phaser beam. It hits instantly and can't be dodged.</description>
+    <penetrationMm>50</penetrationMm>
+    <massKg>0.0000000000889</massKg>
+    <speed>300000000</speed>
+    <calibreMm>30</calibreMm>
+    <spallFragments>3</spallFragments>
+    <pawnDamage>25~55</pawnDamage>
+    <pawnArmorPenetration>0.7</pawnArmorPenetration>
+    <holeDrag>0.3</holeDrag>
+    <traceColor>(1, 0.2, 0.14)</traceColor>
+    <beam>true</beam>
+  </HardBurn.HB_ProjectileDef>
+
+  <!-- Hard Burn's own torpedo carries 60 kg and costs more. -->
+  <HardBurn.HB_ProjectileDef MayRequire="cjessop.hardburnoverhaul">
+    <defName>StarshipWeapons_HB_PhotonTorpedo</defName>
+    <label>photon torpedo</label>
+    <description>A torpedo with a small antimatter warhead that detonates on contact with the hull.</description>
+    <penetrationMm>30</penetrationMm>
+    <massKg>120</massKg>
+    <speed>700</speed>
+    <calibreMm>300</calibreMm>
+    <explosiveKg>35</explosiveKg>
+    <spallFragments>0</spallFragments>
+    <pawnDamage>60~110</pawnDamage>
+    <holeDrag>0.6</holeDrag>
+    <traceColor>(1, 0.35, 0.2)</traceColor>
+    <impactSound>Explosion_Bomb</impactSound>
+  </HardBurn.HB_ProjectileDef>
+
+  <HardBurn.HB_ProjectileDef MayRequire="cjessop.hardburnoverhaul">
+    <defName>StarshipWeapons_HB_Shell</defName>
+    <label>mortar shell</label>
+    <description>A mortar shell fired from a ship's torpedo tube. It bursts on the outer hull.</description>
+    <penetrationMm>10</penetrationMm>
+    <massKg>20</massKg>
+    <speed>600</speed>
+    <calibreMm>120</calibreMm>
+    <explosiveKg>8</explosiveKg>
+    <spallFragments>4</spallFragments>
+    <pawnDamage>30~60</pawnDamage>
+    <holeDrag>0.6</holeDrag>
+    <traceColor>(1, 0.7, 0.4)</traceColor>
+    <impactSound>Explosion_Bomb</impactSound>
+  </HardBurn.HB_ProjectileDef>
+
+  <HardBurn.HB_ProjectileDef MayRequire="cjessop.hardburnoverhaul">
+    <defName>StarshipWeapons_HB_EmpShell</defName>
+    <label>EMP shell</label>
+    <description>A mortar shell that disables ship systems and weapons near the hit for a short time.</description>
+    <penetrationMm>10</penetrationMm>
+    <massKg>20</massKg>
+    <speed>600</speed>
+    <calibreMm>120</calibreMm>
+    <explosiveKg>1</explosiveKg>
+    <empRadiusCells>3.5</empRadiusCells>
+    <empSeconds>20</empSeconds>
+    <spallFragments>0</spallFragments>
+    <pawnDamage>5~15</pawnDamage>
+    <holeDrag>0.6</holeDrag>
+    <traceColor>(0.55, 0.8, 1)</traceColor>
+    <impactSound>Explosion_EMP</impactSound>
+  </HardBurn.HB_ProjectileDef>
+
+  <HardBurn.HB_ProjectileDef MayRequire="cjessop.hardburnoverhaul">
+    <defName>StarshipWeapons_HB_AntigrainShell</defName>
+    <label>antigrain warhead</label>
+    <description>An antigrain warhead fired from a ship's torpedo tube.</description>
+    <penetrationMm>40</penetrationMm>
+    <massKg>30</massKg>
+    <speed>600</speed>
+    <calibreMm>120</calibreMm>
+    <explosiveKg>150</explosiveKg>
+    <spallFragments>0</spallFragments>
+    <pawnDamage>150~300</pawnDamage>
+    <holeDrag>0.6</holeDrag>
+    <traceColor>(1, 0.9, 0.6)</traceColor>
+    <impactSound>Explosion_Bomb</impactSound>
+  </HardBurn.HB_ProjectileDef>
+
+  <!-- Smoke and firefoam do nothing to a ship beyond the knock of the shell arriving. -->
+  <HardBurn.HB_ProjectileDef MayRequire="cjessop.hardburnoverhaul">
+    <defName>StarshipWeapons_HB_InertShell</defName>
+    <label>non-explosive shell</label>
+    <description>A shell with no explosive. It dents the hull.</description>
+    <penetrationMm>10</penetrationMm>
+    <massKg>20</massKg>
+    <speed>600</speed>
+    <calibreMm>120</calibreMm>
+    <spallFragments>0</spallFragments>
+    <pawnDamage>10~20</pawnDamage>
+    <holeDrag>0.6</holeDrag>
+    <traceColor>(0.8, 0.8, 0.8)</traceColor>
+  </HardBurn.HB_ProjectileDef>
+
+</Defs>

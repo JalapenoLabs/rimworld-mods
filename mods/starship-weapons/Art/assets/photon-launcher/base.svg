@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 192">
+  <!-- Fires toward the top. The game draws each loaded round in its cradle, at the tubePositions in ShipWeapons.xml:
+       columns at x 32 and 96, rows at y 51, 99 and 147. -->
+  <defs>
+    <linearGradient id="plate" x1="0.35" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#7f8e98"/>
+      <stop offset="0.55" stop-color="#5f6c76"/>
+      <stop offset="1" stop-color="#47525b"/>
+    </linearGradient>
+    <linearGradient id="raised" x1="0.35" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#a9b5bc"/>
+      <stop offset="1" stop-color="#717e88"/>
+    </linearGradient>
+    <linearGradient id="recess" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#171b1f"/>
+      <stop offset="1" stop-color="#2b3238"/>
+    </linearGradient>
+  </defs>
+
+  <g id="chassis" stroke="#0a0b0a" stroke-linejoin="round">
+    <path d="M14 3 H114 L125 14 V178 L114 189 H14 L3 178 V14 Z" fill="url(#plate)" stroke-width="4"/>
+    <path d="M8 90 V16 L16 8 H112 L120 16 V90" fill="none" stroke="#a9b5bc" stroke-opacity="0.45" stroke-width="1.500"/>
+  </g>
+
+  <g id="tubes" stroke="#0a0b0a">
+    <rect x="8" y="13" width="48" height="166" rx="7" fill="url(#raised)" stroke-width="2.500"/>
+    <rect x="13" y="22" width="38" height="152" rx="5" fill="url(#recess)" stroke-width="2"/>
+    <path d="M13 22 V14 Q32 4 51 14 V22 Z" fill="#241310" stroke-width="2"/>
+    <path d="M19 17.500 Q32 11 45 17.500" fill="none" stroke="#ff5a3c" stroke-width="3" stroke-linecap="round"/>
+    <path d="M14 39.2 H21 M43 39.2 H50 M14 63.2 H21 M43 63.2 H50" stroke="#87949d" stroke-width="3.500"/>
+    <path d="M14 87.2 H21 M43 87.2 H50 M14 111.2 H21 M43 111.2 H50" stroke="#87949d" stroke-width="3.500"/>
+    <path d="M14 135.2 H21 M43 135.2 H50 M14 159.2 H21 M43 159.2 H50" stroke="#87949d" stroke-width="3.500"/>
+    <path d="M13 75.200 H51 M13 123.200 H51" stroke="#0a0b0a" stroke-opacity="0.6" stroke-width="1.500"/>
+    <rect x="72" y="13" width="48" height="166" rx="7" fill="url(#raised)" stroke-width="2.500"/>
+    <rect x="77" y="22" width="38" height="152" rx="5" fill="url(#recess)" stroke-width="2"/>
+    <path d="M77 22 V14 Q96 4 115 14 V22 Z" fill="#241310" stroke-width="2"/>
+    <path d="M83 17.500 Q96 11 109 17.500" fill="none" stroke="#ff5a3c" stroke-width="3" stroke-linecap="round"/>
+    <path d="M78 39.2 H85 M107 39.2 H114 M78 63.2 H85 M107 63.2 H114" stroke="#87949d" stroke-width="3.500"/>
+    <path d="M78 87.2 H85 M107 87.2 H114 M78 111.2 H85 M107 111.2 H114" stroke="#87949d" stroke-width="3.500"/>
+    <path d="M78 135.2 H85 M107 135.2 H114 M78 159.2 H85 M107 159.2 H114" stroke="#87949d" stroke-width="3.500"/>
+    <path d="M77 75.200 H115 M77 123.200 H115" stroke="#0a0b0a" stroke-opacity="0.6" stroke-width="1.500"/>
+  </g>
+
+  <g id="spine" stroke="#0a0b0a">
+    <rect x="58" y="16" width="12" height="160" rx="2" fill="#39434b" stroke-width="2"/>
+    <path d="M64 24 V60 M64 132 V168" stroke="#ff5a3c" stroke-opacity="0.85" stroke-width="2.500" stroke-dasharray="6 5"/>
+    <circle cx="64" cy="96" r="19" fill="url(#raised)" stroke-width="2.500"/>
+    <circle cx="64" cy="96" r="13" fill="url(#recess)" stroke-width="1.500"/>
+  </g>
+
+  <g id="rear-hatches" stroke="#0a0b0a" stroke-width="1.800">
+    <rect x="14" y="177" width="36" height="8" rx="2" fill="#2b3238"/>
+    <rect x="78" y="177" width="36" height="8" rx="2" fill="#2b3238"/>
+    <path d="M20 181 H28 M100 181 H108" stroke="#ffb35c" stroke-width="2.200"/>
+  </g>
+</svg>

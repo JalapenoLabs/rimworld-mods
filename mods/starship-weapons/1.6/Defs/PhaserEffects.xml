@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- The game's beam damage, made to work on buildings. Its own does a fifth to them. -->
+  <DamageDef>
+    <defName>StarshipWeapons_PhaserBurn</defName>
+    <label>phaser burn</label>
+    <workerClass>DamageWorker_AddInjury</workerClass>
+    <externalViolence>true</externalViolence>
+    <deathMessage>{0} has been killed by a phaser.</deathMessage>
+    <hediff>BeamWound</hediff>
+    <harmAllLayersUntilOutside>true</harmAllLayersUntilOutside>
+    <impactSoundType>Bullet</impactSoundType>
+    <armorCategory>Heat</armorCategory>
+    <overkillPctToDestroyPart>0~0.7</overkillPctToDestroyPart>
+    <isRanged>true</isRanged>
+    <makesAnimalsFlee>true</makesAnimalsFlee>
+    <defaultDamage>24</defaultDamage>
+    <defaultArmorPenetration>0.5</defaultArmorPenetration>
+    <buildingDamageFactor>1.5</buildingDamageFactor>
+  </DamageDef>
+
+  <!-- The Tesseron's beam in red, and a little thicker. The first drawSize number is the thickness. Leave the second at 1,
+       because the game multiplies the beam's length by it. -->
+  <ThingDef ParentName="MoteBase">
+    <defName>StarshipWeapons_Mote_PhaserBeam</defName>
+    <thingClass>MoteDualAttached</thingClass>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <drawOffscreen>true</drawOffscreen>
+    <mote>
+      <fadeInTime>0.2</fadeInTime>
+      <fadeOutTime>0.3</fadeOutTime>
+      <solidTime>999999</solidTime>
+      <needsMaintenance>true</needsMaintenance>
+      <rotateTowardsTarget>true</rotateTowardsTarget>
+      <scaleToConnectTargets>true</scaleToConnectTargets>
+      <fadeOutUnmaintained>true</fadeOutUnmaintained>
+    </mote>
+    <graphicData>
+      <texPath>Things/Mote/GraserBeam</texPath>
+      <borderMipMaps>true</borderMipMaps>
+      <graphicClass>Graphic_MoteWithAgeSecs</graphicClass>
+      <shaderType>MoteBeam</shaderType>
+      <color>(1, 0.12, 0.08)</color>
+      <drawSize>(1.4,1)</drawSize>
+      <shaderParameters>
+        <_ExtraTexA>/Things/Mote/BeamSecondaryNoise_A</_ExtraTexA>
+        <_ExtraTexB>/Things/Mote/BeamSecondaryNoise_B</_ExtraTexB>
+        <_ScrollSpeedA>-4</_ScrollSpeedA>
+        <_ScrollSpeedB>3</_ScrollSpeedB>
+        <_Intensity>2</_Intensity>
+      </shaderParameters>
+    </graphicData>
+  </ThingDef>
+
+  <!-- Where the beam lands: smoke, sparks and a glow, with the Tesseron's own rates. Its effect needs Biotech, so this one
+       is built from base game parts. -->
+  <EffecterDef>
+    <defName>StarshipWeapons_PhaserImpact</defName>
+    <children>
+      <li>
+        <subEffecterClass>SubEffecter_SprayerChance</subEffecterClass>
+        <fleckDef>Smoke</fleckDef>
+        <chancePerTick>0.4</chancePerTick>
+        <scale>0.6~1.1</scale>
+        <spawnLocType>OnSource</spawnLocType>
+        <absoluteAngle>true</absoluteAngle>
+        <angle>30~70</angle>
+        <speed>0.2~0.35</speed>
+      </li>
+      <li>
+        <subEffecterClass>SubEffecter_SprayerChance</subEffecterClass>
+        <positionRadius>0.1</positionRadius>
+        <moteDef>Mote_SparkThrownFast</moteDef>
+        <spawnLocType>OnSource</spawnLocType>
+        <chancePerTick>0.9</chancePerTick>
+        <speed>3.3~5</speed>
+        <scale>0.1~0.2</scale>
+        <angle>88~104</angle>
+        <fleckUsesAngleForVelocity>true</fleckUsesAngleForVelocity>
+      </li>
+      <li>
+        <subEffecterClass>SubEffecter_SprayerChance</subEffecterClass>
+        <positionRadius>0.1</positionRadius>
+        <spawnLocType>OnSource</spawnLocType>
+        <fleckDef>StarshipWeapons_Fleck_PhaserGlow</fleckDef>
+        <chancePerTick>0.5</chancePerTick>
+        <scale>0.8</scale>
+      </li>
+    </children>
+  </EffecterDef>
+
+  <FleckDef ParentName="FleckBase_Thrown">
+    <defName>StarshipWeapons_Fleck_PhaserGlow</defName>
+    <altitudeLayer>LightingOverlay</altitudeLayer>
+    <fadeInTime>0.01</fadeInTime>
+    <solidTime>0.105</solidTime>
+    <fadeOutTime>0.04</fadeOutTime>
+    <graphicData>
+      <graphicClass>Graphic_Fleck</graphicClass>
+      <texPath>Things/Mote/BeamGlow</texPath>
+      <shaderType>MoteGlow</shaderType>
+      <drawSize>6</drawSize>
+      <color>(1, 0.2, 0.14, 0.75)</color>
+    </graphicData>
+  </FleckDef>
+
+  <!-- The scorch mark the sweep leaves on the ground. -->
+  <FleckDef ParentName="FleckBase">
+    <defName>StarshipWeapons_Fleck_PhaserScorch</defName>
+    <altitudeLayer>MoteLow</altitudeLayer>
+    <fadeInTime>0.1</fadeInTime>
+    <solidTime>8</solidTime>
+    <fadeOutTime>2</fadeOutTime>
+    <graphicData>
+      <graphicClass>Graphic_Fleck</graphicClass>
+      <texPath>Things/Mote/StarshipWeapons/PhaserScorch</texPath>
+      <shaderType>Transparent</shaderType>
+      <drawSize>0.8</drawSize>
+    </graphicData>
+  </FleckDef>
+
+  <!-- The Tesseron's beam without the clip it plays when a burst ends. The phaser fires for longer, so the beam has already
+       faded out by then and that clip lands as a loud thump on its own. -->
+  <SoundDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>StarshipWeapons_PhaserBeam_Biotech</defName>
+    <sustain>true</sustain>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <priorityMode>PrioritizeNearest</priorityMode>
+    <sustainFadeoutTime>0.2</sustainFadeoutTime>
+    <subSounds>
+      <li>
+        <tempoAffectedByGameSpeed>true</tempoAffectedByGameSpeed>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>Weapon/Beamgraser/Fire</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>30</volumeRange>
+        <pitchRange>0.99~1.01</pitchRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <!-- Used without Biotech, which has the Tesseron's sound. It repeats Odyssey's beam repeater at that gun's own pace.
+       Patches/PhaserSound.xml switches to the Tesseron's when Biotech is there. -->
+  <SoundDef>
+    <defName>StarshipWeapons_PhaserBeam</defName>
+    <sustain>true</sustain>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <priorityMode>PrioritizeNearest</priorityMode>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>Weapon/BeamRepeater/Beam_Repeater_Shot</clipPath>
+          </li>
+        </grains>
+        <volumeRange>25</volumeRange>
+        <sustainLoop>false</sustainLoop>
+        <sustainIntervalRange>0.17~0.17</sustainIntervalRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <!-- A thump cannon with a charge lance behind it, both slowed down to sound heavier. -->
+  <SoundDef>
+    <defName>StarshipWeapons_TorpedoLaunch</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>4</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>Weapon/ThumpCannon_Fire</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>60~65</volumeRange>
+        <pitchRange>0.82~0.9</pitchRange>
+      </li>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>Weapon/ChargeLance/Fire</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>28~32</volumeRange>
+        <pitchRange>0.72~0.78</pitchRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+</Defs>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Aims to the right, like the phaser's emitter. -->
+  <defs>
+    <radialGradient id="dome" cx="0.4" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#c3ccd1"/>
+      <stop offset="1" stop-color="#5f6c76"/>
+    </radialGradient>
+  </defs>
+  <path d="M30 20 L54 25 V39 L30 44 Z" fill="#47525b" stroke="#0a0b0a" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="28" cy="32" r="15" fill="url(#dome)" stroke="#0a0b0a" stroke-width="3"/>
+  <path d="M20 32 H34" stroke="#2b3238" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="52" cy="32" rx="4" ry="6" fill="#ff7a5c" stroke="#0a0b0a" stroke-width="2"/>
+</svg>

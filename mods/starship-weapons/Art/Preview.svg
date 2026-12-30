@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Workshop cover, at 88 units per cell. The weapons and torpedoes are the real sprites, linked from assets/. -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="space" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1626"/><stop offset="0.6" stop-color="#090d17"/><stop offset="1" stop-color="#220d0a"/>
+    </linearGradient>
+    <radialGradient id="nebula">
+      <stop offset="0" stop-color="#5a1d1a" stop-opacity="0.55"/><stop offset="1" stop-color="#5a1d1a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hull" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9dacb3"/><stop offset="1" stop-color="#596770"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#434b52"/><stop offset="1" stop-color="#363d43"/>
+    </linearGradient>
+    <linearGradient id="enemy-hull" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#85766a"/><stop offset="1" stop-color="#463c35"/>
+    </linearGradient>
+    <radialGradient id="planet" cx="0.35" cy="0.25" r="0.8">
+      <stop offset="0" stop-color="#6f93a5"/><stop offset="0.55" stop-color="#2f4f60"/><stop offset="1" stop-color="#0c1821"/>
+    </radialGradient>
+    <radialGradient id="blast">
+      <stop offset="0" stop-color="#fff1ea"/><stop offset="0.22" stop-color="#ff9a76" stop-opacity="0.95"/>
+      <stop offset="0.6" stop-color="#ff3a1c" stop-opacity="0.45"/><stop offset="1" stop-color="#d21a08" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-20%" y="-80%" width="140%" height="260%"><feGaussianBlur stdDeviation="10"/></filter>
+    <clipPath id="deck"><path d="M-20 52H560L650 142V370L560 450H-20Z"/></clipPath>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#space)"/>
+  <ellipse cx="1060" cy="240" rx="420" ry="300" fill="url(#nebula)"/>
+  <g id="stars" fill="#dfe8f2"><circle cx="0" cy="322" r="1.1" opacity="0.28"/><circle cx="1101" cy="294" r="1.4" opacity="0.55"/><circle cx="604" cy="203" r="0.9" opacity="0.71"/><circle cx="180" cy="274" r="1.5" opacity="0.79"/><circle cx="490" cy="61" r="0.9" opacity="0.73"/><circle cx="758" cy="399" r="1.3" opacity="0.40"/><circle cx="394" cy="573" r="0.6" opacity="0.38"/><circle cx="737" cy="513" r="0.6" opacity="0.50"/><circle cx="1135" cy="376" r="0.7" opacity="0.65"/><circle cx="1228" cy="231" r="2.0" opacity="0.26"/><circle cx="918" cy="582" r="2.0" opacity="0.44"/><circle cx="213" cy="576" r="2.0" opacity="0.73"/><circle cx="1280" cy="576" r="1.2" opacity="0.42"/><circle cx="788" cy="17" r="2.0" opacity="0.79"/><circle cx="450" cy="629" r="0.6" opacity="0.68"/><circle cx="1218" cy="396" r="1.6" opacity="0.58"/><circle cx="1092" cy="312" r="2.0" opacity="0.90"/><circle cx="545" cy="584" r="1.4" opacity="0.40"/><circle cx="61" cy="37" r="1.8" opacity="0.32"/><circle cx="449" cy="397" r="1.2" opacity="0.56"/><circle cx="136" cy="273" r="0.9" opacity="0.62"/><circle cx="705" cy="666" r="0.7" opacity="0.89"/><circle cx="1272" cy="557" r="1.4" opacity="0.49"/><circle cx="1102" cy="465" r="1.4" opacity="0.45"/><circle cx="682" cy="185" r="2.0" opacity="0.62"/><circle cx="1165" cy="106" r="0.8" opacity="0.88"/><circle cx="884" cy="208" r="1.8" opacity="0.49"/><circle cx="1125" cy="348" r="1.4" opacity="0.40"/><circle cx="129" cy="575" r="1.9" opacity="0.42"/><circle cx="970" cy="245" r="1.9" opacity="0.53"/><circle cx="1" cy="15" r="0.6" opacity="0.61"/><circle cx="378" cy="582" r="1.1" opacity="0.67"/><circle cx="1267" cy="355" r="1.7" opacity="0.36"/><circle cx="837" cy="356" r="1.0" opacity="0.42"/><circle cx="636" cy="448" r="1.3" opacity="0.45"/><circle cx="629" cy="367" r="0.8" opacity="0.66"/><circle cx="1045" cy="357" r="1.4" opacity="0.39"/><circle cx="990" cy="269" r="0.8" opacity="0.62"/><circle cx="495" cy="142" r="1.4" opacity="0.85"/><circle cx="504" cy="118" r="1.9" opacity="0.79"/><circle cx="930" cy="173" r="1.0" opacity="0.40"/><circle cx="400" cy="661" r="1.6" opacity="0.62"/><circle cx="541" cy="370" r="1.3" opacity="0.73"/><circle cx="18" cy="565" r="1.8" opacity="0.26"/><circle cx="1003" cy="350" r="1.5" opacity="0.26"/><circle cx="1081" cy="702" r="1.9" opacity="0.41"/><circle cx="215" cy="265" r="1.3" opacity="0.90"/><circle cx="962" cy="338" r="0.9" opacity="0.62"/><circle cx="774" cy="715" r="1.1" opacity="0.31"/><circle cx="595" cy="691" r="1.8" opacity="0.30"/><circle cx="741" cy="521" r="1.9" opacity="0.57"/><circle cx="466" cy="131" r="2.0" opacity="0.68"/><circle cx="176" cy="399" r="1.1" opacity="0.67"/><circle cx="1076" cy="20" r="1.4" opacity="0.82"/><circle cx="1034" cy="556" r="0.8" opacity="0.39"/><circle cx="955" cy="558" r="0.7" opacity="0.72"/><circle cx="1085" cy="272" r="1.1" opacity="0.58"/><circle cx="250" cy="60" r="1.4" opacity="0.76"/><circle cx="1259" cy="382" r="2.0" opacity="0.82"/><circle cx="475" cy="653" r="1.3" opacity="0.68"/><circle cx="892" cy="603" r="0.8" opacity="0.82"/><circle cx="21" cy="235" r="2.1" opacity="0.70"/><circle cx="1197" cy="561" r="0.6" opacity="0.26"/><circle cx="649" cy="0" r="1.4" opacity="0.64"/><circle cx="650" cy="350" r="1.0" opacity="0.38"/><circle cx="1022" cy="83" r="0.7" opacity="0.83"/><circle cx="517" cy="666" r="1.1" opacity="0.48"/><circle cx="1141" cy="199" r="1.3" opacity="0.52"/><circle cx="369" cy="692" r="1.5" opacity="0.33"/><circle cx="698" cy="448" r="1.6" opacity="0.32"/><circle cx="171" cy="90" r="0.8" opacity="0.78"/><circle cx="876" cy="12" r="1.4" opacity="0.50"/><circle cx="782" cy="681" r="0.8" opacity="0.73"/><circle cx="1110" cy="597" r="1.5" opacity="0.33"/><circle cx="529" cy="707" r="1.6" opacity="0.73"/><circle cx="843" cy="203" r="1.1" opacity="0.88"/><circle cx="795" cy="418" r="1.3" opacity="0.58"/><circle cx="894" cy="210" r="1.2" opacity="0.76"/><circle cx="119" cy="337" r="1.5" opacity="0.73"/><circle cx="734" cy="561" r="1.1" opacity="0.55"/><circle cx="1211" cy="90" r="0.8" opacity="0.56"/><circle cx="625" cy="586" r="1.2" opacity="0.56"/><circle cx="895" cy="532" r="1.9" opacity="0.30"/><circle cx="414" cy="659" r="1.0" opacity="0.42"/><circle cx="92" cy="620" r="0.7" opacity="0.77"/><circle cx="499" cy="316" r="1.6" opacity="0.26"/><circle cx="1188" cy="282" r="0.7" opacity="0.47"/><circle cx="688" cy="47" r="1.6" opacity="0.43"/><circle cx="538" cy="477" r="1.9" opacity="0.68"/><circle cx="475" cy="563" r="2.0" opacity="0.74"/><circle cx="156" cy="118" r="0.6" opacity="0.30"/><circle cx="10" cy="69" r="2.0" opacity="0.69"/><circle cx="914" cy="204" r="1.6" opacity="0.26"/><circle cx="1265" cy="175" r="1.8" opacity="0.75"/><circle cx="1006" cy="578" r="1.2" opacity="0.42"/><circle cx="1161" cy="470" r="0.7" opacity="0.44"/><circle cx="1130" cy="34" r="1.3" opacity="0.82"/><circle cx="1016" cy="674" r="1.5" opacity="0.39"/><circle cx="1025" cy="50" r="1.2" opacity="0.71"/><circle cx="941" cy="709" r="1.0" opacity="0.49"/><circle cx="312" cy="645" r="1.0" opacity="0.77"/><circle cx="1184" cy="60" r="2.1" opacity="0.31"/><circle cx="700" cy="297" r="0.8" opacity="0.34"/><circle cx="935" cy="385" r="1.2" opacity="0.65"/><circle cx="995" cy="549" r="2.0" opacity="0.42"/><circle cx="712" cy="184" r="0.6" opacity="0.72"/><circle cx="1167" cy="470" r="0.8" opacity="0.36"/><circle cx="835" cy="256" r="1.3" opacity="0.67"/><circle cx="809" cy="616" r="2.0" opacity="0.26"/><circle cx="535" cy="232" r="0.8" opacity="0.50"/><circle cx="433" cy="93" r="1.3" opacity="0.83"/><circle cx="501" cy="250" r="1.7" opacity="0.30"/><circle cx="1107" cy="544" r="1.6" opacity="0.50"/><circle cx="104" cy="356" r="2.0" opacity="0.39"/><circle cx="917" cy="611" r="1.8" opacity="0.68"/><circle cx="1208" cy="631" r="1.6" opacity="0.49"/><circle cx="824" cy="699" r="1.9" opacity="0.46"/><circle cx="361" cy="220" r="1.0" opacity="0.26"/><circle cx="86" cy="674" r="1.5" opacity="0.74"/><circle cx="1162" cy="404" r="0.8" opacity="0.38"/><circle cx="461" cy="509" r="1.1" opacity="0.82"/><circle cx="559" cy="334" r="1.0" opacity="0.74"/><circle cx="1224" cy="331" r="1.3" opacity="0.41"/><circle cx="500" cy="359" r="1.1" opacity="0.51"/><circle cx="686" cy="316" r="0.9" opacity="0.37"/><circle cx="1002" cy="62" r="1.3" opacity="0.62"/><circle cx="234" cy="594" r="0.9" opacity="0.74"/><circle cx="671" cy="203" r="1.2" opacity="0.54"/><circle cx="417" cy="599" r="0.7" opacity="0.38"/><circle cx="677" cy="677" r="1.3" opacity="0.63"/><circle cx="1098" cy="512" r="1.3" opacity="0.72"/><circle cx="1114" cy="539" r="0.8" opacity="0.65"/><circle cx="1159" cy="127" r="1.0" opacity="0.83"/><circle cx="125" cy="243" r="1.5" opacity="0.77"/><circle cx="990" cy="261" r="1.8" opacity="0.74"/><circle cx="889" cy="113" r="1.0" opacity="0.29"/><circle cx="848" cy="432" r="1.9" opacity="0.47"/><circle cx="756" cy="245" r="0.9" opacity="0.70"/><circle cx="358" cy="207" r="1.6" opacity="0.89"/><circle cx="1196" cy="4" r="1.2" opacity="0.67"/><circle cx="1170" cy="459" r="0.9" opacity="0.37"/><circle cx="198" cy="274" r="1.8" opacity="0.77"/><circle cx="457" cy="360" r="1.6" opacity="0.79"/><circle cx="1152" cy="152" r="1.9" opacity="0.29"/><circle cx="719" cy="539" r="1.2" opacity="0.27"/><circle cx="1187" cy="224" r="1.6" opacity="0.29"/><circle cx="766" cy="342" r="1.7" opacity="0.51"/><circle cx="1130" cy="480" r="1.7" opacity="0.78"/><circle cx="278" cy="436" r="0.7" opacity="0.37"/><circle cx="1268" cy="449" r="1.8" opacity="0.87"/></g>
+  <circle cx="1190" cy="850" r="330" fill="url(#planet)"/>
+
+  <g id="ship" stroke-linejoin="round">
+    <path d="M-20 12H578L692 126V386L578 490H-20Z" fill="#0a0b0a"/>
+    <path d="M-20 20H574L684 130V382L574 482H-20Z" fill="url(#hull)"/>
+    <path d="M-20 50H562L652 140V372L562 452H-20Z" fill="url(#floor)" stroke="#0a0b0a" stroke-width="5"/>
+    <path d="M-8 40V460M80 40V460M168 40V460M256 40V460M344 40V460M432 40V460M520 40V460M608 40V460M696 40V460M-20 74H700M-20 162H700M-20 250H700M-20 338H700M-20 426H700" stroke="#2f363b" stroke-width="3" clip-path="url(#deck)"/>
+    <path d="M80 20V50M212 20V50M344 20V50M476 20V50M80 452V482M212 452V482M344 452V482M476 452V482M652 200H684M652 312H684" stroke="#3a464d" stroke-width="4"/>
+    <path d="M110 35H182M374 35H446M110 467H182M374 467H446" stroke="#8fe3f2" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <g id="launcher">
+    <image x="126" y="18" width="176" height="264" transform="rotate(90 214 150)" xlink:href="assets/photon-launcher/base.svg"/>
+    <image x="116.3" y="78.7" width="54.6" height="54.6" transform="rotate(90 143.6 106.0)" xlink:href="assets/photon-torpedo/stack-a.svg"/>
+    <image x="116.3" y="166.7" width="54.6" height="54.6" transform="rotate(90 143.6 194.0)" xlink:href="assets/photon-torpedo/stack-a.svg"/>
+    <image x="182.3" y="78.7" width="54.6" height="54.6" transform="rotate(90 209.6 106.0)" xlink:href="assets/photon-torpedo/stack-a.svg"/>
+    <image x="182.3" y="166.7" width="54.6" height="54.6" transform="rotate(90 209.6 194.0)" xlink:href="assets/photon-torpedo/stack-a.svg"/>
+    <image x="183.2" y="119.2" width="61.6" height="61.6" xlink:href="assets/photon-launcher/sensor.svg"/>
+  </g>
+  <image id="spare-torpedoes" x="96" y="300" width="110" height="110" xlink:href="assets/photon-torpedo/stack-c.svg"/>
+  <image id="more-torpedoes" x="196" y="316" width="96" height="96" xlink:href="assets/photon-torpedo/stack-b.svg"/>
+  <image id="phaser" x="352" y="264" width="176" height="176" xlink:href="assets/phaser-array/base.svg"/>
+
+  <g id="enemy" stroke-linejoin="round">
+    <path d="M990 74H1236L1284 122V374L1230 424H1072L990 342Z" fill="#0a0b0a"/>
+    <path d="M998 82H1232L1290 126V370L1226 416H1076L998 338Z" fill="url(#enemy-hull)"/>
+    <path d="M1026 110H1220L1290 160V340L1214 388H1088L1026 326Z" fill="#292421" stroke="#0a0b0a" stroke-width="5"/>
+    <path d="M998 170H1026M998 262H1026M1110 82V110M1190 82V110M1150 388V416" stroke="#2b2420" stroke-width="4"/>
+  </g>
+
+  <g id="beam" stroke-linecap="round">
+    <path d="M479.1 345.9L1016 262" stroke="#ff2a18" stroke-width="34" opacity="0.6" filter="url(#soft)"/>
+    <path d="M479.1 345.9L1016 262" stroke="#ff3320" stroke-width="13"/>
+    <path d="M479.1 345.9L1016 262" stroke="#ff9a86" stroke-width="5"/>
+  </g>
+  <image x="387.2" y="299.2" width="105.6" height="105.6" transform="rotate(-8.9 440 352)" xlink:href="assets/phaser-array/emitter.svg"/>
+
+  <circle cx="1140" cy="190" r="150" fill="url(#blast)" opacity="0.95"/>
+  <circle cx="1016" cy="262" r="104" fill="url(#blast)"/>
+  <g id="debris" fill="#6b5e54" stroke="#0a0b0a" stroke-width="3" stroke-linejoin="round">
+    <path d="M940 196L962 188L970 206L950 216Z"/><path d="M952 330L966 322L976 336L960 344Z"/><path d="M916 262L930 258L934 270L922 276Z"/>
+  </g>
+
+  <g id="torpedoes">
+    <image x="640" y="40" width="176" height="176" xlink:href="assets/photon-torpedo/in-flight.svg"/>
+    <image x="838" y="58" width="176" height="176" transform="rotate(22 926 146)" xlink:href="assets/photon-torpedo/in-flight.svg"/>
+  </g>
+
+  <g id="title" font-family="Noto Sans" font-weight="bold" paint-order="stroke" stroke="#000000" stroke-linejoin="round">
+    <text x="54" y="586" font-size="58" fill="#a6d66b" stroke-width="14">Neb's</text>
+    <text x="50" y="682" font-size="98" letter-spacing="-1" fill="#ffffff" stroke-width="18">Starship Weapons</text>
+  </g>
+</svg>

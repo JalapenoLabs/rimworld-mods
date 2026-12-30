@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- A grav engine only links to buildings on its list. Matching by a vanilla part, rather than by the engine's name,
+       also covers engines from other mods. -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef/comps/li/linkableFacilities[li="GravshipShieldGenerator"]</xpath>
+    <value>
+      <li>StarshipWeapons_PhaserArray</li>
+      <li>StarshipWeapons_PhotonLauncher</li>
+    </value>
+  </Operation>
+
+</Patch>

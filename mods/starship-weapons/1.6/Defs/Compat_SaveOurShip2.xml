@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Save Our Ship 2 battles only accept its own turret class, wired to its heat network, so ships built from its hull
+       get this phaser turret. Its own torpedo launchers already sit inside the ship and hold a mixed load, and they
+       take photon torpedoes too. -->
+
+  <ThingDef ParentName="ShipTurretBuilding" MayRequire="kentington.saveourship2">
+    <defName>StarshipWeapons_ShipTurret_Phaser</defName>
+    <label>phaser turret</label>
+    <description>A starship phaser. It reaches much further than a laser turret, but does less damage for the heat it makes and takes longer to recharge. Capable of ship ground defense.\n\nCan be safely placed in rooms as it sticks out on top of the ship.\nMust be connected to a pilot/tactical console or AI core via the heat network.\nRequires sufficient stored power and heat capacity to function.</description>
+    <designatorDropdown>ShipTurrets_Laser</designatorDropdown>
+    <graphicData>
+      <texPath>Things/Building/StarshipWeapons/PhaserArray_Base</texPath>
+    </graphicData>
+    <uiIconPath>Things/Building/StarshipWeapons/PhaserArray_MenuIcon</uiIconPath>
+    <comps>
+      <li Class="CompProperties_Stunnable">
+        <affectedDamageDefs>
+          <li>EMP</li>
+        </affectedDamageDefs>
+      </li>
+      <li Class="SaveOurShip2.CompProps_ShipHeat">
+        <compClass>SaveOurShip2.CompShipHeat</compClass>
+        <showOnRoof>true</showOnRoof>
+        <heatPerPulse>20</heatPerPulse>
+        <energyToFire>160</energyToFire>
+        <optRange>120</optRange>
+        <maxRange>180</maxRange>
+        <projectileSpeed>10</projectileSpeed>
+        <groundDefense>true</groundDefense>
+        <groundProjectile>Bullet_Ground_Laser</groundProjectile>
+        <laserColor>(1, 0.2, 0.14)</laserColor>
+        <singleFireSound>ShipCombatLaser</singleFireSound>
+        <threat>14</threat>
+      </li>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>200</basePowerConsumption>
+        <transmitsPower>true</transmitsPower>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+    </comps>
+    <building>
+      <turretGunDef>StarshipWeapons_ShipTurret_PhaserTop</turretGunDef>
+      <turretBurstWarmupTime>0.5</turretBurstWarmupTime>
+      <turretBurstCooldownTime>32</turretBurstCooldownTime>
+      <turretTopDrawSize>1.2</turretTopDrawSize>
+    </building>
+    <costList>
+      <Steel>80</Steel>
+      <Plasteel>100</Plasteel>
+      <Uranium>20</Uranium>
+      <ComponentSpacer>5</ComponentSpacer>
+    </costList>
+    <researchPrerequisites>
+      <li>StarshipWeapons_Phasers</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseShipArtilleryWeapon" MayRequire="kentington.saveourship2">
+    <defName>StarshipWeapons_ShipTurret_PhaserTop</defName>
+    <label>phaser</label>
+    <description>The beam emitter of a phaser turret.</description>
+    <graphicData>
+      <texPath>Things/Building/StarshipWeapons/PhaserArray_Emitter</texPath>
+    </graphicData>
+    <verbs>
+      <li>
+        <label>fire phaser</label>
+        <verbClass>SaveOurShip2.Verb_LaunchProjectileShip</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <range>500</range>
+        <minRange>31.9</minRange>
+        <warmupTime>0</warmupTime>
+        <forcedMissRadius>1</forcedMissRadius>
+        <burstShotCount>8</burstShotCount>
+        <ai_IsBuildingDestroyer>true</ai_IsBuildingDestroyer>
+        <requireLineOfSight>false</requireLineOfSight>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+        <defaultProjectile>Proj_ShipTurretLaser</defaultProjectile>
+        <spawnDef>Bullet_Fake_Laser</spawnDef>
+        <rangedFireRulepack>Combat_RangedFire_Thrown</rangedFireRulepack>
+      </li>
+    </verbs>
+  </ThingDef>
+
+  <!-- What arrives at the enemy ship. Save Our Ship 2's own torpedo does 1000 over 6.9 cells, and costs more. -->
+  <ThingDef ParentName="BaseGrenadeProjectile" MayRequire="kentington.saveourship2">
+    <defName>StarshipWeapons_SoS2_PhotonTorpedo</defName>
+    <label>photon torpedo</label>
+    <thingClass>SaveOurShip2.Projectile_ExplosiveShipTorpedo</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/StarshipWeapons/PhotonTorpedo</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>MoteGlow</shaderType>
+      <drawSize>(3,3)</drawSize>
+    </graphicData>
+    <projectile>
+      <explosionRadius>5.9</explosionRadius>
+      <damageDef>StarshipWeapons_SoS2_PhotonBlast</damageDef>
+      <speed>60</speed>
+    </projectile>
+  </ThingDef>
+
+  <DamageDef ParentName="StarshipWeapons_PhotonBlastBase" MayRequire="kentington.saveourship2">
+    <defName>StarshipWeapons_SoS2_PhotonBlast</defName>
+    <defaultDamage>650</defaultDamage>
+    <defaultStoppingPower>2</defaultStoppingPower>
+    <defaultArmorPenetration>1</defaultArmorPenetration>
+  </DamageDef>
+
+</Defs>

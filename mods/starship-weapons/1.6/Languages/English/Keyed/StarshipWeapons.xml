@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <StarshipWeapons.TargetOnOwnShip>Can't fire at your own ship.</StarshipWeapons.TargetOnOwnShip>
+
+  <!-- Photon launcher -->
+  <StarshipWeapons.Fire>Fire torpedoes</StarshipWeapons.Fire>
+  <StarshipWeapons.FireDesc>Choose a target and launch one salvo at it.</StarshipWeapons.FireDesc>
+  <StarshipWeapons.Salvo>Salvo: {0}</StarshipWeapons.Salvo>
+  <StarshipWeapons.SalvoDesc>How many torpedoes to launch each time you fire. If fewer are loaded, it launches those.</StarshipWeapons.SalvoDesc>
+  <StarshipWeapons.Loaded>Torpedoes: {0} / {1}</StarshipWeapons.Loaded>
+  <StarshipWeapons.Unload>Unload tubes</StarshipWeapons.Unload>
+  <StarshipWeapons.UnloadDesc>Take everything out of the tubes and drop it beside the launcher. Haulers load it again unless you change what the launcher accepts.</StarshipWeapons.UnloadDesc>
+  <StarshipWeapons.TubesEmpty>{0} has nothing loaded.</StarshipWeapons.TubesEmpty>
+  <StarshipWeapons.TubesFull>tubes are full</StarshipWeapons.TubesFull>
+  <StarshipWeapons.NoShells>no shells it accepts</StarshipWeapons.NoShells>
+
+  <!-- Shown by Hard Burn after "Not ready:" -->
+  <StarshipWeapons.NoGunner>needs a gunner</StarshipWeapons.NoGunner>
+</LanguageData>

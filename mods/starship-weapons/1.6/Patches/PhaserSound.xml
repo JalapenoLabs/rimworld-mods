@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Biotech</li>
+    </mods>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="StarshipWeapons_PhaserEmitter"]/verbs/li/soundCastBeam</xpath>
+      <value>
+        <soundCastBeam>StarshipWeapons_PhaserBeam_Biotech</soundCastBeam>
+      </value>
+    </match>
+  </Operation>
+
+</Patch>

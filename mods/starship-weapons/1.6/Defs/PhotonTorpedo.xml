@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Kept out of the mortar shells category, so an ordinary mortar can't fire them. -->
+  <ThingCategoryDef>
+    <defName>StarshipWeapons_Torpedoes</defName>
+    <label>photon torpedoes</label>
+    <parent>Manufactured</parent>
+    <iconPath>UI/Icons/ThingCategories/MortarShells</iconPath>
+  </ThingCategoryDef>
+
+  <ThingDef ParentName="ShellBase">
+    <defName>StarshipWeapons_PhotonTorpedo</defName>
+    <label>photon torpedo</label>
+    <description>A guided torpedo with a small antimatter warhead. It hits harder than a high-explosive shell, over a wider area. Only a ship's torpedo launcher can fire it. Explodes when damaged.</description>
+    <techLevel>Spacer</techLevel>
+    <graphicData>
+      <texPath>Things/Item/StarshipWeapons/PhotonTorpedo</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <stackLimit>12</stackLimit>
+    <statBases>
+      <MaxHitPoints>80</MaxHitPoints>
+      <Mass>4</Mass>
+      <Flammability>0.6</Flammability>
+    </statBases>
+    <thingCategories Inherit="False">
+      <li>StarshipWeapons_Torpedoes</li>
+      <li MayRequire="kentington.saveourship2">SpaceTorpedoes</li>
+    </thingCategories>
+    <tradeTags Inherit="False"/>
+    <comps>
+      <li Class="CompProperties_Explosive">
+        <explosiveRadius>3.9</explosiveRadius>
+        <explosiveDamageType>StarshipWeapons_PhotonBlast</explosiveDamageType>
+        <explosiveExpandPerStackcount>0.4</explosiveExpandPerStackcount>
+        <startWickHitPointsPercent>0.5</startWickHitPointsPercent>
+        <wickTicks>60~120</wickTicks>
+        <preExplosionSpawnSingleThingDef>Filth_BlastMark</preExplosionSpawnSingleThingDef>
+      </li>
+    </comps>
+    <projectileWhenLoaded>StarshipWeapons_Bullet_PhotonTorpedo</projectileWhenLoaded>
+    <costList>
+      <Plasteel>10</Plasteel>
+      <Uranium>4</Uranium>
+      <Chemfuel>20</Chemfuel>
+      <ComponentIndustrial>1</ComponentIndustrial>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>StarshipWeapons_PhotonTorpedoes</researchPrerequisite>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Cook</effectWorking>
+      <soundWorking>Recipe_Machining</soundWorking>
+      <workAmount>2000</workAmount>
+      <bulkRecipeCount>4</bulkRecipeCount>
+      <targetCountAdjustment>6</targetCountAdjustment>
+      <recipeUsers>
+        <li>FabricationBench</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <displayPriority>120</displayPriority>
+    </recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>StarshipWeapons_Bullet_PhotonTorpedo</defName>
+    <label>photon torpedo</label>
+    <thingClass>StarshipWeapons.Projectile_PhotonTorpedo</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/StarshipWeapons/PhotonTorpedo</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>MoteGlow</shaderType>
+      <drawSize>(2.2,2.2)</drawSize>
+    </graphicData>
+    <!-- Save Our Ship 2 reads this field to find what arrives at the enemy ship. -->
+    <interactionCellIcon MayRequire="kentington.saveourship2">StarshipWeapons_SoS2_PhotonTorpedo</interactionCellIcon>
+    <projectile>
+      <damageDef>StarshipWeapons_PhotonBlast</damageDef>
+      <speed>65</speed>
+      <explosionRadius>3.9</explosionRadius>
+      <flyOverhead>true</flyOverhead>
+      <spinRate>40</spinRate>
+      <soundHitThickRoof>Artillery_HitThickRoof</soundHitThickRoof>
+      <soundExplode>MortarBomb_Explode</soundExplode>
+      <preExplosionSpawnSingleThingDef>Filth_BlastMark</preExplosionSpawnSingleThingDef>
+    </projectile>
+  </ThingDef>
+
+  <DamageDef Name="StarshipWeapons_PhotonBlastBase" ParentName="Bomb">
+    <defName>StarshipWeapons_PhotonBlast</defName>
+    <label>photon blast</label>
+    <!-- A high-explosive shell does 50 with 0.1. -->
+    <defaultDamage>80</defaultDamage>
+    <defaultArmorPenetration>0.35</defaultArmorPenetration>
+    <explosionColorCenter>(1, 0.45, 0.25)</explosionColorCenter>
+    <explosionColorEdge>(1, 0.25, 0.15)</explosionColorEdge>
+  </DamageDef>
+
+</Defs>

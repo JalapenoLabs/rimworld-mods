@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <!-- Aims to the right. The game turns turret tops a quarter turn, so right in the file is north in the game. -->
+  <defs>
+    <linearGradient id="plate" x1="0.35" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#7f8e98"/>
+      <stop offset="0.55" stop-color="#5f6c76"/>
+      <stop offset="1" stop-color="#47525b"/>
+    </linearGradient>
+    <linearGradient id="raised" x1="0.35" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#a9b5bc"/>
+      <stop offset="1" stop-color="#717e88"/>
+    </linearGradient>
+    <linearGradient id="recess" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#171b1f"/>
+      <stop offset="1" stop-color="#2b3238"/>
+    </linearGradient>
+    <radialGradient id="dome" cx="0.42" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#c3ccd1"/>
+      <stop offset="0.6" stop-color="#87949d"/>
+      <stop offset="1" stop-color="#56626b"/>
+    </radialGradient>
+    <radialGradient id="lens" cx="0.4" cy="0.5" r="0.6">
+      <stop offset="0" stop-color="#fff3dc"/>
+      <stop offset="0.45" stop-color="#ffb35c"/>
+      <stop offset="1" stop-color="#e2580a"/>
+    </radialGradient>
+  </defs>
+
+  <g id="barrel" stroke="#0a0b0a" stroke-linejoin="round">
+    <path d="M62 46 L104 50 L112 56 V72 L104 78 L62 82 Z" fill="url(#plate)" stroke-width="4"/>
+    <path d="M70 58 H102 V70 H70 Z" fill="#1b1612" stroke-width="2"/>
+    <path d="M74 64 H100" stroke="#ff8a33" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <circle id="housing" cx="52" cy="64" r="28" fill="url(#dome)" stroke="#0a0b0a" stroke-width="4"/>
+  <g id="seams" fill="none" stroke="#3a444c" stroke-width="2">
+    <path d="M33 45 A28 28 0 0 0 33 83"/>
+    <path d="M40 64 H26"/>
+  </g>
+  <circle id="core" cx="55" cy="64" r="11" fill="#1b1612" stroke="#0a0b0a" stroke-width="2.5"/>
+  <circle cx="55" cy="64" r="7.500" fill="url(#lens)"/>
+  <ellipse id="muzzle" cx="110" cy="64" rx="5" ry="8.500" fill="url(#lens)" stroke="#0a0b0a" stroke-width="2.5"/>
+</svg>

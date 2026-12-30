@@ -1,0 +1,3 @@
+# Changelog
+
+2026.12.29 - Initial release. Phaser arrays and photon launchers for Odyssey gravships, with support for Hard Burn and Save Our Ship 2 ship battles.

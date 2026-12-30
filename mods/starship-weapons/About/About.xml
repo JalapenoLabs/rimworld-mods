@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ModMetaData>
+  <name>Neb's Starship Weapons</name>
+  <author>JalapenoLabs</author>
+  <modVersion>2026.12.29</modVersion>
+
+  <supportedVersions>
+    <li>1.6</li>
+    <li>1.7</li>
+  </supportedVersions>
+
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>Ludeon.RimWorld.Odyssey</packageId>
+      <displayName>Odyssey</displayName>
+      <steamWorkshopUrl>https://store.steampowered.com/app/3022790/RimWorld__Odyssey/</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>Ludeon.RimWorld</li>
+    <li>Ludeon.RimWorld.Odyssey</li>
+    <li>cjessop.hardburnoverhaul</li>
+    <li>kentington.saveourship2</li>
+  </loadAfter>
+
+  <packageId>jalapenolabs.rimworld.starshipweapons</packageId>
+  <url>https://github.com/JalapenoLabs/rimworld-mods</url>
+  <description>Arm your gravship from the inside. Phasers and photon torpedoes sit in the middle of the ship and fire out over the hull, so you don't need turrets and mortars around the edge.
+
+[h2]Phaser array[/h2]
+[list]
+[*]A beam that sweeps across the target and burns everything it passes over.
+[*]Reaches across the whole map, but can't aim at anything close.
+[*]Someone has to man it. A better shooter keeps the beam on target.
+[*]Your own ship never blocks it. Walls and rock beyond the ship do.
+[*]Recharges for 14 seconds between shots, and draws 1500 W while manned.
+[*]Up to four per ship.
+[/list]
+
+[h2]Photon launcher[/h2]
+[list]
+[*]Six tubes that haulers load ahead of time. Nobody needs to man it.
+[*]Fires photon torpedoes or any mortar shell, mixed however you like.
+[*]Choose a salvo size, pick a target, and it launches one salvo. It never fires by itself.
+[*]More than twice as accurate as a mortar, and works under a roof.
+[*]Up to two per ship.
+[/list]
+Both weapons work in space, where mortars don't.
+
+[h2]Ship battles[/h2]
+[list]
+[*][b]Hard Burn[/b]: both weapons fight in its ship battles. A phaser needs someone manning it or posted to it as a gunner. The launcher fires whatever is in its tubes.
+[*][b]Save Our Ship 2[/b]: adds a long-range phaser turret for its ships, and its torpedo launchers accept photon torpedoes.
+[/list]
+
+[h2]Good to know[/h2]
+[list]
+[*]Phasers need beam weapons and standard gravtech. Photon torpedoes need mortars, fabrication and standard gravtech.
+[*]Photon torpedoes are made at a fabrication bench from plasteel, uranium, chemfuel and a component.
+[*]Safe to add to an existing game.
+[/list]
+
+Requires Odyssey and Harmony.
+
+[h2]Links[/h2]
+[list]
+[*][url=https://github.com/JalapenoLabs/rimworld-mods/tree/main/mods/starship-weapons]Source code on GitHub[/url]
+[*][url=https://www.jalapenolabs.io/patreon]Support Jalapeno Labs on Patreon[/url]
+[/list]
+
+[url=https://www.jalapenolabs.io/patreon][img]https://raw.githubusercontent.com/JalapenoLabs/VolcanoidMods/main/branding/patreon-banner.png[/img][/url]</description>
+</ModMetaData>

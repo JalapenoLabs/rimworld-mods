@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ResearchProjectDef>
+    <defName>StarshipWeapons_PhotonTorpedoes</defName>
+    <label>photon torpedoes</label>
+    <description>Build a torpedo launcher inside your gravship, and make photon torpedoes for it.</description>
+    <baseCost>2500</baseCost>
+    <techLevel>Spacer</techLevel>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+    <prerequisites>
+      <li>Mortars</li>
+      <li>StandardGravtech</li>
+      <li>Fabrication</li>
+    </prerequisites>
+    <researchViewX>17.00</researchViewX>
+    <researchViewY>5.60</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject->photon torpedoes</li>
+        <li>subject_story->tested torpedoes on asteroids</li>
+        <li>subject_gerund->building photon torpedoes</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>StarshipWeapons_Phasers</defName>
+    <label>phasers</label>
+    <description>Build crewed beam weapons that fire from inside your gravship.</description>
+    <baseCost>3500</baseCost>
+    <techLevel>Spacer</techLevel>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+    <prerequisites>
+      <li>BeamWeapons</li>
+      <li>StandardGravtech</li>
+    </prerequisites>
+    <researchViewX>20.00</researchViewX>
+    <researchViewY>1.80</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject->phasers</li>
+        <li>subject_story->calibrated phasers for a navy</li>
+        <li>subject_gerund->tuning phasers</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+
+</Defs>

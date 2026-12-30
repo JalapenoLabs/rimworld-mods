@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <JobDef>
+    <defName>StarshipWeapons_LoadTorpedoes</defName>
+    <driverClass>StarshipWeapons.JobDriver_LoadTorpedoes</driverClass>
+    <reportString>loading TargetB into TargetA.</reportString>
+    <suspendable>false</suspendable>
+    <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+  </JobDef>
+
+  <WorkGiverDef>
+    <defName>StarshipWeapons_LoadTorpedoes</defName>
+    <label>load photon launchers</label>
+    <giverClass>StarshipWeapons.WorkGiver_LoadTorpedoes</giverClass>
+    <workType>Hauling</workType>
+    <verb>load</verb>
+    <gerund>loading</gerund>
+    <!-- The same as rearming turrets. -->
+    <priorityInType>150</priorityInType>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+    <prioritizeSustains>true</prioritizeSustains>
+    <canBeDoneWhileDrafted>true</canBeDoneWhileDrafted>
+  </WorkGiverDef>
+
+</Defs>

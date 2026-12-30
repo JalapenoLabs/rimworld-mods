@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="casing" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#55616a"/>
+      <stop offset="0.4" stop-color="#a3b0b8"/>
+      <stop offset="1" stop-color="#434e57"/>
+    </linearGradient>
+    <radialGradient id="warhead" cx="0.5" cy="0.7" r="0.75">
+      <stop offset="0" stop-color="#ffe3cf"/>
+      <stop offset="0.45" stop-color="#ff6a45"/>
+      <stop offset="1" stop-color="#a81e10"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(17 28) rotate(-10) scale(0.8)">
+    <path d="M-10 -8 C-10 -21 -5 -27 0 -27 C5 -27 10 -21 10 -8 V17 L6 25 H-6 L-10 17 Z" fill="url(#casing)" stroke="#0a0b0a" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M-6.500 -11 C-6.500 -19 -3 -22.500 0 -22.500 C3 -22.500 6.500 -19 6.500 -11 Z" fill="url(#warhead)" stroke="#2a0d08" stroke-width="1.500"/>
+    <path d="M-9 -4 H9 M-9 13 H9" stroke="#23292e" stroke-width="2"/>
+    <rect x="-5" y="1" width="10" height="7.500" rx="1.500" fill="#2a0d08" stroke="#0a0b0a" stroke-width="1"/>
+    <path d="M-2.500 4.800 H2.500" stroke="#ff7a5c" stroke-width="2.200" stroke-linecap="round"/>
+    <path d="M-4 22 H4" stroke="#ff7a5c" stroke-width="2.200" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(46 27) rotate(9) scale(0.8)">
+    <path d="M-10 -8 C-10 -21 -5 -27 0 -27 C5 -27 10 -21 10 -8 V17 L6 25 H-6 L-10 17 Z" fill="url(#casing)" stroke="#0a0b0a" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M-6.500 -11 C-6.500 -19 -3 -22.500 0 -22.500 C3 -22.500 6.500 -19 6.500 -11 Z" fill="url(#warhead)" stroke="#2a0d08" stroke-width="1.500"/>
+    <path d="M-9 -4 H9 M-9 13 H9" stroke="#23292e" stroke-width="2"/>
+    <rect x="-5" y="1" width="10" height="7.500" rx="1.500" fill="#2a0d08" stroke="#0a0b0a" stroke-width="1"/>
+    <path d="M-2.500 4.800 H2.500" stroke="#ff7a5c" stroke-width="2.200" stroke-linecap="round"/>
+    <path d="M-4 22 H4" stroke="#ff7a5c" stroke-width="2.200" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(32 36) rotate(0) scale(0.86)">
+    <path d="M-10 -8 C-10 -21 -5 -27 0 -27 C5 -27 10 -21 10 -8 V17 L6 25 H-6 L-10 17 Z" fill="url(#casing)" stroke="#0a0b0a" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M-6.500 -11 C-6.500 -19 -3 -22.500 0 -22.500 C3 -22.500 6.500 -19 6.500 -11 Z" fill="url(#warhead)" stroke="#2a0d08" stroke-width="1.500"/>
+    <path d="M-9 -4 H9 M-9 13 H9" stroke="#23292e" stroke-width="2"/>
+    <rect x="-5" y="1" width="10" height="7.500" rx="1.500" fill="#2a0d08" stroke="#0a0b0a" stroke-width="1"/>
+    <path d="M-2.500 4.800 H2.500" stroke="#ff7a5c" stroke-width="2.200" stroke-linecap="round"/>
+    <path d="M-4 22 H4" stroke="#ff7a5c" stroke-width="2.200" stroke-linecap="round"/>
+  </g>
+</svg>

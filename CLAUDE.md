@@ -94,6 +94,27 @@ a parallel folder (`1.7/`) only when a version needs different content.
 
 ---
 
+## Neb's Starship Weapons
+
+`mods/starship-weapons/` arms Odyssey gravships from inside the hull, in the style of a Star Trek ship: no turrets or
+mortars around the edge. Never use Star Trek's name, ships, logos, art or sound recordings in it.
+
+- **Phaser array:** needs a gunner. A travelling beam like the Tesseron's, very long range, unusable up close, with a
+  cooldown between shots. It passes over its own ship and stops at the first wall beyond.
+- **Photon launcher:** an upgraded mortar with no gunner. Haulers preload it with mortar shells or photon torpedoes,
+  and it fires one salvo per order, never by itself.
+- **Balance:** neither may outclass vanilla weapons outright. The limits are the minimum range, the cooldown, the
+  gunner, the torpedoes' cost and the number per ship (4 phasers, 2 launchers).
+- **Hard Burn** (optional, 1.7 only): `Patches/HardBurn.xml` adds its weapon component, and `HardBurnCompat.cs` tells it
+  about the gunner and the tubes through reflection.
+- **Save Our Ship 2** (optional): XML only. Its battles need its own turret class, so its ships get a separate phaser
+  turret, and its launchers accept photon torpedoes.
+- Optional-mod content carries `MayRequire`. The release workflow does not package a `LoadFolders.xml`.
+
+`mods/gravship-wars/` is a separate design for a full ship-to-ship combat mod, and shares nothing with this one.
+
+---
+
 ## Build system
 
 ### Tool chain
