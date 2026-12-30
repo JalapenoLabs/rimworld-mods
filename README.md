@@ -17,6 +17,7 @@ AI-assisted developer workflows are centralised at the root so individual mods s
 | [custom-difficulty-presets](mods/custom-difficulty-presets) | Saves custom difficulty as named presets on the storyteller page, DLC and modded settings included | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865459862) |
 | [always-strip-before-butchering](mods/always-strip-before-butchering) | Colonists strip a person's body before butchering it, not after | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3866069629) |
 | [tiered-gravship-shields](mods/tiered-gravship-shields) | Adds two stronger gravship shield generators, found as rare gravship upgrades | — |
+| [fridge-hoppers](mods/fridge-hoppers) | Adds a powered hopper that keeps nutrient paste ingredients frozen, for vanilla and modded paste machines | — |
 | [synced-storyteller](mods/synced-storyteller) | Seeds the storyteller from the world seed so two games get the same events on the same days | — |
 
 ---

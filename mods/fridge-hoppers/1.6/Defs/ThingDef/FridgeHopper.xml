@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Everything not listed here comes from the vanilla hopper. See 1.6/Patches/Hopper.xml for why. -->
+  <ThingDef ParentName="Hopper">
+    <defName>NebFridgeHopper</defName>
+    <label>fridge hopper</label>
+    <description>A refrigerated hopper for machines like nutrient paste dispensers. While it has power, the food inside stays frozen and does not spoil.</description>
+    <graphicData>
+      <texPath>Things/Building/Production/NebFridgeHopper</texPath>
+    </graphicData>
+    <uiIconPath>Things/Building/Production/NebFridgeHopper_north</uiIconPath>
+    <uiOrder>2141</uiOrder>
+    <!-- The fridge checks whether it is empty on rare ticks. The vanilla hopper never ticks. -->
+    <tickerType>Rare</tickerType>
+    <statBases>
+      <WorkToBuild>600</WorkToBuild>
+    </statBases>
+    <costList>
+      <Steel>25</Steel>
+      <ComponentIndustrial>1</ComponentIndustrial>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>18</basePowerConsumption>
+        <idlePowerDraw>0</idlePowerDraw>
+        <shortCircuitInRain>false</shortCircuitInRain>
+      </li>
+      <li Class="CompProperties_Flickable" />
+      <li Class="CompProperties_Breakdownable" />
+      <li Class="FridgeHoppers.CompProperties_HopperFridge">
+        <temperature>-10</temperature>
+      </li>
+    </comps>
+    <researchPrerequisites>
+      <li>AirConditioning</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+</Defs>

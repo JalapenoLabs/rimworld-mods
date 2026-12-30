@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ModMetaData>
+  <name>Neb's Fridge Hoppers</name>
+  <author>JalapenoLabs</author>
+  <modVersion>2026.12.29</modVersion>
+
+  <supportedVersions>
+    <li>1.6</li>
+    <li>1.7</li>
+  </supportedVersions>
+
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>Ludeon.RimWorld</li>
+  </loadAfter>
+
+  <packageId>jalapenolabs.rimworld.fridgehoppers</packageId>
+  <url>https://github.com/JalapenoLabs/rimworld-mods</url>
+  <description>Adds a powered hopper that keeps the food inside it frozen, so your nutrient paste ingredients stop rotting.
+
+It works like the vanilla hopper and sits next to the same machines. While it has power, food inside stays at -10C. Without power, the food warms to room temperature and starts to spoil.
+
+[h2]The fridge hopper[/h2]
+[list]
+[*]Costs 25 steel and 1 component.
+[*]Uses 18 W while it holds food, and nothing while it is empty.
+[*]Holds one stack, the same as a vanilla hopper.
+[*]Needs the nutrient paste and air conditioning research.
+[*]Found next to the hopper in the Production menu. Selecting a paste dispenser or grinder also shows a button to build one.
+[/list]
+
+[h2]Works with other paste mods[/h2]
+The fridge hopper inherits everything other mods add to the vanilla hopper, so it needs no compatibility patches and its place in the load order does not matter. That includes:
+[list]
+[*]Vanilla Nutrient Paste Expanded, including its grinder and paste network
+[*]Vanilla Nutrient Paste Expanded: Reimagined Progression
+[*]NPDTiers - The Nutrient Paste Expansion Mod (Continued)
+[/list]
+
+[h2]Good to know[/h2]
+[list]
+[*]Safe to add mid-save. Deconstruct your fridge hoppers before removing the mod.
+[*]Fertilized eggs die in the cold, just as they do in a freezer.
+[/list]
+
+Requires Harmony.
+
+[h2]Links[/h2]
+[list]
+[*][url=https://github.com/JalapenoLabs/rimworld-mods/tree/main/mods/fridge-hoppers]Source code on GitHub[/url]
+[*][url=https://www.jalapenolabs.io/patreon]Support Jalapeno Labs on Patreon[/url]
+[/list]
+
+[url=https://www.jalapenolabs.io/patreon][img]https://raw.githubusercontent.com/JalapenoLabs/VolcanoidMods/main/branding/patreon-banner.png[/img][/url]</description>
+</ModMetaData>

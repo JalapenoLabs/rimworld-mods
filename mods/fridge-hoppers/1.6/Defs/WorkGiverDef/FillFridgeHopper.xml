@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Matches vanilla's CookFillHopper, one step below it in priority. -->
+  <WorkGiverDef>
+    <defName>NebFillFridgeHopper</defName>
+    <label>fill fridge hoppers</label>
+    <giverClass>FridgeHoppers.WorkGiver_FillFridgeHopper</giverClass>
+    <workType>Hauling</workType>
+    <priorityInType>49</priorityInType>
+    <verb>fill</verb>
+    <gerund>filling</gerund>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+  </WorkGiverDef>
+
+</Defs>

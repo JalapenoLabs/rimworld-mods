@@ -1,0 +1,3 @@
+# Changelog
+
+2026.12.29 - Initial release. Adds the fridge hopper, a powered hopper that keeps the food inside it frozen.

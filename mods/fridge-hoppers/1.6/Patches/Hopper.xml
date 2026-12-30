@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!--
+    Lets the fridge hopper inherit from the vanilla hopper, which has no Name of its own.
+
+    The game applies every mod's patches before it resolves inheritance. So whatever another mod patches onto the
+    vanilla hopper, such as the component Vanilla Nutrient Paste Expanded uses to connect hoppers to its grinder,
+    reaches the fridge hopper too, whatever the load order. That is why this mod has no compatibility patches.
+  -->
+  <Operation Class="PatchOperationAttributeSet">
+    <xpath>Defs/ThingDef[defName="Hopper"]</xpath>
+    <attribute>Name</attribute>
+    <value>Hopper</value>
+  </Operation>
+
+</Patch>
