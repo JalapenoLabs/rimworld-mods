@@ -1,5 +1,7 @@
 # Neb's Starship Weapons
 
+**[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3866257186)**
+
 ![Neb's Starship Weapons](About/Preview.png)
 
 A RimWorld mod that arms an Odyssey gravship from the inside. Phasers and photon
