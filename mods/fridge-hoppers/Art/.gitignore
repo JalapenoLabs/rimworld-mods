@@ -1,0 +1,8 @@
+# Vanilla RimWorld sprites and Horizon reference renders are copyrighted, so
+# they stay local. Review sheets and revisions rebuild from the SVGs plus those
+# references. Kept here rather than in the mod's root .gitignore, which CI
+# requires to match .github/templates/mod.gitignore exactly.
+/style-samples/
+/references/
+/review/
+/assets/*/revisions/

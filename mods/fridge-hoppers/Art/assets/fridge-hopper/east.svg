@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Fridge hopper, east view. The silhouette follows vanilla's hopper so both line up in a row.
+     Palette: outline #0b0b0a | enamel #d3dde1 #a7b7be #75868f | steel #8d9396 #5c6265 | trim #4f93b8 #2f6484
+              cold interior #5fa6c4 #2b5f7a #132c3a | rim #bccfd7 | frost #e4f3f9 | coil #a9def2 -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="enamel" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#a9b8be"/>
+      <stop offset="0.3" stop-color="#d3dde1"/>
+      <stop offset="0.65" stop-color="#a7b7be"/>
+      <stop offset="1" stop-color="#75868f"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#7b8184"/>
+      <stop offset="0.35" stop-color="#8d9396"/>
+      <stop offset="1" stop-color="#5c6265"/>
+    </linearGradient>
+    <linearGradient id="trim" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#3f7fa3"/>
+      <stop offset="0.3" stop-color="#4f93b8"/>
+      <stop offset="1" stop-color="#2f6484"/>
+    </linearGradient>
+    <linearGradient id="shade" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#0b1a22" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0b1a22" stop-opacity="0.42"/>
+    </linearGradient>
+    <linearGradient id="cold" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#1b3d4f"/>
+      <stop offset="0.55" stop-color="#2b5f7a"/>
+      <stop offset="1" stop-color="#132c3a"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#5fa6c4"/>
+      <stop offset="1" stop-color="#2b5f7a"/>
+    </linearGradient>
+    <clipPath id="drumClip"><path d="M6 46V90Q6 122 42 122H96Q91 100 104 62L106 46Z"/></clipPath>
+    <clipPath id="insideClip"><ellipse cx="56" cy="45" rx="43.5" ry="33.5"/></clipPath>
+  </defs>
+
+  <path id="outline" d="M6 46A50 40 0 0 1 105.5 52H118V122H42Q6 122 6 90Z"
+        fill="#0b0b0a" stroke="#0b0b0a" stroke-width="11.5" stroke-linejoin="miter"/>
+
+  <g id="spout">
+    <path d="M84 52H118V122H84Z" fill="url(#steel)"/>
+    <path d="M113 52H118V122H113Z" fill="#a4abae"/>
+  </g>
+
+  <g id="drum">
+    <path d="M6 46V90Q6 122 42 122H96Q91 100 104 62L106 46Z" fill="url(#enamel)"/>
+    <g clip-path="url(#drumClip)">
+      <path d="M6 66A50 40 0 0 0 106 66" fill="none" stroke="#1d4459" stroke-width="7"/>
+      <path d="M6 66A50 40 0 0 0 106 66" fill="none" stroke="url(#trim)" stroke-width="4.6"/>
+    </g>
+    <path d="M96 122Q91 100 104 62" fill="none" stroke="#2a3338" stroke-width="2"/>
+    <path d="M6 46V90Q6 122 42 122H118V52H106Z" fill="url(#shade)"/>
+  </g>
+
+  <g id="inside">
+    <ellipse cx="56" cy="45" rx="44" ry="34" fill="url(#cold)"/>
+    <g clip-path="url(#insideClip)">
+      <ellipse cx="60" cy="73" rx="36" ry="19" fill="url(#floor)"/>
+      <path id="coil" d="M17 28Q50 6 92 26M14 37Q48 15 96 35M13 46Q46 24 98 44" fill="none" stroke="#a9def2"
+            stroke-width="2.6" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <g id="rim">
+    <ellipse cx="56" cy="46" rx="47" ry="37" fill="none" stroke="#bccfd7" stroke-width="6"/>
+    <ellipse cx="56" cy="45" rx="43.6" ry="33.6" fill="none" stroke="#1d4459" stroke-width="1.6"/>
+    <path id="frost" d="M10 54Q14 69 28 76Q30 71 35 79Q42 80 46 82Q50 75 55 83Q64 84 71 81Q74 74 80 78Q93 72 101 56"
+          fill="none" stroke="#e4f3f9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

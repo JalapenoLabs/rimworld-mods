@@ -1,24 +1,58 @@
 <?xml version="1.0" encoding="utf-8"?>
+
 <ModMetaData>
-  <name>Tiered Gravship Shields</name>
+  <name>Neb's Tiered Gravship Shields</name>
   <author>JalapenoLabs</author>
-  <modVersion>2026.4.1</modVersion>
-  <packageId>jalapenolabs.rimworld.tieredgravshipshields</packageId>
+  <modVersion>2026.12.29</modVersion>
+
   <supportedVersions>
     <li>1.6</li>
+    <li>1.7</li>
   </supportedVersions>
-  <description>Adds tier 2 and tier 3 gravship shield generators — more powerful upgrades for your gravship's defensive systems. The vanilla shield generator becomes tier 1. Tier 2 has twice the shield capacity and tier 3 has four times, at the cost of proportionally higher power draw.\n\nHigher-tier shields are obtainable only as rare quest rewards.</description>
-  <url>https://github.com/JalapenoLabs/rimworld-tiered-gravship-shields</url>
+
   <modDependencies>
     <li>
       <packageId>Ludeon.RimWorld.Odyssey</packageId>
       <displayName>Odyssey</displayName>
-      <steamWorkshopUrl>
-        https://store.steampowered.com/app/3022790/RimWorld__Odyssey/?curator_clanid=25160263
-      </steamWorkshopUrl>
+      <steamWorkshopUrl>https://store.steampowered.com/app/3022790/RimWorld__Odyssey/</steamWorkshopUrl>
     </li>
   </modDependencies>
+
   <loadAfter>
+    <li>Ludeon.RimWorld</li>
     <li>Ludeon.RimWorld.Odyssey</li>
   </loadAfter>
+
+  <packageId>jalapenolabs.rimworld.tieredgravshipshields</packageId>
+  <url>https://github.com/JalapenoLabs/rimworld-mods</url>
+  <description>Two bigger, stronger shield generators for your gravship, found as rare gravship upgrades.
+
+The vanilla shield generator becomes tier 1. Tier 2 takes twice the punishment and tier 3 takes four times, for a matching jump in power draw. The shield bubble grows with each tier too. Each has its own look and its own shield color, so you can tell at a glance what is protecting you.
+
+[h2]The tiers[/h2]
+[list]
+[*]Tier 1 (vanilla): 500 shield points, 25-tile radius, 200 W, grey shield.
+[*]Tier 2: 1,000 shield points, 33-tile radius, 400 W, blue shield.
+[*]Tier 3: 2,000 shield points, 41-tile radius, 800 W, amber shield. Placed near the grav engine, it covers the largest ship you can build.
+[/list]
+
+[h2]Good to know[/h2]
+[list]
+[*]You can't build tiers 2 and 3. They can turn up as the gravship upgrade you get from quests, and in the sealed upgrade containers on orbital platforms and in ancient reactors. Tier 3 is the rarest.
+[*]The 100-second active time and the cooldown are the same for every tier.
+[*]Every tier charges from empty in about 7.5 in-game hours.
+[*]A gravship can support two generators of each tier.
+[*]Grav engines from other mods work too, as long as they accept the vanilla shield generator.
+[*]Safe to add to an existing save.
+[/list]
+
+Requires the Odyssey DLC.
+
+[h2]Links[/h2]
+[list]
+[*][url=https://github.com/JalapenoLabs/rimworld-mods/tree/main/mods/tiered-gravship-shields]Source code on GitHub[/url]
+[*][url=https://www.jalapenolabs.io/patreon]Support Jalapeno Labs on Patreon[/url]
+[/list]
+
+[url=https://www.jalapenolabs.io/patreon][img]https://raw.githubusercontent.com/JalapenoLabs/VolcanoidMods/main/branding/patreon-banner.png[/img][/url]</description>
 </ModMetaData>

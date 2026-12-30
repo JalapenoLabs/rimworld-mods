@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <NebFridgeHopper.label>冷藏进料口</NebFridgeHopper.label>
+  <NebFridgeHopper.description>供营养膏合成机之类的机器使用的冷藏进料口。通电时，里面的食物会保持冷冻，不会腐坏。</NebFridgeHopper.description>
+
+</LanguageData>
