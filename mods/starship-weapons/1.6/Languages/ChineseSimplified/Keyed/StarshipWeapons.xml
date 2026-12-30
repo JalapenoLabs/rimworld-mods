@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <StarshipWeapons.TargetOnOwnShip>无法向自己的飞船开火。</StarshipWeapons.TargetOnOwnShip>
+
+  <!-- Photon launcher -->
+  <StarshipWeapons.Fire>发射鱼雷</StarshipWeapons.Fire>
+  <StarshipWeapons.FireDesc>选择一个目标，并向其发射一轮齐射。</StarshipWeapons.FireDesc>
+  <StarshipWeapons.Salvo>齐射数量：{0}</StarshipWeapons.Salvo>
+  <StarshipWeapons.SalvoDesc>每次开火时发射的鱼雷数量。如果已装填的鱼雷不足，则有多少发射多少。</StarshipWeapons.SalvoDesc>
+  <StarshipWeapons.Loaded>鱼雷：{0} / {1}</StarshipWeapons.Loaded>
+  <StarshipWeapons.Unload>清空发射管</StarshipWeapons.Unload>
+  <StarshipWeapons.UnloadDesc>取出发射管内的所有弹药，放在发射器旁边。除非更改发射器允许装填的弹药，否则搬运人员会再次装填。</StarshipWeapons.UnloadDesc>
+  <StarshipWeapons.TubesEmpty>{0}没有装填任何弹药。</StarshipWeapons.TubesEmpty>
+  <StarshipWeapons.TubesFull>发射管已满</StarshipWeapons.TubesFull>
+  <StarshipWeapons.NoShells>没有可装填的炮弹</StarshipWeapons.NoShells>
+
+  <!-- Shown by Hard Burn after "Not ready:" -->
+  <StarshipWeapons.NoGunner>需要炮手</StarshipWeapons.NoGunner>
+</LanguageData>

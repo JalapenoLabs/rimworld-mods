@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <StarshipWeapons.TargetOnOwnShip>Не можна стріляти по власному кораблю.</StarshipWeapons.TargetOnOwnShip>
+
+  <!-- Photon launcher -->
+  <StarshipWeapons.Fire>Випустити торпеди</StarshipWeapons.Fire>
+  <StarshipWeapons.FireDesc>Вибрати ціль і дати по ній один залп.</StarshipWeapons.FireDesc>
+  <StarshipWeapons.Salvo>Залп: {0}</StarshipWeapons.Salvo>
+  <StarshipWeapons.SalvoDesc>Скільки торпед випускати за один залп. Якщо заряджено менше, буде випущено всі заряджені.</StarshipWeapons.SalvoDesc>
+  <StarshipWeapons.Loaded>Торпеди: {0} / {1}</StarshipWeapons.Loaded>
+  <StarshipWeapons.Unload>Розрядити труби</StarshipWeapons.Unload>
+  <StarshipWeapons.UnloadDesc>Вийняти все з труб і покласти поруч з апаратом. Вантажники зарядять його знову, якщо не змінити перелік дозволених снарядів.</StarshipWeapons.UnloadDesc>
+  <StarshipWeapons.TubesEmpty>{0}: нічого не заряджено.</StarshipWeapons.TubesEmpty>
+  <StarshipWeapons.TubesFull>труби заповнені</StarshipWeapons.TubesFull>
+  <StarshipWeapons.NoShells>немає дозволених снарядів</StarshipWeapons.NoShells>
+
+  <!-- Shown by Hard Burn after "Not ready:" -->
+  <StarshipWeapons.NoGunner>потрібен стрілець</StarshipWeapons.NoGunner>
+</LanguageData>

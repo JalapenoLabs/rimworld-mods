@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <StarshipWeapons_LoadTorpedoes.label>charger les lance-torpilles à photons</StarshipWeapons_LoadTorpedoes.label>
+  <StarshipWeapons_LoadTorpedoes.verb>charger</StarshipWeapons_LoadTorpedoes.verb>
+  <StarshipWeapons_LoadTorpedoes.gerund>charge</StarshipWeapons_LoadTorpedoes.gerund>
+
+</LanguageData>

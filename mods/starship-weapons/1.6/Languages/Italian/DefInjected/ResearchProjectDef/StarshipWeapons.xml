@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <StarshipWeapons_PhotonTorpedoes.label>siluri fotonici</StarshipWeapons_PhotonTorpedoes.label>
+  <StarshipWeapons_PhotonTorpedoes.description>Costruisci un lanciasiluri all'interno della tua astronave a gravitoni e fabbrica siluri fotonici per armarlo.</StarshipWeapons_PhotonTorpedoes.description>
+  <StarshipWeapons_Phasers.label>phaser</StarshipWeapons_Phasers.label>
+  <StarshipWeapons_Phasers.description>Costruisci armi a fascio, manovrate da un artigliere, che sparano dall'interno della tua astronave a gravitoni.</StarshipWeapons_Phasers.description>
+
+</LanguageData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <StarshipWeapons_PhotonTorpedoes.label>光子魚雷</StarshipWeapons_PhotonTorpedoes.label>
+  <StarshipWeapons_PhotonTorpedoes.description>グラヴシップの内部に魚雷ランチャーを建造し,そこから発射する光子魚雷を製造できるようになります.</StarshipWeapons_PhotonTorpedoes.description>
+  <StarshipWeapons_Phasers.label>フェイザー</StarshipWeapons_Phasers.label>
+  <StarshipWeapons_Phasers.description>グラヴシップの内部から発射する,射手が操作するビーム兵器を建造できるようになります.</StarshipWeapons_Phasers.description>
+
+</LanguageData>

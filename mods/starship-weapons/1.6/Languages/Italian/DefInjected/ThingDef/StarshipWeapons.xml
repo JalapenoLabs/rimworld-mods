@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <StarshipWeapons_PhaserArray.label>batteria phaser</StarshipWeapons_PhaserArray.label>
+  <StarshipWeapons_PhaserArray.description>Un'arma a fascio per astronavi a gravitoni, manovrata da un artigliere. Si trova all'interno dello scafo e spara dalla parte superiore della nave, quindi la nave stessa non blocca mai il colpo. Il fascio spazza il bersaglio e brucia tutto ciò che attraversa.\n\nRaggiunge tutta la mappa, ma non può mirare a nulla di vicino. I muri e la roccia all'esterno della nave fermano il fascio. Un tiratore migliore lo tiene sul bersaglio, e l'arma deve ricaricarsi tra un colpo e l'altro.\n\nFunziona nello spazio. Un'astronave a gravitoni può supportare fino a quattro batterie phaser.</StarshipWeapons_PhaserArray.description>
+  <StarshipWeapons_PhaserEmitter.label>emettitore phaser</StarshipWeapons_PhaserEmitter.label>
+  <StarshipWeapons_PhaserEmitter.description>L'emettitore del fascio di una batteria phaser.</StarshipWeapons_PhaserEmitter.description>
+  <StarshipWeapons_PhotonLauncher.label>lanciasiluri fotonico</StarshipWeapons_PhotonLauncher.label>
+  <StarshipWeapons_PhotonLauncher.description>Un lanciasiluri a sei tubi per astronavi a gravitoni. Si trova all'interno dello scafo e lancia verso l'alto, sopra la nave, quindi funziona anche sotto un tetto. Lancia siluri fotonici o qualsiasi bomba da mortaio, con una precisione più che doppia rispetto a un mortaio.\n\nI trasportatori caricano i tubi in anticipo e non serve un artigliere. Indica un bersaglio e lancerà una salva. Non spara mai da solo. Come un mortaio, non può colpire nulla di vicino o sotto una montagna.\n\nFunziona nello spazio. Un'astronave a gravitoni può supportare fino a due lanciasiluri fotonici.</StarshipWeapons_PhotonLauncher.description>
+  <StarshipWeapons_PhotonTubes.label>tubi fotonici</StarshipWeapons_PhotonTubes.label>
+  <StarshipWeapons_PhotonTubes.description>I tubi di lancio di un lanciasiluri fotonico.</StarshipWeapons_PhotonTubes.description>
+  <StarshipWeapons_PhotonTorpedo.label>siluro fotonico</StarshipWeapons_PhotonTorpedo.label>
+  <StarshipWeapons_PhotonTorpedo.description>Un siluro guidato con una piccola testata ad antimateria. Colpisce più forte di un ordigno esplosivo, su un'area più ampia. Solo il lanciasiluri di una nave può lanciarlo. Esplode quando danneggiato.</StarshipWeapons_PhotonTorpedo.description>
+  <StarshipWeapons_Bullet_PhotonTorpedo.label>siluro fotonico</StarshipWeapons_Bullet_PhotonTorpedo.label>
+
+</LanguageData>

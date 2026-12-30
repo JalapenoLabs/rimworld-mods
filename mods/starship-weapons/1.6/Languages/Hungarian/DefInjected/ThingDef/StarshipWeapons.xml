@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <StarshipWeapons_PhaserArray.label>fézerüteg</StarshipWeapons_PhaserArray.label>
+  <StarshipWeapons_PhaserArray.description>Kezelőt igénylő sugárfegyver gravhajókra. A hajótesten belül kap helyet, és a hajó tetején át tüzel, így maga a hajó sosem állja el a lövés útját. A sugár végigpásztázza a célpontot, és mindent megéget, amin áthalad.\n\nAz egész térképet belövi, de közeli célpontra nem tud célozni. A hajón kívüli falak és sziklák megállítják a sugarat. Egy jobb lövész pontosabban tartja a célponton. A lövések között újra kell töltődnie.\n\nAz űrben is működik. Egy gravhajón négy fézerüteg lehet.</StarshipWeapons_PhaserArray.description>
+  <StarshipWeapons_PhaserEmitter.label>fézeremitter</StarshipWeapons_PhaserEmitter.label>
+  <StarshipWeapons_PhaserEmitter.description>A fézerüteg sugárkibocsátója.</StarshipWeapons_PhaserEmitter.description>
+  <StarshipWeapons_PhotonLauncher.label>fotontorpedó-vető</StarshipWeapons_PhotonLauncher.label>
+  <StarshipWeapons_PhotonLauncher.description>Hatcsövű torpedóvető gravhajókra. A hajótesten belül kap helyet, és felfelé, a hajó fölé lő, így tető alatt is működik. Fotontorpedót és bármilyen ágyúlövedéket kilő, több mint kétszer olyan pontosan, mint egy aknavető.\n\nA rakodók előre megtöltik a csöveket, és senkinek sem kell kezelnie. Jelölj ki egy célpontot, és lead rá egy sortüzet. Magától sosem tüzel. Az aknavetőhöz hasonlóan nem talál el semmit, ami közel vagy hegy alatt van.\n\nAz űrben is működik. Egy gravhajón két fotontorpedó-vető lehet.</StarshipWeapons_PhotonLauncher.description>
+  <StarshipWeapons_PhotonTubes.label>fotontorpedó-vető csövek</StarshipWeapons_PhotonTubes.label>
+  <StarshipWeapons_PhotonTubes.description>A fotontorpedó-vető indítócsövei.</StarshipWeapons_PhotonTubes.description>
+  <StarshipWeapons_PhotonTorpedo.label>fotontorpedó</StarshipWeapons_PhotonTorpedo.label>
+  <StarshipWeapons_PhotonTorpedo.description>Irányított torpedó kis antianyag robbanófejjel. Nagyobbat üt, mint a repeszromboló lövedék, és nagyobb területen pusztít. Csak egy hajó torpedóvetője tudja kilőni. Ha megsérül, felrobban.</StarshipWeapons_PhotonTorpedo.description>
+  <StarshipWeapons_Bullet_PhotonTorpedo.label>fotontorpedó</StarshipWeapons_Bullet_PhotonTorpedo.label>
+
+</LanguageData>

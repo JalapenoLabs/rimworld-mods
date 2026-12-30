@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <StarshipWeapons_PhaserArray.label>dàn pháo phaser</StarshipWeapons_PhaserArray.label>
+  <StarshipWeapons_PhaserArray.description>Một vũ khí chùm tia có người điều khiển dành cho tàu trọng lực. Nó nằm bên trong thân tàu và bắn ra qua nóc tàu, nên phần tàu xung quanh không bao giờ cản đường bắn. Chùm tia quét ngang mục tiêu, thiêu đốt mọi thứ nó đi qua.\n\nTầm bắn phủ khắp bản đồ nhưng không thể ngắm mục tiêu ở gần. Tường và đá bên ngoài tàu sẽ chặn chùm tia. Người bắn càng giỏi thì chùm tia càng bám sát mục tiêu. Vũ khí phải sạc lại giữa các lần bắn.\n\nHoạt động được ngoài vũ trụ. Một tàu trọng lực có thể hỗ trợ bốn dàn pháo phaser.</StarshipWeapons_PhaserArray.description>
+  <StarshipWeapons_PhaserEmitter.label>đầu phát phaser</StarshipWeapons_PhaserEmitter.label>
+  <StarshipWeapons_PhaserEmitter.description>Đầu phát chùm tia của dàn pháo phaser.</StarshipWeapons_PhaserEmitter.description>
+  <StarshipWeapons_PhotonLauncher.label>bệ phóng ngư lôi photon</StarshipWeapons_PhotonLauncher.label>
+  <StarshipWeapons_PhotonLauncher.description>Một bệ phóng ngư lôi sáu ống dành cho tàu trọng lực. Nó nằm bên trong thân tàu và phóng lên phía trên tàu, nên vẫn hoạt động dưới mái che. Nó bắn được ngư lôi photon hoặc bất kỳ loại đạn pháo cối nào, với độ chính xác cao hơn gấp đôi pháo cối.\n\nNgười vận chuyển nạp sẵn đạn vào ống phóng và không cần ai điều khiển. Hãy chỉ định mục tiêu và nó sẽ bắn một loạt. Nó không bao giờ tự khai hỏa. Giống như pháo cối, nó không thể bắn trúng mục tiêu ở gần hoặc dưới núi.\n\nHoạt động được ngoài vũ trụ. Một tàu trọng lực có thể hỗ trợ hai bệ phóng ngư lôi photon.</StarshipWeapons_PhotonLauncher.description>
+  <StarshipWeapons_PhotonTubes.label>ống phóng ngư lôi photon</StarshipWeapons_PhotonTubes.label>
+  <StarshipWeapons_PhotonTubes.description>Các ống phóng của bệ phóng ngư lôi photon.</StarshipWeapons_PhotonTubes.description>
+  <StarshipWeapons_PhotonTorpedo.label>ngư lôi photon</StarshipWeapons_PhotonTorpedo.label>
+  <StarshipWeapons_PhotonTorpedo.description>Một quả ngư lôi dẫn đường mang đầu đạn phản vật chất cỡ nhỏ. Nó có sức công phá mạnh hơn pháo nổ mảnh và phạm vi rộng hơn. Chỉ bệ phóng ngư lôi trên tàu mới bắn được nó. Phát nổ khi bị hư hại.</StarshipWeapons_PhotonTorpedo.description>
+  <StarshipWeapons_Bullet_PhotonTorpedo.label>ngư lôi photon</StarshipWeapons_Bullet_PhotonTorpedo.label>
+
+</LanguageData>

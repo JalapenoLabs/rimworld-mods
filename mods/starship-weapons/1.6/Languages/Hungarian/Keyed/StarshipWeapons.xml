@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <StarshipWeapons.TargetOnOwnShip>Nem lőhetsz a saját hajódra.</StarshipWeapons.TargetOnOwnShip>
+
+  <!-- Photon launcher -->
+  <StarshipWeapons.Fire>Torpedók kilövése</StarshipWeapons.Fire>
+  <StarshipWeapons.FireDesc>Válassz egy célpontot, és adj le rá egy sortüzet.</StarshipWeapons.FireDesc>
+  <StarshipWeapons.Salvo>Sortűz: {0}</StarshipWeapons.Salvo>
+  <StarshipWeapons.SalvoDesc>Hány torpedót lőjön ki egy sortűzben. Ha kevesebb van betöltve, akkor annyit lő ki.</StarshipWeapons.SalvoDesc>
+  <StarshipWeapons.Loaded>Torpedók: {0} / {1}</StarshipWeapons.Loaded>
+  <StarshipWeapons.Unload>Csövek kiürítése</StarshipWeapons.Unload>
+  <StarshipWeapons.UnloadDesc>Mindent kivesz a csövekből, és a torpedóvető mellé rakja. A rakodók újra megtöltik, hacsak meg nem változtatod, milyen lövedéket fogad el.</StarshipWeapons.UnloadDesc>
+  <StarshipWeapons.TubesEmpty>{0}: nincs semmi betöltve.</StarshipWeapons.TubesEmpty>
+  <StarshipWeapons.TubesFull>a csövek tele vannak</StarshipWeapons.TubesFull>
+  <StarshipWeapons.NoShells>nincs engedélyezett lövedék</StarshipWeapons.NoShells>
+
+  <!-- Shown by Hard Burn after "Not ready:" -->
+  <StarshipWeapons.NoGunner>kezelő kell hozzá</StarshipWeapons.NoGunner>
+</LanguageData>

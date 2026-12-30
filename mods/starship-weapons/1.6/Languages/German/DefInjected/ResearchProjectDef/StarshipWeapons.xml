@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <StarshipWeapons_PhotonTorpedoes.label>Photonentorpedos</StarshipWeapons_PhotonTorpedoes.label>
+  <StarshipWeapons_PhotonTorpedoes.description>Baue einen Torpedowerfer in dein Gravschiff ein und stelle Photonentorpedos dafür her.</StarshipWeapons_PhotonTorpedoes.description>
+  <StarshipWeapons_Phasers.label>Phaser</StarshipWeapons_Phasers.label>
+  <StarshipWeapons_Phasers.description>Baue bemannbare Strahlenwaffen, die aus dem Inneren deines Gravschiffs feuern.</StarshipWeapons_Phasers.description>
+
+</LanguageData>

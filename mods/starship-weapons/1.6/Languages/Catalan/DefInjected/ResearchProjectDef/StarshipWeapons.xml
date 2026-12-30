@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <StarshipWeapons_PhotonTorpedoes.label>torpedes de fotons</StarshipWeapons_PhotonTorpedoes.label>
+  <StarshipWeapons_PhotonTorpedoes.description>Permet construir un llançatorpedes dins de la gravinau i fabricar torpedes de fotons per armar-lo.</StarshipWeapons_PhotonTorpedoes.description>
+  <StarshipWeapons_Phasers.label>fàsers</StarshipWeapons_Phasers.label>
+  <StarshipWeapons_Phasers.description>Permet construir armes de rajos, operades per un artiller, que disparen des de dins de la gravinau.</StarshipWeapons_Phasers.description>
+
+</LanguageData>

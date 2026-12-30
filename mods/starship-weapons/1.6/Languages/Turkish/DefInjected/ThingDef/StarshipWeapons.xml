@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <StarshipWeapons_PhaserArray.label>fazer dizisi</StarshipWeapons_PhaserArray.label>
+  <StarshipWeapons_PhaserArray.description>Gravgemiler için, bir nişancının kullandığı ışın silahı. Gövdenin içinde durur ve geminin üstünden dışarı ateş eder, bu yüzden çevresindeki gemi atışı asla engellemez. Işın hedefin üzerinden geçer ve değdiği her şeyi yakar.\n\nTüm haritaya ulaşır ama yakındaki hiçbir şeye nişan alamaz. Geminin dışındaki duvarlar ve kayalar ışını durdurur. Nişancı ne kadar iyiyse ışın hedefte o kadar iyi kalır. Atışlar arasında yeniden şarj olması gerekir.\n\nUzayda çalışır. Bir gravgemi, dört fazer dizisi destekleyebilir.</StarshipWeapons_PhaserArray.description>
+  <StarshipWeapons_PhaserEmitter.label>fazer yayıcı</StarshipWeapons_PhaserEmitter.label>
+  <StarshipWeapons_PhaserEmitter.description>Bir fazer dizisinin ışın yayıcısı.</StarshipWeapons_PhaserEmitter.description>
+  <StarshipWeapons_PhotonLauncher.label>foton fırlatıcı</StarshipWeapons_PhotonLauncher.label>
+  <StarshipWeapons_PhotonLauncher.description>Altı kovanlı bir gravgemi torpido fırlatıcısı. Gövdenin içinde durur ve geminin üzerinden yukarı doğru fırlatır, bu yüzden çatı altında çalışır. Foton torpidolarını veya her türlü havan mermisini ateşler ve isabeti havanınkinin iki katından fazladır.\n\nTaşıyıcılar kovanları önceden doldurur ve başında kimsenin durması gerekmez. Bir hedef belirlediğinizde tek bir salvo fırlatır. Asla kendiliğinden ateş etmez. Havan gibi, yakındaki veya dağ altındaki hedefleri vuramaz.\n\nUzayda çalışır. Bir gravgemi, iki foton fırlatıcı destekleyebilir.</StarshipWeapons_PhotonLauncher.description>
+  <StarshipWeapons_PhotonTubes.label>foton kovanları</StarshipWeapons_PhotonTubes.label>
+  <StarshipWeapons_PhotonTubes.description>Bir foton fırlatıcının fırlatma kovanları.</StarshipWeapons_PhotonTubes.description>
+  <StarshipWeapons_PhotonTorpedo.label>foton torpidosu</StarshipWeapons_PhotonTorpedo.label>
+  <StarshipWeapons_PhotonTorpedo.description>Küçük bir antimadde savaş başlığı taşıyan güdümlü torpido. Patlayıcı havan mermisinden daha sert vurur ve daha geniş bir alanı etkiler. Onu yalnızca bir geminin torpido fırlatıcısı ateşleyebilir. Hasar aldığında patlar.</StarshipWeapons_PhotonTorpedo.description>
+  <StarshipWeapons_Bullet_PhotonTorpedo.label>foton torpidosu</StarshipWeapons_Bullet_PhotonTorpedo.label>
+
+</LanguageData>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <StarshipWeapons.TargetOnOwnShip>Du kan inte skjuta på ditt eget skepp.</StarshipWeapons.TargetOnOwnShip>
+
+  <!-- Photon launcher -->
+  <StarshipWeapons.Fire>Avfyra torpeder</StarshipWeapons.Fire>
+  <StarshipWeapons.FireDesc>Välj ett mål och avfyra en salva mot det.</StarshipWeapons.FireDesc>
+  <StarshipWeapons.Salvo>Salva: {0}</StarshipWeapons.Salvo>
+  <StarshipWeapons.SalvoDesc>Hur många torpeder som avfyras varje gång. Om färre är laddade avfyras de som finns.</StarshipWeapons.SalvoDesc>
+  <StarshipWeapons.Loaded>Torpeder: {0} / {1}</StarshipWeapons.Loaded>
+  <StarshipWeapons.Unload>Töm tuberna</StarshipWeapons.Unload>
+  <StarshipWeapons.UnloadDesc>Ta ut allt ur tuberna och lägg det bredvid torpedkastaren. Bärare laddar den igen om du inte ändrar vad den tar emot.</StarshipWeapons.UnloadDesc>
+  <StarshipWeapons.TubesEmpty>{0} är inte laddad.</StarshipWeapons.TubesEmpty>
+  <StarshipWeapons.TubesFull>tuberna är fulla</StarshipWeapons.TubesFull>
+  <StarshipWeapons.NoShells>inga tillåtna granater</StarshipWeapons.NoShells>
+
+  <!-- Shown by Hard Burn after "Not ready:" -->
+  <StarshipWeapons.NoGunner>behöver en skytt</StarshipWeapons.NoGunner>
+</LanguageData>

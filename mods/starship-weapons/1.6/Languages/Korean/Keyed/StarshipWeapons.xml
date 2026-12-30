@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <StarshipWeapons.TargetOnOwnShip>자신의 함선에는 발사할 수 없습니다.</StarshipWeapons.TargetOnOwnShip>
+
+  <!-- Photon launcher -->
+  <StarshipWeapons.Fire>어뢰 발사</StarshipWeapons.Fire>
+  <StarshipWeapons.FireDesc>목표를 선택해 한 차례 일제 사격합니다.</StarshipWeapons.FireDesc>
+  <StarshipWeapons.Salvo>일제 사격: {0}</StarshipWeapons.Salvo>
+  <StarshipWeapons.SalvoDesc>발사할 때마다 쏘는 어뢰의 수입니다. 장전된 어뢰가 더 적으면 장전된 만큼만 발사합니다.</StarshipWeapons.SalvoDesc>
+  <StarshipWeapons.Loaded>어뢰: {0} / {1}</StarshipWeapons.Loaded>
+  <StarshipWeapons.Unload>발사관 비우기</StarshipWeapons.Unload>
+  <StarshipWeapons.UnloadDesc>발사관에 든 것을 모두 꺼내 발사기 옆에 내려놓습니다. 발사기에 허용된 탄약을 바꾸지 않으면 운반 담당자가 다시 장전합니다.</StarshipWeapons.UnloadDesc>
+  <StarshipWeapons.TubesEmpty>{0}에 장전된 것이 없습니다.</StarshipWeapons.TubesEmpty>
+  <StarshipWeapons.TubesFull>발사관이 가득 참</StarshipWeapons.TubesFull>
+  <StarshipWeapons.NoShells>장전할 수 있는 포탄 없음</StarshipWeapons.NoShells>
+
+  <!-- Shown by Hard Burn after "Not ready:" -->
+  <StarshipWeapons.NoGunner>사수 필요</StarshipWeapons.NoGunner>
+</LanguageData>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <StarshipWeapons.TargetOnOwnShip>Impossible de tirer sur votre propre vaisseau.</StarshipWeapons.TargetOnOwnShip>
+
+  <!-- Photon launcher -->
+  <StarshipWeapons.Fire>Lancer les torpilles</StarshipWeapons.Fire>
+  <StarshipWeapons.FireDesc>Choisissez une cible et tirez une salve dessus.</StarshipWeapons.FireDesc>
+  <StarshipWeapons.Salvo>Salve : {0}</StarshipWeapons.Salvo>
+  <StarshipWeapons.SalvoDesc>Nombre de torpilles à lancer à chaque tir. S'il y en a moins de chargées, il lance celles-là.</StarshipWeapons.SalvoDesc>
+  <StarshipWeapons.Loaded>Torpilles : {0} / {1}</StarshipWeapons.Loaded>
+  <StarshipWeapons.Unload>Vider les tubes</StarshipWeapons.Unload>
+  <StarshipWeapons.UnloadDesc>Retire tout ce que contiennent les tubes et le dépose à côté du lance-torpilles. Les transporteurs le rechargent, sauf si vous changez ce que le lance-torpilles accepte.</StarshipWeapons.UnloadDesc>
+  <StarshipWeapons.TubesEmpty>{0} n'a rien de chargé.</StarshipWeapons.TubesEmpty>
+  <StarshipWeapons.TubesFull>les tubes sont pleins</StarshipWeapons.TubesFull>
+  <StarshipWeapons.NoShells>aucun obus qu'il accepte</StarshipWeapons.NoShells>
+
+  <!-- Shown by Hard Burn after "Not ready:" -->
+  <StarshipWeapons.NoGunner>nécessite un artilleur</StarshipWeapons.NoGunner>
+</LanguageData>

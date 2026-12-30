@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <StarshipWeapons_PhaserArray.label>phaserové dělo</StarshipWeapons_PhaserArray.label>
+  <StarshipWeapons_PhaserArray.description>Paprsková zbraň pro gravilodě, kterou obsluhuje střelec. Je umístěná uvnitř trupu a střílí ven vrchem lodi, takže jí samotná loď nikdy nebrání ve střelbě. Paprsek přejíždí přes cíl a spaluje vše, čeho se dotkne.\n\nDostřelí přes celou mapu, ale nemůže mířit na nic blízkého. Zdi a skály mimo loď paprsek zastaví. Lepší střelec ho na cíli udrží přesněji. Mezi výstřely se musí znovu nabít.\n\nFunguje ve vesmíru. Jedna graviloď může mít čtyři phaserová děla.</StarshipWeapons_PhaserArray.description>
+  <StarshipWeapons_PhaserEmitter.label>phaserový emitor</StarshipWeapons_PhaserEmitter.label>
+  <StarshipWeapons_PhaserEmitter.description>Emitor paprsku phaserového děla.</StarshipWeapons_PhaserEmitter.description>
+  <StarshipWeapons_PhotonLauncher.label>fotonový torpédomet</StarshipWeapons_PhotonLauncher.label>
+  <StarshipWeapons_PhotonLauncher.description>Torpédomet se šesti odpalovacími trubicemi pro gravilodě. Je umístěný uvnitř trupu a střílí vzhůru nad loď, takže funguje i pod střechou. Vystřeluje fotonová torpéda i všechny minometné granáty, a to více než dvakrát přesněji než minomet.\n\nNosiči nabíjejí trubice předem a nikdo ho nemusí obsluhovat. Urči cíl a torpédomet vypálí jednu salvu. Sám od sebe nikdy nestřílí. Stejně jako minomet nezasáhne nic, co je blízko nebo pod horou.\n\nFunguje ve vesmíru. Jedna graviloď může mít dva fotonové torpédomety.</StarshipWeapons_PhotonLauncher.description>
+  <StarshipWeapons_PhotonTubes.label>fotonové trubice</StarshipWeapons_PhotonTubes.label>
+  <StarshipWeapons_PhotonTubes.description>Odpalovací trubice fotonového torpédometu.</StarshipWeapons_PhotonTubes.description>
+  <StarshipWeapons_PhotonTorpedo.label>fotonové torpédo</StarshipWeapons_PhotonTorpedo.label>
+  <StarshipWeapons_PhotonTorpedo.description>Naváděné torpédo s malou antihmotovou hlavicí. Má silnější účinek než tříštivotrhavý dělostřelecký granát a zasáhne větší oblast. Odpálit ho může jen lodní torpédomet. Při poškození dojde k explozi.</StarshipWeapons_PhotonTorpedo.description>
+  <StarshipWeapons_Bullet_PhotonTorpedo.label>fotonové torpédo</StarshipWeapons_Bullet_PhotonTorpedo.label>
+
+</LanguageData>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <StarshipWeapons.TargetOnOwnShip>Omaa alusta ei voi ampua.</StarshipWeapons.TargetOnOwnShip>
+
+  <!-- Photon launcher -->
+  <StarshipWeapons.Fire>Laukaise torpedot</StarshipWeapons.Fire>
+  <StarshipWeapons.FireDesc>Valitse kohde ja ammu siihen yksi yhteislaukaus.</StarshipWeapons.FireDesc>
+  <StarshipWeapons.Salvo>Yhteislaukaus: {0}</StarshipWeapons.Salvo>
+  <StarshipWeapons.SalvoDesc>Montako torpedoa laukaistaan kerralla. Jos ladattuna on vähemmän, laukaistaan ne.</StarshipWeapons.SalvoDesc>
+  <StarshipWeapons.Loaded>Torpedot: {0} / {1}</StarshipWeapons.Loaded>
+  <StarshipWeapons.Unload>Tyhjennä putket</StarshipWeapons.Unload>
+  <StarshipWeapons.UnloadDesc>Ota kaikki pois putkista ja pudota heittimen viereen. Kuljettajat lataavat sen uudelleen, ellet muuta sitä, mitä heitin hyväksyy.</StarshipWeapons.UnloadDesc>
+  <StarshipWeapons.TubesEmpty>{0} ei ole ladattu.</StarshipWeapons.TubesEmpty>
+  <StarshipWeapons.TubesFull>putket ovat täynnä</StarshipWeapons.TubesFull>
+  <StarshipWeapons.NoShells>ei sallittuja kranaatteja</StarshipWeapons.NoShells>
+
+  <!-- Shown by Hard Burn after "Not ready:" -->
+  <StarshipWeapons.NoGunner>tarvitsee ampujan</StarshipWeapons.NoGunner>
+</LanguageData>

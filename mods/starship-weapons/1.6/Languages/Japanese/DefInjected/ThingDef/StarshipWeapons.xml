@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <StarshipWeapons_PhaserArray.label>フェイザーアレイ</StarshipWeapons_PhaserArray.label>
+  <StarshipWeapons_PhaserArray.description>射手が操作する,グラヴシップ用のビーム兵器です.船体の内部に設置し,船の上部から外へ向けて発射するため,周囲の船体が射線を遮ることはありません.ビームは目標をなぎ払い,通過した場所にあるものをすべて焼きます.\n\nマップ全域に届きますが,近くの目標は狙えません.船外の壁や岩はビームを遮ります.射撃の腕が良い者ほど,ビームを目標に当て続けられます.発射するたびに再充電が必要です.\n\n宇宙でも使用できます.1機のグラヴシップには最大4つまでのフェイザーアレイを設置できます.</StarshipWeapons_PhaserArray.description>
+  <StarshipWeapons_PhaserEmitter.label>フェイザーエミッター</StarshipWeapons_PhaserEmitter.label>
+  <StarshipWeapons_PhaserEmitter.description>フェイザーアレイのビーム発射部です.</StarshipWeapons_PhaserEmitter.description>
+  <StarshipWeapons_PhotonLauncher.label>光子魚雷ランチャー</StarshipWeapons_PhotonLauncher.label>
+  <StarshipWeapons_PhotonLauncher.description>6本の発射管を備えた,グラヴシップ用の魚雷ランチャーです.船体の内部に設置し,船の上へ向けて発射するため,屋根の下でも使用できます.光子魚雷のほか,あらゆる迫撃砲弾を発射でき,命中精度は迫撃砲の2倍以上です.\n\n運搬担当者があらかじめ発射管に装填するので,操作する人員は必要ありません.目標を指定すると1回だけ斉射します.自動で発射することはありません.迫撃砲と同じく,近くの目標や山の下にある目標には当てられません.\n\n宇宙でも使用できます.1機のグラヴシップには最大2つまでの光子魚雷ランチャーを設置できます.</StarshipWeapons_PhotonLauncher.description>
+  <StarshipWeapons_PhotonTubes.label>光子魚雷発射管</StarshipWeapons_PhotonTubes.label>
+  <StarshipWeapons_PhotonTubes.description>光子魚雷ランチャーの発射管です.</StarshipWeapons_PhotonTubes.description>
+  <StarshipWeapons_PhotonTorpedo.label>光子魚雷</StarshipWeapons_PhotonTorpedo.label>
+  <StarshipWeapons_PhotonTorpedo.description>小型の反物質弾頭を搭載した誘導魚雷です.通常の迫撃砲弾より威力が高く,効果範囲も広くなっています.船の魚雷ランチャーからしか発射できません.損傷すると爆発します.</StarshipWeapons_PhotonTorpedo.description>
+  <StarshipWeapons_Bullet_PhotonTorpedo.label>光子魚雷</StarshipWeapons_Bullet_PhotonTorpedo.label>
+
+</LanguageData>

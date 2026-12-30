@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <StarshipWeapons_PhotonTorpedoes.label>torpedy fotonowe</StarshipWeapons_PhotonTorpedoes.label>
+  <StarshipWeapons_PhotonTorpedoes.description>Zbuduj wyrzutnię torped wewnątrz grawstatku i wytwarzaj do niej torpedy fotonowe.</StarshipWeapons_PhotonTorpedoes.description>
+  <StarshipWeapons_Phasers.label>fazery</StarshipWeapons_Phasers.label>
+  <StarshipWeapons_Phasers.description>Buduj załogową broń strumieniową, która strzela z wnętrza grawstatku.</StarshipWeapons_Phasers.description>
+
+</LanguageData>

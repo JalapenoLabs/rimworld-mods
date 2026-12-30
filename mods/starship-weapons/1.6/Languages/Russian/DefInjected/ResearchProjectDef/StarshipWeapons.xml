@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <StarshipWeapons_PhotonTorpedoes.label>фотонные торпеды</StarshipWeapons_PhotonTorpedoes.label>
+  <StarshipWeapons_PhotonTorpedoes.description>Постройте торпедный аппарат внутри гравикорабля и создавайте для него фотонные торпеды.</StarshipWeapons_PhotonTorpedoes.description>
+  <StarshipWeapons_Phasers.label>фазеры</StarshipWeapons_Phasers.label>
+  <StarshipWeapons_Phasers.description>Создавайте лучевые орудия с наводчиком, которые стреляют изнутри гравикорабля.</StarshipWeapons_Phasers.description>
+
+</LanguageData>

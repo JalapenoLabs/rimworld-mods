@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <StarshipWeapons.TargetOnOwnShip>自分の船は攻撃できません.</StarshipWeapons.TargetOnOwnShip>
+
+  <!-- Photon launcher -->
+  <StarshipWeapons.Fire>魚雷を発射</StarshipWeapons.Fire>
+  <StarshipWeapons.FireDesc>目標を選び,1回斉射します.</StarshipWeapons.FireDesc>
+  <StarshipWeapons.Salvo>斉射数: {0}</StarshipWeapons.Salvo>
+  <StarshipWeapons.SalvoDesc>1回の発射で撃ち出す魚雷の数です.装填数がこれより少ない場合は,装填されている分だけ発射します.</StarshipWeapons.SalvoDesc>
+  <StarshipWeapons.Loaded>魚雷: {0} / {1}</StarshipWeapons.Loaded>
+  <StarshipWeapons.Unload>発射管を空にする</StarshipWeapons.Unload>
+  <StarshipWeapons.UnloadDesc>発射管の中身をすべて取り出し,ランチャーのそばに置きます.ランチャーに装填できる弾の設定を変えない限り,運搬担当者が再び装填します.</StarshipWeapons.UnloadDesc>
+  <StarshipWeapons.TubesEmpty>{0}には何も装填されていません.</StarshipWeapons.TubesEmpty>
+  <StarshipWeapons.TubesFull>発射管が満杯</StarshipWeapons.TubesFull>
+  <StarshipWeapons.NoShells>装填できる砲弾がない</StarshipWeapons.NoShells>
+
+  <!-- Shown by Hard Burn after "Not ready:" -->
+  <StarshipWeapons.NoGunner>砲手が必要</StarshipWeapons.NoGunner>
+</LanguageData>

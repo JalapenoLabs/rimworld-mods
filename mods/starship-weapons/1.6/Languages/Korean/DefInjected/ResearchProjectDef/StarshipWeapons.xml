@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <StarshipWeapons_PhotonTorpedoes.label>광자 어뢰</StarshipWeapons_PhotonTorpedoes.label>
+  <StarshipWeapons_PhotonTorpedoes.description>중력부양선 내부에 어뢰 발사기를 건설하고, 여기에 쓸 광자 어뢰를 제작합니다.</StarshipWeapons_PhotonTorpedoes.description>
+  <StarshipWeapons_Phasers.label>페이저</StarshipWeapons_Phasers.label>
+  <StarshipWeapons_Phasers.description>중력부양선 내부에서 발사하는, 사수가 조작하는 광선 무기를 건설합니다.</StarshipWeapons_Phasers.description>
+
+</LanguageData>

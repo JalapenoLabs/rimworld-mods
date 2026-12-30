@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <StarshipWeapons_PhotonTorpedoes.label>torpedos fotônicos</StarshipWeapons_PhotonTorpedoes.label>
+  <StarshipWeapons_PhotonTorpedoes.description>Construa um lança-torpedos dentro da sua gravinave e fabrique torpedos fotônicos para ele.</StarshipWeapons_PhotonTorpedoes.description>
+  <StarshipWeapons_Phasers.label>phasers</StarshipWeapons_Phasers.label>
+  <StarshipWeapons_Phasers.description>Construa armas de feixe, operadas por um artilheiro, que disparam de dentro da sua gravinave.</StarshipWeapons_Phasers.description>
+
+</LanguageData>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <StarshipWeapons_PhaserArray.label>Phaserphalanx</StarshipWeapons_PhaserArray.label>
+  <StarshipWeapons_PhaserArray.description>Eine bemannbare Strahlenwaffe für Gravschiffe. Sie sitzt im Rumpf und feuert durch die Oberseite des Schiffs, sodass das eigene Schiff den Schuss nie blockiert. Der Strahl streicht über das Ziel und verbrennt alles, was er überquert.\n\nSie reicht über die gesamte Karte, kann aber nichts in der Nähe anvisieren. Wände und Felsen außerhalb des Schiffs halten den Strahl auf. Ein besserer Schütze hält ihn genauer auf dem Ziel. Zwischen den Schüssen muss sie sich wieder aufladen.\n\nFunktioniert im Weltraum. Ein Gravschiff unterstützt bis zu vier Phaserphalangen.</StarshipWeapons_PhaserArray.description>
+  <StarshipWeapons_PhaserEmitter.label>Phaseremitter</StarshipWeapons_PhaserEmitter.label>
+  <StarshipWeapons_PhaserEmitter.description>Der Strahlenemitter einer Phaserphalanx.</StarshipWeapons_PhaserEmitter.description>
+  <StarshipWeapons_PhotonLauncher.label>Photonenwerfer</StarshipWeapons_PhotonLauncher.label>
+  <StarshipWeapons_PhotonLauncher.description>Ein Torpedowerfer mit sechs Rohren für Gravschiffe. Er sitzt im Rumpf und feuert nach oben über das Schiff hinweg, funktioniert also auch unter einem Dach. Er verschießt Photonentorpedos oder beliebige Mörsergranaten, und das mehr als doppelt so genau wie ein Mörser.\n\nTräger beladen die Rohre im Voraus, und niemand muss ihn bemannen. Gib ihm ein Ziel, und er feuert eine Salve ab. Von selbst feuert er nie. Wie ein Mörser kann er nichts treffen, das zu nah ist oder unter einem Berg liegt.\n\nFunktioniert im Weltraum. Ein Gravschiff unterstützt bis zu zwei Photonenwerfer.</StarshipWeapons_PhotonLauncher.description>
+  <StarshipWeapons_PhotonTubes.label>Photonenrohre</StarshipWeapons_PhotonTubes.label>
+  <StarshipWeapons_PhotonTubes.description>Die Abschussrohre eines Photonenwerfers.</StarshipWeapons_PhotonTubes.description>
+  <StarshipWeapons_PhotonTorpedo.label>Photonentorpedo</StarshipWeapons_PhotonTorpedo.label>
+  <StarshipWeapons_PhotonTorpedo.description>Ein gelenkter Torpedo mit einem kleinen Antimaterie-Sprengkopf. Er richtet mehr Schaden an als eine HE-Granate und trifft einen größeren Bereich. Kann nur vom Torpedowerfer eines Schiffs abgefeuert werden. Explodiert bei Beschädigung.</StarshipWeapons_PhotonTorpedo.description>
+  <StarshipWeapons_Bullet_PhotonTorpedo.label>Photonentorpedo</StarshipWeapons_Bullet_PhotonTorpedo.label>
+
+</LanguageData>

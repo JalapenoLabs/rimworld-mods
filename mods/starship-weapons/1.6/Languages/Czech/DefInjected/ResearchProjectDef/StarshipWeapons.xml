@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <StarshipWeapons_PhotonTorpedoes.label>fotonová torpéda</StarshipWeapons_PhotonTorpedoes.label>
+  <StarshipWeapons_PhotonTorpedoes.description>Umožní postavit uvnitř gravilodě torpédomet a vyrábět pro něj fotonová torpéda.</StarshipWeapons_PhotonTorpedoes.description>
+  <StarshipWeapons_Phasers.label>phasery</StarshipWeapons_Phasers.label>
+  <StarshipWeapons_Phasers.description>Umožní stavět paprskové zbraně s obsluhou, které střílejí zevnitř gravilodě.</StarshipWeapons_Phasers.description>
+
+</LanguageData>

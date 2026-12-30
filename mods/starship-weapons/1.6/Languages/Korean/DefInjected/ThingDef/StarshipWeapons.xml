@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <StarshipWeapons_PhaserArray.label>페이저 어레이</StarshipWeapons_PhaserArray.label>
+  <StarshipWeapons_PhaserArray.description>사수가 조작하는 중력부양선용 광선 무기입니다. 선체 내부에 설치되어 함선 위쪽으로 발사하므로 주변 선체가 사격을 가로막지 않습니다. 광선이 목표를 훑고 지나가며 닿는 모든 것을 불태웁니다.\n\n맵 전체에 닿지만 가까운 대상은 조준할 수 없습니다. 함선 밖의 벽과 바위는 광선을 막습니다. 사수의 사격 실력이 좋을수록 광선이 목표를 잘 벗어나지 않습니다. 발사할 때마다 재충전해야 합니다.\n\n우주에서도 작동합니다. 중력부양선에는 최대 네 개의 페이저 어레이를 설치할 수 있습니다.</StarshipWeapons_PhaserArray.description>
+  <StarshipWeapons_PhaserEmitter.label>페이저 방출기</StarshipWeapons_PhaserEmitter.label>
+  <StarshipWeapons_PhaserEmitter.description>페이저 어레이의 광선 방출기입니다.</StarshipWeapons_PhaserEmitter.description>
+  <StarshipWeapons_PhotonLauncher.label>광자 어뢰 발사기</StarshipWeapons_PhotonLauncher.label>
+  <StarshipWeapons_PhotonLauncher.description>발사관 여섯 개를 갖춘 중력부양선용 어뢰 발사기입니다. 선체 내부에 설치되어 함선 위로 발사하므로 지붕 아래에서도 작동합니다. 광자 어뢰나 모든 종류의 박격포탄을 발사할 수 있으며, 박격포보다 두 배 이상 정확합니다.\n\n운반 담당자가 발사관을 미리 장전해 두므로 사람이 조작할 필요가 없습니다. 목표를 지정하면 한 차례 일제 사격을 합니다. 스스로 발사하는 일은 없습니다. 박격포와 마찬가지로 가까운 대상이나 산 아래에 있는 대상은 맞힐 수 없습니다.\n\n우주에서도 작동합니다. 중력부양선에는 최대 두 개의 광자 어뢰 발사기를 설치할 수 있습니다.</StarshipWeapons_PhotonLauncher.description>
+  <StarshipWeapons_PhotonTubes.label>광자 어뢰 발사관</StarshipWeapons_PhotonTubes.label>
+  <StarshipWeapons_PhotonTubes.description>광자 어뢰 발사기의 발사관입니다.</StarshipWeapons_PhotonTubes.description>
+  <StarshipWeapons_PhotonTorpedo.label>광자 어뢰</StarshipWeapons_PhotonTorpedo.label>
+  <StarshipWeapons_PhotonTorpedo.description>소형 반물질 탄두를 장착한 유도 어뢰입니다. 고폭탄보다 위력이 강하고 폭발 범위도 넓습니다. 함선의 어뢰 발사기로만 발사할 수 있습니다. 손상되면 폭발합니다.</StarshipWeapons_PhotonTorpedo.description>
+  <StarshipWeapons_Bullet_PhotonTorpedo.label>광자 어뢰</StarshipWeapons_Bullet_PhotonTorpedo.label>
+
+</LanguageData>

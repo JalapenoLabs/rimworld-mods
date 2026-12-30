@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <StarshipWeapons_PhaserArray.label>faserkanon</StarshipWeapons_PhaserArray.label>
+  <StarshipWeapons_PhaserArray.description>Een bemand straalwapen voor gravschepen. Het zit in de romp en vuurt door de bovenkant van het schip naar buiten, zodat het schip zelf het schot nooit blokkeert. De straal zwaait over het doel en verbrandt alles waar hij overheen gaat.\n\nHet bereikt de hele kaart, maar kan niet richten op iets dat dichtbij is. Muren en rotsen buiten het schip houden de straal tegen. Een betere schutter houdt de straal beter op het doel. Tussen de schoten moet het wapen opladen.\n\nWerkt in de ruimte. Eén gravschip kan vier faserkanonnen ondersteunen.</StarshipWeapons_PhaserArray.description>
+  <StarshipWeapons_PhaserEmitter.label>faseremitter</StarshipWeapons_PhaserEmitter.label>
+  <StarshipWeapons_PhaserEmitter.description>De straalemitter van een faserkanon.</StarshipWeapons_PhaserEmitter.description>
+  <StarshipWeapons_PhotonLauncher.label>fotonlanceerder</StarshipWeapons_PhotonLauncher.label>
+  <StarshipWeapons_PhotonLauncher.description>Een torpedolanceerder met zes buizen voor gravschepen. Hij zit in de romp en lanceert omhoog over het schip heen, dus hij werkt ook onder een dak. Hij vuurt fotontorpedo’s of elke soort mortiergranaat af, meer dan twee keer zo nauwkeurig als een mortier.\n\nSlepers laden de buizen van tevoren en niemand hoeft hem te bemannen. Wijs een doel aan en hij vuurt één salvo af. Uit zichzelf vuurt hij nooit. Net als een mortier kan hij niets raken dat dichtbij of onder een berg is.\n\nWerkt in de ruimte. Eén gravschip kan twee fotonlanceerders ondersteunen.</StarshipWeapons_PhotonLauncher.description>
+  <StarshipWeapons_PhotonTubes.label>fotonbuizen</StarshipWeapons_PhotonTubes.label>
+  <StarshipWeapons_PhotonTubes.description>De lanceerbuizen van een fotonlanceerder.</StarshipWeapons_PhotonTubes.description>
+  <StarshipWeapons_PhotonTorpedo.label>fotontorpedo</StarshipWeapons_PhotonTorpedo.label>
+  <StarshipWeapons_PhotonTorpedo.description>Een geleide torpedo met een kleine antimaterie-kernkop. Hij komt harder aan dan een explosieve granaat en treft een groter gebied. Kan alleen worden afgevuurd door de torpedolanceerder van een schip. Ontploft bij beschadiging.</StarshipWeapons_PhotonTorpedo.description>
+  <StarshipWeapons_Bullet_PhotonTorpedo.label>fotontorpedo</StarshipWeapons_Bullet_PhotonTorpedo.label>
+
+</LanguageData>

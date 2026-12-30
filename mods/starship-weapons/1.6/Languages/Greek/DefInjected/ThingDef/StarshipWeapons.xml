@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <StarshipWeapons_PhaserArray.label>συστοιχία φέιζερ</StarshipWeapons_PhaserArray.label>
+  <StarshipWeapons_PhaserArray.description>Ένα επανδρωμένο όπλο δέσμης για βαρυτικά σκάφη. Βρίσκεται μέσα στο κύτος και πυροβολεί προς τα έξω από την κορυφή του σκάφους, οπότε το σκάφος γύρω του δεν εμποδίζει ποτέ τη βολή. Η δέσμη σαρώνει τον στόχο και καίει ό,τι βρει στο πέρασμά της.\n\nΦτάνει σε όλο τον χάρτη, αλλά δεν μπορεί να στοχεύσει κάτι που είναι κοντά. Οι τοίχοι και τα βράχια έξω από το σκάφος σταματούν τη δέσμη. Όσο καλύτερος είναι ο σκοπευτής, τόσο πιο σταθερά μένει η δέσμη πάνω στον στόχο. Πρέπει να επαναφορτίζεται ανάμεσα στις βολές.\n\nΛειτουργεί στο διάστημα. Ένα βαρυτικό σκάφος μπορεί να υποστηρίξει τέσσερις συστοιχίες φέιζερ.</StarshipWeapons_PhaserArray.description>
+  <StarshipWeapons_PhaserEmitter.label>εκπομπός φέιζερ</StarshipWeapons_PhaserEmitter.label>
+  <StarshipWeapons_PhaserEmitter.description>Ο εκπομπός δέσμης μιας συστοιχίας φέιζερ.</StarshipWeapons_PhaserEmitter.description>
+  <StarshipWeapons_PhotonLauncher.label>εκτοξευτής φωτονίων</StarshipWeapons_PhotonLauncher.label>
+  <StarshipWeapons_PhotonLauncher.description>Ένας εκτοξευτής τορπιλών με έξι σωλήνες για βαρυτικά σκάφη. Βρίσκεται μέσα στο κύτος και εκτοξεύει πάνω από το σκάφος, οπότε λειτουργεί κάτω από στέγη. Ρίχνει τορπίλες φωτονίων ή οποιοδήποτε βλήμα όλμου, με υπερδιπλάσια ακρίβεια από ένα ολμοβόλο.\n\nΟι μεταφορείς γεμίζουν τους σωλήνες εκ των προτέρων και δεν χρειάζεται χειριστή. Ορίστε στόχο και εκτοξεύει μία ομοβροντία. Δεν ρίχνει ποτέ από μόνος του. Όπως και το ολμοβόλο, δεν μπορεί να χτυπήσει κάτι που είναι κοντά ή κάτω από βουνό.\n\nΛειτουργεί στο διάστημα. Ένα βαρυτικό σκάφος μπορεί να υποστηρίξει δύο εκτοξευτές φωτονίων.</StarshipWeapons_PhotonLauncher.description>
+  <StarshipWeapons_PhotonTubes.label>σωλήνες φωτονίων</StarshipWeapons_PhotonTubes.label>
+  <StarshipWeapons_PhotonTubes.description>Οι σωλήνες εκτόξευσης ενός εκτοξευτή φωτονίων.</StarshipWeapons_PhotonTubes.description>
+  <StarshipWeapons_PhotonTorpedo.label>τορπίλη φωτονίων</StarshipWeapons_PhotonTorpedo.label>
+  <StarshipWeapons_PhotonTorpedo.description>Μια κατευθυνόμενη τορπίλη με μικρή κεφαλή αντιύλης. Χτυπά πιο δυνατά από μια οβίδα ισχυρού εκρηκτικού και σε μεγαλύτερη έκταση. Μόνο ο εκτοξευτής τορπιλών ενός σκάφους μπορεί να τη ρίξει. Εκρήγνυται όταν υποστεί ζημιά.</StarshipWeapons_PhotonTorpedo.description>
+  <StarshipWeapons_Bullet_PhotonTorpedo.label>τορπίλη φωτονίων</StarshipWeapons_Bullet_PhotonTorpedo.label>
+
+</LanguageData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <StarshipWeapons_PhotonTorpedoes.label>фотонні торпеди</StarshipWeapons_PhotonTorpedoes.label>
+  <StarshipWeapons_PhotonTorpedoes.description>Відкриває будівництво торпедного апарата всередині гравкорабля та виготовлення фотонних торпед для нього.</StarshipWeapons_PhotonTorpedoes.description>
+  <StarshipWeapons_Phasers.label>фазери</StarshipWeapons_Phasers.label>
+  <StarshipWeapons_Phasers.description>Відкриває будівництво променевих гармат зі стрільцем, які ведуть вогонь зсередини гравкорабля.</StarshipWeapons_Phasers.description>
+
+</LanguageData>

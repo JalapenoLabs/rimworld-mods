@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <StarshipWeapons_PhaserBurn.label>phaserová popálenina</StarshipWeapons_PhaserBurn.label>
+  <StarshipWeapons_PhaserBurn.deathMessage>{0} {PAWN_gender ? byl zabit : byla zabita} phaserem.</StarshipWeapons_PhaserBurn.deathMessage>
+  <StarshipWeapons_PhotonBlast.label>fotonová exploze</StarshipWeapons_PhotonBlast.label>
+
+</LanguageData>

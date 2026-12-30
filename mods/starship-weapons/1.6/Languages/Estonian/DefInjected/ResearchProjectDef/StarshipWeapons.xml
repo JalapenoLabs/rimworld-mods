@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <StarshipWeapons_PhotonTorpedoes.label>footontorpeedod</StarshipWeapons_PhotonTorpedoes.label>
+  <StarshipWeapons_PhotonTorpedoes.description>Ehita oma gravitatsioonilaeva sisse torpeedoheitja ja valmista sellele footontorpeedosid.</StarshipWeapons_PhotonTorpedoes.description>
+  <StarshipWeapons_Phasers.label>faaserid</StarshipWeapons_Phasers.label>
+  <StarshipWeapons_Phasers.description>Ehita mehitatud kiirterelvi, mis tulistavad sinu gravitatsioonilaeva seest.</StarshipWeapons_Phasers.description>
+
+</LanguageData>

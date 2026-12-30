@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <StarshipWeapons_PhotonTorpedoes.label>fotonitorpedot</StarshipWeapons_PhotonTorpedoes.label>
+  <StarshipWeapons_PhotonTorpedoes.description>Rakenna torpedonheitin gravitaatioaluksesi sisään ja valmista siihen fotonitorpedoja.</StarshipWeapons_PhotonTorpedoes.description>
+  <StarshipWeapons_Phasers.label>faserit</StarshipWeapons_Phasers.label>
+  <StarshipWeapons_Phasers.description>Rakenna miehitettyjä sädeaseita, jotka ampuvat gravitaatioaluksesi sisältä.</StarshipWeapons_Phasers.description>
+
+</LanguageData>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <StarshipWeapons.TargetOnOwnShip>No pots disparar a la teva pròpia nau.</StarshipWeapons.TargetOnOwnShip>
+
+  <!-- Photon launcher -->
+  <StarshipWeapons.Fire>Dispara torpedes</StarshipWeapons.Fire>
+  <StarshipWeapons.FireDesc>Tria un objectiu i llança-hi una salva.</StarshipWeapons.FireDesc>
+  <StarshipWeapons.Salvo>Salva: {0}</StarshipWeapons.Salvo>
+  <StarshipWeapons.SalvoDesc>Quants torpedes es llancen a cada tret. Si n’hi ha menys de carregats, es llancen aquests.</StarshipWeapons.SalvoDesc>
+  <StarshipWeapons.Loaded>Torpedes: {0} / {1}</StarshipWeapons.Loaded>
+  <StarshipWeapons.Unload>Buida els tubs</StarshipWeapons.Unload>
+  <StarshipWeapons.UnloadDesc>Treu tot el que hi ha als tubs i ho deixa al costat del llançatorpedes. Els transportistes ho tornaran a carregar, tret que canviïs el que accepta el llançatorpedes.</StarshipWeapons.UnloadDesc>
+  <StarshipWeapons.TubesEmpty>{0} no té res carregat.</StarshipWeapons.TubesEmpty>
+  <StarshipWeapons.TubesFull>els tubs són plens</StarshipWeapons.TubesFull>
+  <StarshipWeapons.NoShells>no hi ha cap projectil que accepti</StarshipWeapons.NoShells>
+
+  <!-- Shown by Hard Burn after "Not ready:" -->
+  <StarshipWeapons.NoGunner>necessita un artiller</StarshipWeapons.NoGunner>
+</LanguageData>

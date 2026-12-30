@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <StarshipWeapons_PhotonTorpedoes.label>τορπίλες φωτονίων</StarshipWeapons_PhotonTorpedoes.label>
+  <StarshipWeapons_PhotonTorpedoes.description>Κατασκευάστε έναν εκτοξευτή τορπιλών μέσα στο βαρυτικό σας σκάφος και φτιάξτε τορπίλες φωτονίων για αυτόν.</StarshipWeapons_PhotonTorpedoes.description>
+  <StarshipWeapons_Phasers.label>φέιζερ</StarshipWeapons_Phasers.label>
+  <StarshipWeapons_Phasers.description>Κατασκευάστε επανδρωμένα όπλα δέσμης που βάλλουν μέσα από το βαρυτικό σας σκάφος.</StarshipWeapons_Phasers.description>
+
+</LanguageData>

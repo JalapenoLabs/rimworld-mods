@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <StarshipWeapons.TargetOnOwnShip>Nie można strzelać do własnego statku.</StarshipWeapons.TargetOnOwnShip>
+
+  <!-- Photon launcher -->
+  <StarshipWeapons.Fire>Wystrzel torpedy</StarshipWeapons.Fire>
+  <StarshipWeapons.FireDesc>Wybierz cel i wystrzel w niego jedną salwę.</StarshipWeapons.FireDesc>
+  <StarshipWeapons.Salvo>Salwa: {0}</StarshipWeapons.Salvo>
+  <StarshipWeapons.SalvoDesc>Ile torped wystrzelić w jednej salwie. Jeśli załadowano mniej, zostaną wystrzelone wszystkie.</StarshipWeapons.SalvoDesc>
+  <StarshipWeapons.Loaded>Torpedy: {0} / {1}</StarshipWeapons.Loaded>
+  <StarshipWeapons.Unload>Rozładuj rury</StarshipWeapons.Unload>
+  <StarshipWeapons.UnloadDesc>Wyjmuje wszystko z rur i kładzie obok wyrzutni. Tragarze załadują ją ponownie, chyba że zmienisz, jakie pociski przyjmuje.</StarshipWeapons.UnloadDesc>
+  <StarshipWeapons.TubesEmpty>{0}: nic nie załadowano.</StarshipWeapons.TubesEmpty>
+  <StarshipWeapons.TubesFull>rury są pełne</StarshipWeapons.TubesFull>
+  <StarshipWeapons.NoShells>brak dozwolonych pocisków</StarshipWeapons.NoShells>
+
+  <!-- Shown by Hard Burn after "Not ready:" -->
+  <StarshipWeapons.NoGunner>potrzebny strzelec</StarshipWeapons.NoGunner>
+</LanguageData>

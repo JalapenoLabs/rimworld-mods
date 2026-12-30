@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <StarshipWeapons.TargetOnOwnShip>Du kan ikke skyte på ditt eget skip.</StarshipWeapons.TargetOnOwnShip>
+
+  <!-- Photon launcher -->
+  <StarshipWeapons.Fire>Avfyr torpedoer</StarshipWeapons.Fire>
+  <StarshipWeapons.FireDesc>Velg et mål og avfyr én salve mot det.</StarshipWeapons.FireDesc>
+  <StarshipWeapons.Salvo>Salve: {0}</StarshipWeapons.Salvo>
+  <StarshipWeapons.SalvoDesc>Hvor mange torpedoer som avfyres hver gang. Hvis det er færre i rørene, avfyres de.</StarshipWeapons.SalvoDesc>
+  <StarshipWeapons.Loaded>Torpedoer: {0} / {1}</StarshipWeapons.Loaded>
+  <StarshipWeapons.Unload>Tøm rørene</StarshipWeapons.Unload>
+  <StarshipWeapons.UnloadDesc>Ta alt ut av rørene og legg det ved siden av torpedokasteren. Transportører lader den på nytt med mindre du endrer hva den godtar.</StarshipWeapons.UnloadDesc>
+  <StarshipWeapons.TubesEmpty>{0} er ikke ladet.</StarshipWeapons.TubesEmpty>
+  <StarshipWeapons.TubesFull>rørene er fulle</StarshipWeapons.TubesFull>
+  <StarshipWeapons.NoShells>ingen tillatte granater</StarshipWeapons.NoShells>
+
+  <!-- Shown by Hard Burn after "Not ready:" -->
+  <StarshipWeapons.NoGunner>trenger en skytter</StarshipWeapons.NoGunner>
+</LanguageData>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <StarshipWeapons_PhaserBurn.label>fázerová popálenina</StarshipWeapons_PhaserBurn.label>
+  <StarshipWeapons_PhaserBurn.deathMessage>Zabitie fázerom: {0}.</StarshipWeapons_PhaserBurn.deathMessage>
+  <StarshipWeapons_PhotonBlast.label>fotónový výbuch</StarshipWeapons_PhotonBlast.label>
+
+</LanguageData>

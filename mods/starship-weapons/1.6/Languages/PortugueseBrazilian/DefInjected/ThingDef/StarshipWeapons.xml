@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <StarshipWeapons_PhaserArray.label>bateria de phasers</StarshipWeapons_PhaserArray.label>
+  <StarshipWeapons_PhaserArray.description>Uma arma de feixe para gravinaves, operada por um artilheiro. Fica dentro do casco e dispara pelo topo da nave, então a própria nave nunca bloqueia o tiro. O feixe varre o alvo, queimando tudo por onde passa.\n\nAlcança o mapa inteiro, mas não consegue mirar em nada próximo. Paredes e rochas fora da nave bloqueiam o feixe. Um atirador melhor o mantém no alvo, e a arma precisa recarregar entre os tiros.\n\nFunciona no espaço. Uma gravinave pode suportar quatro baterias de phasers.</StarshipWeapons_PhaserArray.description>
+  <StarshipWeapons_PhaserEmitter.label>emissor de phaser</StarshipWeapons_PhaserEmitter.label>
+  <StarshipWeapons_PhaserEmitter.description>O emissor de feixe de uma bateria de phasers.</StarshipWeapons_PhaserEmitter.description>
+  <StarshipWeapons_PhotonLauncher.label>lança-torpedos fotônico</StarshipWeapons_PhotonLauncher.label>
+  <StarshipWeapons_PhotonLauncher.description>Um lança-torpedos de seis tubos para gravinaves. Fica dentro do casco e dispara para o alto, por cima da nave, então funciona embaixo de um teto. Dispara torpedos fotônicos ou qualquer munição de morteiro, com mais que o dobro da precisão de um morteiro.\n\nOs auxiliadores carregam os tubos com antecedência e ninguém precisa operá-lo. Escolha um alvo e ele lança uma salva. Nunca dispara sozinho. Assim como um morteiro, não consegue atingir nada próximo ou embaixo de uma montanha.\n\nFunciona no espaço. Uma gravinave pode suportar dois lança-torpedos fotônicos.</StarshipWeapons_PhotonLauncher.description>
+  <StarshipWeapons_PhotonTubes.label>tubos fotônicos</StarshipWeapons_PhotonTubes.label>
+  <StarshipWeapons_PhotonTubes.description>Os tubos de lançamento de um lança-torpedos fotônico.</StarshipWeapons_PhotonTubes.description>
+  <StarshipWeapons_PhotonTorpedo.label>torpedo fotônico</StarshipWeapons_PhotonTorpedo.label>
+  <StarshipWeapons_PhotonTorpedo.description>Um torpedo guiado com uma pequena ogiva de antimatéria. Causa mais dano que um projétil de explosão grande, em uma área maior. Só o lança-torpedos de uma nave pode dispará-lo. Explode quando danificado.</StarshipWeapons_PhotonTorpedo.description>
+  <StarshipWeapons_Bullet_PhotonTorpedo.label>torpedo fotônico</StarshipWeapons_Bullet_PhotonTorpedo.label>
+
+</LanguageData>

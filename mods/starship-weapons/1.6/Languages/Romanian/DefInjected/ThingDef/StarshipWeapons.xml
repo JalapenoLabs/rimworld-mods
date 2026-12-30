@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <StarshipWeapons_PhaserArray.label>tun cu fazer</StarshipWeapons_PhaserArray.label>
+  <StarshipWeapons_PhaserArray.description>O armă cu fascicul pentru nave gravitaționale, operată de un trăgător. Stă în interiorul carenei și trage prin partea de sus a navei, așa că nava nu îi blochează niciodată tirul. Fasciculul mătură ținta și arde tot ce atinge.\n\nBate pe toată harta, dar nu poate ținti nimic aflat aproape. Zidurile și stâncile din afara navei opresc fasciculul. Un trăgător mai bun îl ține mai precis pe țintă. Trebuie să se reîncarce între trageri.\n\nFuncționează în spațiu. O navă gravitațională poate avea patru tunuri cu fazer.</StarshipWeapons_PhaserArray.description>
+  <StarshipWeapons_PhaserEmitter.label>emițător de fazer</StarshipWeapons_PhaserEmitter.label>
+  <StarshipWeapons_PhaserEmitter.description>Emițătorul de fascicul al unui tun cu fazer.</StarshipWeapons_PhaserEmitter.description>
+  <StarshipWeapons_PhotonLauncher.label>lansator fotonic</StarshipWeapons_PhotonLauncher.label>
+  <StarshipWeapons_PhotonLauncher.description>Un lansator de torpile cu șase tuburi pentru nave gravitaționale. Stă în interiorul carenei și lansează în sus, peste navă, așa că funcționează sub acoperiș. Trage torpile fotonice sau orice obuz de mortier, de peste două ori mai precis decât un mortier.\n\nCărătorii încarcă tuburile din timp și nimeni nu trebuie să îl opereze. Alegeți o țintă, iar lansatorul trage o singură salvă. Nu trage niciodată de la sine. La fel ca un mortier, nu poate lovi nimic aflat aproape sau sub un munte.\n\nFuncționează în spațiu. O navă gravitațională poate avea două lansatoare fotonice.</StarshipWeapons_PhotonLauncher.description>
+  <StarshipWeapons_PhotonTubes.label>tuburi fotonice</StarshipWeapons_PhotonTubes.label>
+  <StarshipWeapons_PhotonTubes.description>Tuburile de lansare ale unui lansator fotonic.</StarshipWeapons_PhotonTubes.description>
+  <StarshipWeapons_PhotonTorpedo.label>torpilă fotonică</StarshipWeapons_PhotonTorpedo.label>
+  <StarshipWeapons_PhotonTorpedo.description>O torpilă ghidată cu un mic focos de antimaterie. Lovește mai tare decât un proiectil cu explozie puternică și pe o zonă mai largă. Poate fi lansată doar de lansatorul de torpile al unei nave. Explodează atunci când este deteriorată.</StarshipWeapons_PhotonTorpedo.description>
+  <StarshipWeapons_Bullet_PhotonTorpedo.label>torpilă fotonică</StarshipWeapons_Bullet_PhotonTorpedo.label>
+
+</LanguageData>

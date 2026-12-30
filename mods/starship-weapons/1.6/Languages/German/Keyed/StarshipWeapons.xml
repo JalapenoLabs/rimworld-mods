@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <StarshipWeapons.TargetOnOwnShip>Du kannst nicht auf dein eigenes Schiff feuern.</StarshipWeapons.TargetOnOwnShip>
+
+  <!-- Photon launcher -->
+  <StarshipWeapons.Fire>Torpedos abfeuern</StarshipWeapons.Fire>
+  <StarshipWeapons.FireDesc>Wähle ein Ziel und feuere eine Salve darauf ab.</StarshipWeapons.FireDesc>
+  <StarshipWeapons.Salvo>Salve: {0}</StarshipWeapons.Salvo>
+  <StarshipWeapons.SalvoDesc>Wie viele Torpedos pro Salve abgefeuert werden. Sind weniger geladen, werden nur diese abgefeuert.</StarshipWeapons.SalvoDesc>
+  <StarshipWeapons.Loaded>Torpedos: {0} / {1}</StarshipWeapons.Loaded>
+  <StarshipWeapons.Unload>Rohre entladen</StarshipWeapons.Unload>
+  <StarshipWeapons.UnloadDesc>Nimm alles aus den Rohren und lege es neben dem Werfer ab. Träger beladen ihn wieder, es sei denn, du änderst, was der Werfer annimmt.</StarshipWeapons.UnloadDesc>
+  <StarshipWeapons.TubesEmpty>{0} ist nicht geladen.</StarshipWeapons.TubesEmpty>
+  <StarshipWeapons.TubesFull>alle Rohre sind voll</StarshipWeapons.TubesFull>
+  <StarshipWeapons.NoShells>keine zulässigen Granaten</StarshipWeapons.NoShells>
+
+  <!-- Shown by Hard Burn after "Not ready:" -->
+  <StarshipWeapons.NoGunner>benötigt einen Schützen</StarshipWeapons.NoGunner>
+</LanguageData>

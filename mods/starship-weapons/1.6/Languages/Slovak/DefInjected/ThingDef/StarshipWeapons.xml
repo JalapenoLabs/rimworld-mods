@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <StarshipWeapons_PhaserArray.label>fázerové delo</StarshipWeapons_PhaserArray.label>
+  <StarshipWeapons_PhaserArray.description>Lúčová zbraň pre gravilode, ktorú obsluhuje strelec. Je umiestnená vnútri trupu a strieľa von cez vrch lode, takže jej samotná loď nikdy nebráni v streľbe. Lúč prechádza cez cieľ a spaľuje všetko, čoho sa dotkne.\n\nDostrelí cez celú mapu, ale nemôže mieriť na nič blízke. Steny a skaly mimo lode lúč zastavia. Lepší strelec ho na cieli udrží presnejšie. Medzi výstrelmi sa musí znova nabiť.\n\nFunguje vo vesmíre. Jedna graviloď môže mať štyri fázerové delá.</StarshipWeapons_PhaserArray.description>
+  <StarshipWeapons_PhaserEmitter.label>fázerový emitor</StarshipWeapons_PhaserEmitter.label>
+  <StarshipWeapons_PhaserEmitter.description>Emitor lúča fázerového dela.</StarshipWeapons_PhaserEmitter.description>
+  <StarshipWeapons_PhotonLauncher.label>fotónový torpédomet</StarshipWeapons_PhotonLauncher.label>
+  <StarshipWeapons_PhotonLauncher.description>Torpédomet so šiestimi odpaľovacími trubicami pre gravilode. Je umiestnený vnútri trupu a strieľa nahor ponad loď, takže funguje aj pod strechou. Vystreľuje fotónové torpéda aj všetky mínometné míny, a to viac než dvakrát presnejšie ako mínomet.\n\nNosiči nabíjajú trubice vopred a nikto ho nemusí obsluhovať. Určite cieľ a torpédomet vypáli jednu salvu. Sám od seba nikdy nestrieľa. Rovnako ako mínomet nezasiahne nič, čo je blízko alebo pod horou.\n\nFunguje vo vesmíre. Jedna graviloď môže mať dva fotónové torpédomety.</StarshipWeapons_PhotonLauncher.description>
+  <StarshipWeapons_PhotonTubes.label>fotónové trubice</StarshipWeapons_PhotonTubes.label>
+  <StarshipWeapons_PhotonTubes.description>Odpaľovacie trubice fotónového torpédometu.</StarshipWeapons_PhotonTubes.description>
+  <StarshipWeapons_PhotonTorpedo.label>fotónové torpédo</StarshipWeapons_PhotonTorpedo.label>
+  <StarshipWeapons_PhotonTorpedo.description>Navádzané torpédo s malou antihmotovou hlavicou. Má silnejší účinok ako výbušná mínometná mína a zasiahne väčšiu oblasť. Odpáliť ho môže iba lodný torpédomet. Pri poškodení vybuchne.</StarshipWeapons_PhotonTorpedo.description>
+  <StarshipWeapons_Bullet_PhotonTorpedo.label>fotónové torpédo</StarshipWeapons_Bullet_PhotonTorpedo.label>
+
+</LanguageData>

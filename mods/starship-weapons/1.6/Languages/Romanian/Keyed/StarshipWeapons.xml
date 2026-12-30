@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <StarshipWeapons.TargetOnOwnShip>Nu se poate trage în propria navă.</StarshipWeapons.TargetOnOwnShip>
+
+  <!-- Photon launcher -->
+  <StarshipWeapons.Fire>Lansează torpile</StarshipWeapons.Fire>
+  <StarshipWeapons.FireDesc>Alege o țintă și lansează o salvă asupra ei.</StarshipWeapons.FireDesc>
+  <StarshipWeapons.Salvo>Salvă: {0}</StarshipWeapons.Salvo>
+  <StarshipWeapons.SalvoDesc>Câte torpile se lansează la fiecare salvă. Dacă sunt încărcate mai puține, se lansează acelea.</StarshipWeapons.SalvoDesc>
+  <StarshipWeapons.Loaded>Torpile: {0} / {1}</StarshipWeapons.Loaded>
+  <StarshipWeapons.Unload>Descarcă tuburile</StarshipWeapons.Unload>
+  <StarshipWeapons.UnloadDesc>Scoate tot din tuburi și lasă conținutul lângă lansator. Cărătorii îl încarcă din nou dacă nu schimbați ce obuze acceptă.</StarshipWeapons.UnloadDesc>
+  <StarshipWeapons.TubesEmpty>{0} nu are nimic încărcat.</StarshipWeapons.TubesEmpty>
+  <StarshipWeapons.TubesFull>tuburile sunt pline</StarshipWeapons.TubesFull>
+  <StarshipWeapons.NoShells>niciun obuz acceptat</StarshipWeapons.NoShells>
+
+  <!-- Shown by Hard Burn after "Not ready:" -->
+  <StarshipWeapons.NoGunner>are nevoie de un trăgător</StarshipWeapons.NoGunner>
+</LanguageData>

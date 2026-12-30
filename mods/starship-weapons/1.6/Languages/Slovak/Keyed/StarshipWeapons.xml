@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <StarshipWeapons.TargetOnOwnShip>Nie je možné strieľať na vlastnú loď.</StarshipWeapons.TargetOnOwnShip>
+
+  <!-- Photon launcher -->
+  <StarshipWeapons.Fire>Odpáliť torpéda</StarshipWeapons.Fire>
+  <StarshipWeapons.FireDesc>Vyberte cieľ a vypáľte naň jednu salvu.</StarshipWeapons.FireDesc>
+  <StarshipWeapons.Salvo>Salva: {0}</StarshipWeapons.Salvo>
+  <StarshipWeapons.SalvoDesc>Koľko torpéd sa má odpáliť v jednej salve. Ak je ich nabitých menej, odpália sa všetky nabité.</StarshipWeapons.SalvoDesc>
+  <StarshipWeapons.Loaded>Torpéda: {0} / {1}</StarshipWeapons.Loaded>
+  <StarshipWeapons.Unload>Vyprázdniť trubice</StarshipWeapons.Unload>
+  <StarshipWeapons.UnloadDesc>Vyberie z trubíc všetko a položí to vedľa torpédometu. Nosiči ho znova nabijú, ak nezmeníte, akú muníciu prijíma.</StarshipWeapons.UnloadDesc>
+  <StarshipWeapons.TubesEmpty>{0}: nič nie je nabité.</StarshipWeapons.TubesEmpty>
+  <StarshipWeapons.TubesFull>trubice sú plné</StarshipWeapons.TubesFull>
+  <StarshipWeapons.NoShells>žiadna povolená munícia</StarshipWeapons.NoShells>
+
+  <!-- Shown by Hard Burn after "Not ready:" -->
+  <StarshipWeapons.NoGunner>potrebuje strelca</StarshipWeapons.NoGunner>
+</LanguageData>

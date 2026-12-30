@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <StarshipWeapons.TargetOnOwnShip>No puedes disparar a tu propia nave.</StarshipWeapons.TargetOnOwnShip>
+
+  <!-- Photon launcher -->
+  <StarshipWeapons.Fire>Disparar torpedos</StarshipWeapons.Fire>
+  <StarshipWeapons.FireDesc>Elige un objetivo y lánzale una salva.</StarshipWeapons.FireDesc>
+  <StarshipWeapons.Salvo>Salva: {0}</StarshipWeapons.Salvo>
+  <StarshipWeapons.SalvoDesc>Cuántos torpedos se lanzan en cada disparo. Si hay menos cargados, se lanzan esos.</StarshipWeapons.SalvoDesc>
+  <StarshipWeapons.Loaded>Torpedos: {0} / {1}</StarshipWeapons.Loaded>
+  <StarshipWeapons.Unload>Vaciar tubos</StarshipWeapons.Unload>
+  <StarshipWeapons.UnloadDesc>Saca todo lo que hay en los tubos y lo deja junto al lanzatorpedos. Los transportistas volverán a cargarlo, a menos que cambies lo que acepta el lanzatorpedos.</StarshipWeapons.UnloadDesc>
+  <StarshipWeapons.TubesEmpty>{0} no tiene nada cargado.</StarshipWeapons.TubesEmpty>
+  <StarshipWeapons.TubesFull>los tubos están llenos</StarshipWeapons.TubesFull>
+  <StarshipWeapons.NoShells>no hay proyectiles que acepte</StarshipWeapons.NoShells>
+
+  <!-- Shown by Hard Burn after "Not ready:" -->
+  <StarshipWeapons.NoGunner>necesita un artillero</StarshipWeapons.NoGunner>
+</LanguageData>

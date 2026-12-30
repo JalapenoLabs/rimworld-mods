@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <StarshipWeapons_PhaserArray.label>phaserkanon</StarshipWeapons_PhaserArray.label>
+  <StarshipWeapons_PhaserArray.description>Et bemandet strålevåben til gravitationsskibe. Det sidder inde i skroget og skyder ud gennem skibets top, så skibet aldrig selv blokerer skuddet. Strålen fejer hen over målet og brænder alt, den rammer.\n\nVåbnet kan nå hele kortet, men det kan ikke sigte på noget, der er tæt på. Mure og klipper uden for skibet stopper strålen. En bedre skytte holder strålen på målet, og våbnet skal genoplades mellem skuddene.\n\nVirker i verdensrummet. Et gravitationsskib kan have op til fire phaserkanoner.</StarshipWeapons_PhaserArray.description>
+  <StarshipWeapons_PhaserEmitter.label>phaseremitter</StarshipWeapons_PhaserEmitter.label>
+  <StarshipWeapons_PhaserEmitter.description>Stråleemitteren i en phaserkanon.</StarshipWeapons_PhaserEmitter.description>
+  <StarshipWeapons_PhotonLauncher.label>fotonkaster</StarshipWeapons_PhotonLauncher.label>
+  <StarshipWeapons_PhotonLauncher.description>En torpedokaster med seks rør til gravitationsskibe. Den sidder inde i skroget og skyder op over skibet, så den virker også under et tag. Den affyrer fotontorpedoer eller alle slags mortérgranater, mere end dobbelt så præcist som en mortér.\n\nSlæbere fylder rørene på forhånd, og ingen behøver at bemande den. Udpeg et mål, og den affyrer én salve. Den skyder aldrig af sig selv. Ligesom en mortér kan den ikke ramme noget, der er tæt på eller under et bjerg.\n\nVirker i verdensrummet. Et gravitationsskib kan have op til to fotonkastere.</StarshipWeapons_PhotonLauncher.description>
+  <StarshipWeapons_PhotonTubes.label>fotonrør</StarshipWeapons_PhotonTubes.label>
+  <StarshipWeapons_PhotonTubes.description>Affyringsrørene i en fotonkaster.</StarshipWeapons_PhotonTubes.description>
+  <StarshipWeapons_PhotonTorpedo.label>fotontorpedo</StarshipWeapons_PhotonTorpedo.label>
+  <StarshipWeapons_PhotonTorpedo.description>En styret torpedo med et lille antimateriesprænghoved. Den rammer hårdere end en højeksplosiv granat og over et større område. Kan kun affyres fra et skibs torpedokaster. Eksploderer, når den beskadiges.</StarshipWeapons_PhotonTorpedo.description>
+  <StarshipWeapons_Bullet_PhotonTorpedo.label>fotontorpedo</StarshipWeapons_Bullet_PhotonTorpedo.label>
+
+</LanguageData>

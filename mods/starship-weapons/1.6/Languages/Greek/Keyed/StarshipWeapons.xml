@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <StarshipWeapons.TargetOnOwnShip>Δεν μπορείτε να ρίξετε στο δικό σας σκάφος.</StarshipWeapons.TargetOnOwnShip>
+
+  <!-- Photon launcher -->
+  <StarshipWeapons.Fire>Εκτόξευση τορπιλών</StarshipWeapons.Fire>
+  <StarshipWeapons.FireDesc>Επιλέξτε στόχο και εκτοξεύστε εναντίον του μία ομοβροντία.</StarshipWeapons.FireDesc>
+  <StarshipWeapons.Salvo>Ομοβροντία: {0}</StarshipWeapons.Salvo>
+  <StarshipWeapons.SalvoDesc>Πόσες τορπίλες εκτοξεύονται σε κάθε βολή. Αν είναι φορτωμένες λιγότερες, εκτοξεύονται όσες υπάρχουν.</StarshipWeapons.SalvoDesc>
+  <StarshipWeapons.Loaded>Τορπίλες: {0} / {1}</StarshipWeapons.Loaded>
+  <StarshipWeapons.Unload>Άδειασμα σωλήνων</StarshipWeapons.Unload>
+  <StarshipWeapons.UnloadDesc>Βγάζει τα πάντα από τους σωλήνες και τα αφήνει δίπλα στον εκτοξευτή. Οι μεταφορείς τον γεμίζουν ξανά, εκτός αν αλλάξετε τα βλήματα που δέχεται.</StarshipWeapons.UnloadDesc>
+  <StarshipWeapons.TubesEmpty>{0}: δεν έχει φορτωθεί τίποτα.</StarshipWeapons.TubesEmpty>
+  <StarshipWeapons.TubesFull>οι σωλήνες είναι γεμάτοι</StarshipWeapons.TubesFull>
+  <StarshipWeapons.NoShells>δεν υπάρχουν βλήματα που να δέχεται</StarshipWeapons.NoShells>
+
+  <!-- Shown by Hard Burn after "Not ready:" -->
+  <StarshipWeapons.NoGunner>χρειάζεται πυροβολητή</StarshipWeapons.NoGunner>
+</LanguageData>

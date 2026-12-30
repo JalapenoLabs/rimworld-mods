@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <StarshipWeapons_PhaserBurn.label>phaserbrännskada</StarshipWeapons_PhaserBurn.label>
+  <StarshipWeapons_PhaserBurn.deathMessage>{0} har dödats av en phaser.</StarshipWeapons_PhaserBurn.deathMessage>
+  <StarshipWeapons_PhotonBlast.label>fotonexplosion</StarshipWeapons_PhotonBlast.label>
+
+</LanguageData>

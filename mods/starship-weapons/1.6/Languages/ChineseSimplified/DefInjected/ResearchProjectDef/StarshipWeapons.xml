@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <StarshipWeapons_PhotonTorpedoes.label>光子鱼雷</StarshipWeapons_PhotonTorpedoes.label>
+  <StarshipWeapons_PhotonTorpedoes.description>在逆重飞船内部建造鱼雷发射器，并为其制造光子鱼雷。</StarshipWeapons_PhotonTorpedoes.description>
+  <StarshipWeapons_Phasers.label>相位炮</StarshipWeapons_Phasers.label>
+  <StarshipWeapons_Phasers.description>建造由人员操纵、可从逆重飞船内部开火的能量武器。</StarshipWeapons_Phasers.description>
+
+</LanguageData>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <StarshipWeapons_PhaserArray.label>batería de fáseres</StarshipWeapons_PhaserArray.label>
+  <StarshipWeapons_PhaserArray.description>Un arma de rayos para gravinaves, manejada por un artillero. Va dentro del casco y dispara por la parte superior de la nave, así que la propia nave nunca bloquea el disparo. El rayo barre el objetivo y quema todo a su paso.\n\nAlcanza todo el mapa, pero no puede apuntar a nada cercano. Las paredes y la roca de fuera de la nave detienen el rayo. Un mejor tirador lo mantiene sobre el objetivo, y el arma debe recargarse entre disparos.\n\nFunciona en el espacio. Una gravinave puede soportar cuatro baterías de fáseres.</StarshipWeapons_PhaserArray.description>
+  <StarshipWeapons_PhaserEmitter.label>emisor fáser</StarshipWeapons_PhaserEmitter.label>
+  <StarshipWeapons_PhaserEmitter.description>El emisor de rayos de una batería de fáseres.</StarshipWeapons_PhaserEmitter.description>
+  <StarshipWeapons_PhotonLauncher.label>lanzatorpedos de fotones</StarshipWeapons_PhotonLauncher.label>
+  <StarshipWeapons_PhotonLauncher.description>Un lanzatorpedos de seis tubos para gravinaves. Va dentro del casco y dispara hacia arriba, por encima de la nave, así que funciona bajo techo. Dispara torpedos de fotones o cualquier proyectil de mortero, con más del doble de precisión que un mortero.\n\nLos transportistas cargan los tubos con antelación y no hace falta un artillero. Indica un objetivo y lanzará una salva. Nunca dispara por sí solo. Como un mortero, no puede alcanzar nada cercano ni bajo una montaña.\n\nFunciona en el espacio. Una gravinave puede soportar dos lanzatorpedos de fotones.</StarshipWeapons_PhotonLauncher.description>
+  <StarshipWeapons_PhotonTubes.label>tubos de fotones</StarshipWeapons_PhotonTubes.label>
+  <StarshipWeapons_PhotonTubes.description>Los tubos de lanzamiento de un lanzatorpedos de fotones.</StarshipWeapons_PhotonTubes.description>
+  <StarshipWeapons_PhotonTorpedo.label>torpedo de fotones</StarshipWeapons_PhotonTorpedo.label>
+  <StarshipWeapons_PhotonTorpedo.description>Un torpedo guiado con una pequeña ojiva de antimateria. Golpea con más fuerza que un proyectil altamente explosivo y en un área mayor. Solo puede dispararlo el lanzatorpedos de una nave. Explota al ser dañado.</StarshipWeapons_PhotonTorpedo.description>
+  <StarshipWeapons_Bullet_PhotonTorpedo.label>torpedo de fotones</StarshipWeapons_Bullet_PhotonTorpedo.label>
+
+</LanguageData>

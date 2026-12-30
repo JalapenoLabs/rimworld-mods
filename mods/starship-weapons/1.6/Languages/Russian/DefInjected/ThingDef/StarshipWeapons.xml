@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <StarshipWeapons_PhaserArray.label>фазерная установка</StarshipWeapons_PhaserArray.label>
+  <StarshipWeapons_PhaserArray.description>Лучевое оружие для гравикораблей, которым управляет наводчик. Размещается внутри корпуса и стреляет через верх корабля, поэтому сам корабль никогда не перекрывает линию огня. Луч проходит по цели, сжигая всё на своём пути.\n\nБьёт через всю карту, но не может наводиться на близкие цели. Стены и скалы за пределами корабля останавливают луч. Чем лучше стреляет наводчик, тем точнее луч держится на цели. Между выстрелами установке требуется зарядка.\n\nРаботает в космосе. Гравикорабль может нести до четырёх фазерных установок.</StarshipWeapons_PhaserArray.description>
+  <StarshipWeapons_PhaserEmitter.label>фазерный излучатель</StarshipWeapons_PhaserEmitter.label>
+  <StarshipWeapons_PhaserEmitter.description>Излучатель фазерной установки.</StarshipWeapons_PhaserEmitter.description>
+  <StarshipWeapons_PhotonLauncher.label>фотонный торпедный аппарат</StarshipWeapons_PhotonLauncher.label>
+  <StarshipWeapons_PhotonLauncher.description>Шеститрубный торпедный аппарат для гравикораблей. Размещается внутри корпуса и стреляет вверх, поверх корабля, поэтому работает под крышей. Запускает фотонные торпеды и любые миномётные снаряды более чем вдвое точнее миномёта.\n\nНосильщики заряжают трубы заранее, а наводчик не нужен. Укажите цель, и аппарат даст один залп. Сам он никогда не стреляет. Как и миномёт, он не может поразить цель, которая находится слишком близко или под толщей горной породы.\n\nРаботает в космосе. Гравикорабль может нести до двух фотонных торпедных аппаратов.</StarshipWeapons_PhotonLauncher.description>
+  <StarshipWeapons_PhotonTubes.label>фотонные пусковые трубы</StarshipWeapons_PhotonTubes.label>
+  <StarshipWeapons_PhotonTubes.description>Пусковые трубы фотонного торпедного аппарата.</StarshipWeapons_PhotonTubes.description>
+  <StarshipWeapons_PhotonTorpedo.label>фотонная торпеда</StarshipWeapons_PhotonTorpedo.label>
+  <StarshipWeapons_PhotonTorpedo.description>Управляемая торпеда с небольшой боеголовкой из антиматерии. Бьёт сильнее осколочного снаряда и поражает большую площадь. Выпустить её может только корабельный торпедный аппарат. При повреждении взрывается.</StarshipWeapons_PhotonTorpedo.description>
+  <StarshipWeapons_Bullet_PhotonTorpedo.label>фотонная торпеда</StarshipWeapons_Bullet_PhotonTorpedo.label>
+
+</LanguageData>

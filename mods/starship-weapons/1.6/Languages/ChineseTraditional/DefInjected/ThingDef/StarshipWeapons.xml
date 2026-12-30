@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <StarshipWeapons_PhaserArray.label>相位砲陣列</StarshipWeapons_PhaserArray.label>
+  <StarshipWeapons_PhaserArray.description>一種需要人員操作的重力船光束武器。它安裝在船體內部，從船頂向外開火，因此周圍的船體不會擋住射擊。光束會掃過目標，燒灼沿途的一切。\n\n射程涵蓋整張地圖，但無法瞄準近處的目標。船外的牆壁和岩石會擋住光束。操作者的射擊技術越好，光束就越能穩定地對準目標。每次射擊後都需要重新充電。\n\n可在太空中使用。一艘重力船最多可搭載四座相位砲陣列。</StarshipWeapons_PhaserArray.description>
+  <StarshipWeapons_PhaserEmitter.label>相位砲發射器</StarshipWeapons_PhaserEmitter.label>
+  <StarshipWeapons_PhaserEmitter.description>相位砲陣列的光束發射器。</StarshipWeapons_PhaserEmitter.description>
+  <StarshipWeapons_PhotonLauncher.label>光子魚雷發射器</StarshipWeapons_PhotonLauncher.label>
+  <StarshipWeapons_PhotonLauncher.description>一種擁有六根發射管的重力船魚雷發射器。它安裝在船體內部，從船的上方向外發射，因此可以在屋頂下使用。能發射光子魚雷或任何迫擊砲彈，精準度是迫擊砲的兩倍以上。\n\n搬運人員會事先裝填發射管，不需要有人操作。指定目標後，它會進行一次齊射，絕不會自行開火。和迫擊砲一樣，它無法擊中近處或山體下方的目標。\n\n可在太空中使用。一艘重力船最多可搭載兩座光子魚雷發射器。</StarshipWeapons_PhotonLauncher.description>
+  <StarshipWeapons_PhotonTubes.label>光子魚雷發射管</StarshipWeapons_PhotonTubes.label>
+  <StarshipWeapons_PhotonTubes.description>光子魚雷發射器的發射管。</StarshipWeapons_PhotonTubes.description>
+  <StarshipWeapons_PhotonTorpedo.label>光子魚雷</StarshipWeapons_PhotonTorpedo.label>
+  <StarshipWeapons_PhotonTorpedo.description>一種裝有小型反物質彈頭的導引魚雷。威力比高爆砲彈更強，範圍也更大。只有船艦的魚雷發射器才能發射。受損時會爆炸。</StarshipWeapons_PhotonTorpedo.description>
+  <StarshipWeapons_Bullet_PhotonTorpedo.label>光子魚雷</StarshipWeapons_Bullet_PhotonTorpedo.label>
+
+</LanguageData>

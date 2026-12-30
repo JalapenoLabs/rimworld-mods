@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <StarshipWeapons.TargetOnOwnShip>Không thể bắn vào tàu của chính mình.</StarshipWeapons.TargetOnOwnShip>
+
+  <!-- Photon launcher -->
+  <StarshipWeapons.Fire>Phóng ngư lôi</StarshipWeapons.Fire>
+  <StarshipWeapons.FireDesc>Chọn một mục tiêu và bắn một loạt vào đó.</StarshipWeapons.FireDesc>
+  <StarshipWeapons.Salvo>Loạt bắn: {0}</StarshipWeapons.Salvo>
+  <StarshipWeapons.SalvoDesc>Số ngư lôi được phóng mỗi lần bắn. Nếu số đã nạp ít hơn, bệ phóng sẽ bắn hết số đó.</StarshipWeapons.SalvoDesc>
+  <StarshipWeapons.Loaded>Ngư lôi: {0} / {1}</StarshipWeapons.Loaded>
+  <StarshipWeapons.Unload>Dỡ đạn khỏi ống phóng</StarshipWeapons.Unload>
+  <StarshipWeapons.UnloadDesc>Lấy mọi thứ ra khỏi ống phóng và đặt cạnh bệ phóng. Người vận chuyển sẽ nạp lại trừ khi bạn thay đổi loại đạn mà bệ phóng chấp nhận.</StarshipWeapons.UnloadDesc>
+  <StarshipWeapons.TubesEmpty>{0} chưa được nạp đạn.</StarshipWeapons.TubesEmpty>
+  <StarshipWeapons.TubesFull>các ống phóng đã đầy</StarshipWeapons.TubesFull>
+  <StarshipWeapons.NoShells>không có loại đạn phù hợp</StarshipWeapons.NoShells>
+
+  <!-- Shown by Hard Burn after "Not ready:" -->
+  <StarshipWeapons.NoGunner>cần xạ thủ</StarshipWeapons.NoGunner>
+</LanguageData>

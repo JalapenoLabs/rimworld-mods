@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <StarshipWeapons_PhotonTorpedoes.label>torpile fotonice</StarshipWeapons_PhotonTorpedoes.label>
+  <StarshipWeapons_PhotonTorpedoes.description>Construiți un lansator de torpile în interiorul navei gravitaționale și fabricați torpile fotonice pentru el.</StarshipWeapons_PhotonTorpedoes.description>
+  <StarshipWeapons_Phasers.label>fazere</StarshipWeapons_Phasers.label>
+  <StarshipWeapons_Phasers.description>Construiți arme cu fascicul, operate de un trăgător, care trag din interiorul navei gravitaționale.</StarshipWeapons_Phasers.description>
+
+</LanguageData>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <StarshipWeapons.TargetOnOwnShip>Je kunt niet op je eigen schip vuren.</StarshipWeapons.TargetOnOwnShip>
+
+  <!-- Photon launcher -->
+  <StarshipWeapons.Fire>Vuur torpedo’s af</StarshipWeapons.Fire>
+  <StarshipWeapons.FireDesc>Kies een doel en vuur er één salvo op af.</StarshipWeapons.FireDesc>
+  <StarshipWeapons.Salvo>Salvo: {0}</StarshipWeapons.Salvo>
+  <StarshipWeapons.SalvoDesc>Hoeveel torpedo’s er per keer worden afgevuurd. Zijn er minder geladen, dan worden die afgevuurd.</StarshipWeapons.SalvoDesc>
+  <StarshipWeapons.Loaded>Torpedo’s: {0} / {1}</StarshipWeapons.Loaded>
+  <StarshipWeapons.Unload>Buizen legen</StarshipWeapons.Unload>
+  <StarshipWeapons.UnloadDesc>Haal alles uit de buizen en leg het naast de lanceerder neer. Slepers laden hem opnieuw, tenzij je wijzigt wat de lanceerder accepteert.</StarshipWeapons.UnloadDesc>
+  <StarshipWeapons.TubesEmpty>{0} is niet geladen.</StarshipWeapons.TubesEmpty>
+  <StarshipWeapons.TubesFull>buizen zijn vol</StarshipWeapons.TubesFull>
+  <StarshipWeapons.NoShells>geen toegestane granaten</StarshipWeapons.NoShells>
+
+  <!-- Shown by Hard Burn after "Not ready:" -->
+  <StarshipWeapons.NoGunner>heeft een schutter nodig</StarshipWeapons.NoGunner>
+</LanguageData>

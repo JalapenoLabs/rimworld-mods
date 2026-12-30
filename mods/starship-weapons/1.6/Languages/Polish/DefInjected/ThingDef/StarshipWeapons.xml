@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <StarshipWeapons_PhaserArray.label>działo fazerowe</StarshipWeapons_PhaserArray.label>
+  <StarshipWeapons_PhaserArray.description>Załogowa broń strumieniowa dla grawstatków. Mieści się wewnątrz kadłuba i strzela przez górę statku, więc sam statek nigdy nie zasłania strzału. Wiązka przesuwa się po celu i pali wszystko na swojej drodze.\n\nSięga przez całą mapę, ale nie może celować w nic, co jest blisko. Ściany i skały poza statkiem zatrzymują wiązkę. Lepszy strzelec dokładniej utrzymuje ją na celu. Między strzałami musi się naładować.\n\nDziała w kosmosie. Jeden grawstatek może mieć cztery działa fazerowe.</StarshipWeapons_PhaserArray.description>
+  <StarshipWeapons_PhaserEmitter.label>emiter fazerowy</StarshipWeapons_PhaserEmitter.label>
+  <StarshipWeapons_PhaserEmitter.description>Emiter wiązki działa fazerowego.</StarshipWeapons_PhaserEmitter.description>
+  <StarshipWeapons_PhotonLauncher.label>wyrzutnia fotonowa</StarshipWeapons_PhotonLauncher.label>
+  <StarshipWeapons_PhotonLauncher.description>Sześciorurowa wyrzutnia torped dla grawstatków. Mieści się wewnątrz kadłuba i strzela w górę, ponad statek, więc działa pod dachem. Wystrzeliwuje torpedy fotonowe i dowolne pociski moździerzowe, ponad dwa razy celniej niż moździerz.\n\nTragarze ładują rury z wyprzedzeniem i nikt nie musi jej obsługiwać. Wskaż cel, a wystrzeli jedną salwę. Nigdy nie strzela sama. Tak jak moździerz, nie trafi w nic, co jest blisko lub pod grubym dachem skalnym.\n\nDziała w kosmosie. Jeden grawstatek może mieć dwie wyrzutnie fotonowe.</StarshipWeapons_PhotonLauncher.description>
+  <StarshipWeapons_PhotonTubes.label>rury wyrzutni fotonowej</StarshipWeapons_PhotonTubes.label>
+  <StarshipWeapons_PhotonTubes.description>Rury startowe wyrzutni fotonowej.</StarshipWeapons_PhotonTubes.description>
+  <StarshipWeapons_PhotonTorpedo.label>torpeda fotonowa</StarshipWeapons_PhotonTorpedo.label>
+  <StarshipWeapons_PhotonTorpedo.description>Kierowana torpeda z małą głowicą antymaterii. Uderza mocniej niż pocisk silnie wybuchowy i razi większy obszar. Może ją wystrzelić tylko wyrzutnia torped na statku. Wybucha po uszkodzeniu.</StarshipWeapons_PhotonTorpedo.description>
+  <StarshipWeapons_Bullet_PhotonTorpedo.label>torpeda fotonowa</StarshipWeapons_Bullet_PhotonTorpedo.label>
+
+</LanguageData>

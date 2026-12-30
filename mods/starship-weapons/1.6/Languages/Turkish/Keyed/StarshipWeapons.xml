@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <StarshipWeapons.TargetOnOwnShip>Kendi geminize ateş edemezsiniz.</StarshipWeapons.TargetOnOwnShip>
+
+  <!-- Photon launcher -->
+  <StarshipWeapons.Fire>Torpidoları ateşle</StarshipWeapons.Fire>
+  <StarshipWeapons.FireDesc>Bir hedef seçin ve ona tek bir salvo fırlatın.</StarshipWeapons.FireDesc>
+  <StarshipWeapons.Salvo>Salvo: {0}</StarshipWeapons.Salvo>
+  <StarshipWeapons.SalvoDesc>Her ateş edişinizde kaç torpido fırlatılacağı. Daha az torpido yüklüyse yüklü olanları fırlatır.</StarshipWeapons.SalvoDesc>
+  <StarshipWeapons.Loaded>Torpidolar: {0} / {1}</StarshipWeapons.Loaded>
+  <StarshipWeapons.Unload>Kovanları boşalt</StarshipWeapons.Unload>
+  <StarshipWeapons.UnloadDesc>Kovanlardaki her şeyi çıkarıp fırlatıcının yanına bırakır. Fırlatıcının kabul ettiği mühimmatı değiştirmezseniz taşıyıcılar onu yeniden doldurur.</StarshipWeapons.UnloadDesc>
+  <StarshipWeapons.TubesEmpty>{0} içinde yüklü bir şey yok.</StarshipWeapons.TubesEmpty>
+  <StarshipWeapons.TubesFull>kovanlar dolu</StarshipWeapons.TubesFull>
+  <StarshipWeapons.NoShells>kabul ettiği mermi yok</StarshipWeapons.NoShells>
+
+  <!-- Shown by Hard Burn after "Not ready:" -->
+  <StarshipWeapons.NoGunner>nişancı gerekiyor</StarshipWeapons.NoGunner>
+</LanguageData>

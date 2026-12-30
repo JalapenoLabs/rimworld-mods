@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <StarshipWeapons.TargetOnOwnShip>Oma laeva pihta ei saa tulistada.</StarshipWeapons.TargetOnOwnShip>
+
+  <!-- Photon launcher -->
+  <StarshipWeapons.Fire>Tulista torpeedosid</StarshipWeapons.Fire>
+  <StarshipWeapons.FireDesc>Vali sihtmärk ja tulista selle pihta üks kogupauk.</StarshipWeapons.FireDesc>
+  <StarshipWeapons.Salvo>Kogupauk: {0}</StarshipWeapons.Salvo>
+  <StarshipWeapons.SalvoDesc>Mitu torpeedot korraga tulistatakse. Kui laetud on vähem, tulistatakse need.</StarshipWeapons.SalvoDesc>
+  <StarshipWeapons.Loaded>Torpeedod: {0} / {1}</StarshipWeapons.Loaded>
+  <StarshipWeapons.Unload>Tühjenda torud</StarshipWeapons.Unload>
+  <StarshipWeapons.UnloadDesc>Võta kõik torudest välja ja pane heitja kõrvale maha. Tassijad laadivad selle uuesti, kui sa ei muuda seda, mida heitja vastu võtab.</StarshipWeapons.UnloadDesc>
+  <StarshipWeapons.TubesEmpty>{0} on laadimata.</StarshipWeapons.TubesEmpty>
+  <StarshipWeapons.TubesFull>torud on täis</StarshipWeapons.TubesFull>
+  <StarshipWeapons.NoShells>sobivaid mürske pole</StarshipWeapons.NoShells>
+
+  <!-- Shown by Hard Burn after "Not ready:" -->
+  <StarshipWeapons.NoGunner>vajab laskurit</StarshipWeapons.NoGunner>
+</LanguageData>

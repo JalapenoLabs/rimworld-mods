@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <StarshipWeapons_PhaserArray.label>batterie de phaseurs</StarshipWeapons_PhaserArray.label>
+  <StarshipWeapons_PhaserArray.description>Une arme à faisceau pour vaisseau gravitationnel, manœuvrée par un artilleur. Installée à l'intérieur de la coque, elle tire par le haut du vaisseau, qui ne bloque donc jamais le tir. Le faisceau balaie la cible et brûle tout sur son passage.\n\nElle couvre toute la carte, mais ne peut pas viser une cible trop proche. Les murs et la roche hors du vaisseau arrêtent le faisceau. Un meilleur tireur le maintient mieux sur la cible, et l'arme doit se recharger entre les tirs.\n\nFonctionne dans l'espace. Un vaisseau gravitationnel peut supporter quatre batteries de phaseurs.</StarshipWeapons_PhaserArray.description>
+  <StarshipWeapons_PhaserEmitter.label>émetteur de phaseur</StarshipWeapons_PhaserEmitter.label>
+  <StarshipWeapons_PhaserEmitter.description>L'émetteur de faisceau d'une batterie de phaseurs.</StarshipWeapons_PhaserEmitter.description>
+  <StarshipWeapons_PhotonLauncher.label>lance-torpilles à photons</StarshipWeapons_PhotonLauncher.label>
+  <StarshipWeapons_PhotonLauncher.description>Un lance-torpilles à six tubes pour vaisseau gravitationnel. Installé à l'intérieur de la coque, il tire vers le haut, par-dessus le vaisseau, et fonctionne donc sous un toit. Il tire des torpilles à photons ou n'importe quel obus de mortier, avec une précision plus de deux fois supérieure à celle d'un mortier.\n\nLes transporteurs chargent les tubes à l'avance et aucun artilleur n'est nécessaire. Désignez une cible et il tire une salve. Il ne tire jamais de lui-même. Comme un mortier, il ne peut pas toucher une cible trop proche ou sous une montagne.\n\nFonctionne dans l'espace. Un vaisseau gravitationnel peut supporter deux lance-torpilles à photons.</StarshipWeapons_PhotonLauncher.description>
+  <StarshipWeapons_PhotonTubes.label>tubes à photons</StarshipWeapons_PhotonTubes.label>
+  <StarshipWeapons_PhotonTubes.description>Les tubes de lancement d'un lance-torpilles à photons.</StarshipWeapons_PhotonTubes.description>
+  <StarshipWeapons_PhotonTorpedo.label>torpille à photons</StarshipWeapons_PhotonTorpedo.label>
+  <StarshipWeapons_PhotonTorpedo.description>Une torpille guidée dotée d'une petite ogive à antimatière. Elle frappe plus fort qu'un obus hautement explosif, sur une zone plus large. Seul le lance-torpilles d'un vaisseau peut la tirer. Explose lorsqu'elle est endommagée.</StarshipWeapons_PhotonTorpedo.description>
+  <StarshipWeapons_Bullet_PhotonTorpedo.label>torpille à photons</StarshipWeapons_Bullet_PhotonTorpedo.label>
+
+</LanguageData>

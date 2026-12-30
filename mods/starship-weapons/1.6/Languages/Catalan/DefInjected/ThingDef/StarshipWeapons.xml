@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <StarshipWeapons_PhaserArray.label>bateria de fàsers</StarshipWeapons_PhaserArray.label>
+  <StarshipWeapons_PhaserArray.description>Una arma de rajos per a gravinaus, operada per un artiller. Va dins del casc i dispara per la part de dalt de la nau, de manera que la mateixa nau no bloca mai el tret. El raig escombra l’objectiu i crema tot el que troba al seu pas.\n\nArriba a tot el mapa, però no pot apuntar a res que sigui a prop. Les parets i la roca de fora de la nau aturen el raig. Un tirador millor el manté sobre l’objectiu, i l’arma s’ha de recarregar entre trets.\n\nFunciona a l’espai. Una gravinau pot suportar fins a quatre bateries de fàsers.</StarshipWeapons_PhaserArray.description>
+  <StarshipWeapons_PhaserEmitter.label>emissor de fàser</StarshipWeapons_PhaserEmitter.label>
+  <StarshipWeapons_PhaserEmitter.description>L’emissor de rajos d’una bateria de fàsers.</StarshipWeapons_PhaserEmitter.description>
+  <StarshipWeapons_PhotonLauncher.label>llançatorpedes de fotons</StarshipWeapons_PhotonLauncher.label>
+  <StarshipWeapons_PhotonLauncher.description>Un llançatorpedes de sis tubs per a gravinaus. Va dins del casc i dispara cap amunt, per sobre de la nau, de manera que funciona sota sostre. Dispara torpedes de fotons o qualsevol projectil de morter, amb més del doble de precisió que un morter.\n\nEls transportistes carreguen els tubs per endavant i no cal cap artiller. Indica un objectiu i llançarà una salva. No dispara mai tot sol. Com un morter, no pot tocar res que sigui a prop o sota una muntanya.\n\nFunciona a l’espai. Una gravinau pot suportar fins a dos llançatorpedes de fotons.</StarshipWeapons_PhotonLauncher.description>
+  <StarshipWeapons_PhotonTubes.label>tubs de fotons</StarshipWeapons_PhotonTubes.label>
+  <StarshipWeapons_PhotonTubes.description>Els tubs de llançament d’un llançatorpedes de fotons.</StarshipWeapons_PhotonTubes.description>
+  <StarshipWeapons_PhotonTorpedo.label>torpede de fotons</StarshipWeapons_PhotonTorpedo.label>
+  <StarshipWeapons_PhotonTorpedo.description>Un torpede guiat amb una petita ogiva d’antimatèria. Colpeja més fort que un projectil explosiu i en una àrea més gran. Només el pot disparar el llançatorpedes d’una nau. Explota quan es fa malbé.</StarshipWeapons_PhotonTorpedo.description>
+  <StarshipWeapons_Bullet_PhotonTorpedo.label>torpede de fotons</StarshipWeapons_Bullet_PhotonTorpedo.label>
+
+</LanguageData>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <StarshipWeapons_PhaserArray.label>phaserkanon</StarshipWeapons_PhaserArray.label>
+  <StarshipWeapons_PhaserArray.description>Ett bemannat strålvapen för gravitationsskepp. Det sitter inne i skrovet och skjuter ut genom skeppets ovansida, så skeppet självt blockerar aldrig skottet. Strålen sveper över målet och bränner allt den passerar.\n\nVapnet når över hela kartan men kan inte sikta på något som är nära. Väggar och klippor utanför skeppet stoppar strålen. En bättre skytt håller strålen på målet, och vapnet måste laddas upp mellan skotten.\n\nFungerar i rymden. Ett gravitationsskepp kan ha upp till fyra phaserkanoner.</StarshipWeapons_PhaserArray.description>
+  <StarshipWeapons_PhaserEmitter.label>phaseremitter</StarshipWeapons_PhaserEmitter.label>
+  <StarshipWeapons_PhaserEmitter.description>Strålemittern i en phaserkanon.</StarshipWeapons_PhaserEmitter.description>
+  <StarshipWeapons_PhotonLauncher.label>fotonkastare</StarshipWeapons_PhotonLauncher.label>
+  <StarshipWeapons_PhotonLauncher.description>En torpedkastare med sex tuber för gravitationsskepp. Den sitter inne i skrovet och skjuter upp över skeppet, så den fungerar även under tak. Den avfyrar fotontorpeder eller alla granater som en granatkastare kan skjuta, med mer än dubbelt så god träffsäkerhet.\n\nBärare laddar tuberna i förväg och ingen behöver bemanna den. Välj ett mål så avfyrar den en salva. Den skjuter aldrig av sig själv. Precis som en granatkastare kan den inte träffa något som är nära eller under ett berg.\n\nFungerar i rymden. Ett gravitationsskepp kan ha upp till två fotonkastare.</StarshipWeapons_PhotonLauncher.description>
+  <StarshipWeapons_PhotonTubes.label>fotontuber</StarshipWeapons_PhotonTubes.label>
+  <StarshipWeapons_PhotonTubes.description>Utskjutningstuberna i en fotonkastare.</StarshipWeapons_PhotonTubes.description>
+  <StarshipWeapons_PhotonTorpedo.label>fotontorped</StarshipWeapons_PhotonTorpedo.label>
+  <StarshipWeapons_PhotonTorpedo.description>En styrd torped med en liten stridsspets av antimateria. Den slår hårdare än en högexplosiv patron och över ett större område. Kan bara avfyras från ett skepps torpedkastare. Exploderar när den skadas.</StarshipWeapons_PhotonTorpedo.description>
+  <StarshipWeapons_Bullet_PhotonTorpedo.label>fotontorped</StarshipWeapons_Bullet_PhotonTorpedo.label>
+
+</LanguageData>

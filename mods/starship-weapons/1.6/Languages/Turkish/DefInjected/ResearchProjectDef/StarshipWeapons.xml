@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <StarshipWeapons_PhotonTorpedoes.label>foton torpidoları</StarshipWeapons_PhotonTorpedoes.label>
+  <StarshipWeapons_PhotonTorpedoes.description>Gravgeminizin içine bir torpido fırlatıcı kurun ve onun için foton torpidoları üretin.</StarshipWeapons_PhotonTorpedoes.description>
+  <StarshipWeapons_Phasers.label>fazerler</StarshipWeapons_Phasers.label>
+  <StarshipWeapons_Phasers.description>Gravgeminizin içinden ateş eden, bir nişancının kullandığı ışın silahları kurun.</StarshipWeapons_Phasers.description>
+
+</LanguageData>

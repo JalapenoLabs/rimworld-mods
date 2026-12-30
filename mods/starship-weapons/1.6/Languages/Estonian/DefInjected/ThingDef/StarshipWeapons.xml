@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <StarshipWeapons_PhaserArray.label>faaserkahur</StarshipWeapons_PhaserArray.label>
+  <StarshipWeapons_PhaserArray.description>Mehitatud kiirterelv gravitatsioonilaevadele. See asub laeva kere sees ja tulistab välja läbi laeva ülaosa, nii et laev ise ei varja kunagi lasku. Kiir liigub üle sihtmärgi ja põletab kõike, millest üle käib.\n\nRelv ulatub üle terve kaardi, kuid ei saa sihtida midagi lähedal asuvat. Seinad ja kaljud väljaspool laeva peatavad kiire. Parem laskur hoiab kiirt sihtmärgil ning laskude vahel peab relv end uuesti täis laadima.\n\nTöötab kosmoses. Gravitatsioonilaeval võib olla kuni neli faaserkahurit.</StarshipWeapons_PhaserArray.description>
+  <StarshipWeapons_PhaserEmitter.label>faaserkiirgur</StarshipWeapons_PhaserEmitter.label>
+  <StarshipWeapons_PhaserEmitter.description>Faaserkahuri kiirgur.</StarshipWeapons_PhaserEmitter.description>
+  <StarshipWeapons_PhotonLauncher.label>footonheitja</StarshipWeapons_PhotonLauncher.label>
+  <StarshipWeapons_PhotonLauncher.description>Kuue toruga torpeedoheitja gravitatsioonilaevadele. See asub laeva kere sees ja tulistab üles üle laeva, seega töötab see ka katuse all. See tulistab footontorpeedosid või mis tahes miinipilduja mürske, üle kahe korra täpsemalt kui miinipilduja.\n\nTassijad laadivad torud ette valmis ja keegi ei pea seda mehitama. Anna sihtmärk ja see tulistab ühe kogupaugu. Ise ei tulista see kunagi. Nagu miinipilduja, ei taba see midagi, mis on lähedal või mäe all.\n\nTöötab kosmoses. Gravitatsioonilaeval võib olla kuni kaks footonheitjat.</StarshipWeapons_PhotonLauncher.description>
+  <StarshipWeapons_PhotonTubes.label>footontorud</StarshipWeapons_PhotonTubes.label>
+  <StarshipWeapons_PhotonTubes.description>Footonheitja lasketorud.</StarshipWeapons_PhotonTubes.description>
+  <StarshipWeapons_PhotonTorpedo.label>footontorpeedo</StarshipWeapons_PhotonTorpedo.label>
+  <StarshipWeapons_PhotonTorpedo.description>Juhitav torpeedo väikese antiaine-lõhkepeaga. See tabab tugevamini kui fugassmürsk ja laiemal alal. Seda saab tulistada ainult laeva torpeedoheitjast. Plahvatab kahjustamisel.</StarshipWeapons_PhotonTorpedo.description>
+  <StarshipWeapons_Bullet_PhotonTorpedo.label>footontorpeedo</StarshipWeapons_Bullet_PhotonTorpedo.label>
+
+</LanguageData>

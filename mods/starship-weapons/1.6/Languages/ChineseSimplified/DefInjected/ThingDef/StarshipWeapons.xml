@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <StarshipWeapons_PhaserArray.label>相位炮阵列</StarshipWeapons_PhaserArray.label>
+  <StarshipWeapons_PhaserArray.description>一种需要人员操纵的逆重飞船能量武器。它安装在船体内部，从飞船顶部向外开火，因此周围的船体不会阻挡射击。光束会扫过目标，灼烧沿途的一切。\n\n射程覆盖整张地图，但无法瞄准近处的目标。飞船外的墙壁和岩石会挡住光束。操纵者的射击水平越高，光束就越能稳定地对准目标。每次射击后都需要重新充能。\n\n可在太空中使用。一艘逆重飞船至多搭载四座相位炮阵列。</StarshipWeapons_PhaserArray.description>
+  <StarshipWeapons_PhaserEmitter.label>相位炮发射器</StarshipWeapons_PhaserEmitter.label>
+  <StarshipWeapons_PhaserEmitter.description>相位炮阵列的光束发射器。</StarshipWeapons_PhaserEmitter.description>
+  <StarshipWeapons_PhotonLauncher.label>光子鱼雷发射器</StarshipWeapons_PhotonLauncher.label>
+  <StarshipWeapons_PhotonLauncher.description>一种拥有六根发射管的逆重飞船鱼雷发射器。它安装在船体内部，从飞船上方向外发射，因此可以在屋顶下使用。可发射光子鱼雷或任意迫击炮弹，精度是迫击炮的两倍以上。\n\n搬运人员会提前装填发射管，无需人员操纵。指定目标后，它会进行一轮齐射，绝不会自行开火。与迫击炮一样，它无法击中近处或山体下方的目标。\n\n可在太空中使用。一艘逆重飞船至多搭载两座光子鱼雷发射器。</StarshipWeapons_PhotonLauncher.description>
+  <StarshipWeapons_PhotonTubes.label>光子鱼雷发射管</StarshipWeapons_PhotonTubes.label>
+  <StarshipWeapons_PhotonTubes.description>光子鱼雷发射器的发射管。</StarshipWeapons_PhotonTubes.description>
+  <StarshipWeapons_PhotonTorpedo.label>光子鱼雷</StarshipWeapons_PhotonTorpedo.label>
+  <StarshipWeapons_PhotonTorpedo.description>一种装有小型反物质弹头的制导鱼雷。威力比高爆弹更强，杀伤范围也更大。只能由飞船的鱼雷发射器发射。受损时会爆炸。</StarshipWeapons_PhotonTorpedo.description>
+  <StarshipWeapons_Bullet_PhotonTorpedo.label>光子鱼雷</StarshipWeapons_Bullet_PhotonTorpedo.label>
+
+</LanguageData>

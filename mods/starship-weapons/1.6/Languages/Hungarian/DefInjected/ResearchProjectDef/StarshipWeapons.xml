@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <StarshipWeapons_PhotonTorpedoes.label>fotontorpedók</StarshipWeapons_PhotonTorpedoes.label>
+  <StarshipWeapons_PhotonTorpedoes.description>Lehetővé teszi torpedóvető építését a gravhajó belsejében, és fotontorpedók gyártását hozzá.</StarshipWeapons_PhotonTorpedoes.description>
+  <StarshipWeapons_Phasers.label>fézerek</StarshipWeapons_Phasers.label>
+  <StarshipWeapons_Phasers.description>Lehetővé teszi kezelőt igénylő sugárfegyverek építését, amelyek a gravhajó belsejéből tüzelnek.</StarshipWeapons_Phasers.description>
+
+</LanguageData>

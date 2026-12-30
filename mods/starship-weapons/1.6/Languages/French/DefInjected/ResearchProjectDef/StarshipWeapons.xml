@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <StarshipWeapons_PhotonTorpedoes.label>torpilles à photons</StarshipWeapons_PhotonTorpedoes.label>
+  <StarshipWeapons_PhotonTorpedoes.description>Construisez un lance-torpilles à l'intérieur de votre vaisseau gravitationnel et fabriquez des torpilles à photons pour l'armer.</StarshipWeapons_PhotonTorpedoes.description>
+  <StarshipWeapons_Phasers.label>phaseurs</StarshipWeapons_Phasers.label>
+  <StarshipWeapons_Phasers.description>Construisez des armes à faisceau, manœuvrées par un artilleur, qui tirent depuis l'intérieur de votre vaisseau gravitationnel.</StarshipWeapons_Phasers.description>
+
+</LanguageData>

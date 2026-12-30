@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <StarshipWeapons_PhotonTorpedoes.label>fotontorpeder</StarshipWeapons_PhotonTorpedoes.label>
+  <StarshipWeapons_PhotonTorpedoes.description>Bygg en torpedkastare inne i ditt gravitationsskepp och tillverka fotontorpeder till den.</StarshipWeapons_PhotonTorpedoes.description>
+  <StarshipWeapons_Phasers.label>phaservapen</StarshipWeapons_Phasers.label>
+  <StarshipWeapons_Phasers.description>Bygg bemannade strålvapen som skjuter inifrån ditt gravitationsskepp.</StarshipWeapons_Phasers.description>
+
+</LanguageData>

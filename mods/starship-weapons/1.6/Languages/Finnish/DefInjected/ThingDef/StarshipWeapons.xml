@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <StarshipWeapons_PhaserArray.label>faseritykki</StarshipWeapons_PhaserArray.label>
+  <StarshipWeapons_PhaserArray.description>Miehitetty sädease gravitaatioaluksille. Se sijaitsee rungon sisällä ja ampuu aluksen yläosan läpi, joten alus itse ei koskaan estä laukausta. Säde pyyhkäisee kohteen yli ja polttaa kaiken, mihin se osuu.\n\nAse kantaa koko kartan yli, mutta sillä ei voi tähdätä mihinkään lähellä olevaan. Aluksen ulkopuoliset seinät ja kalliot pysäyttävät säteen. Parempi ampuja pitää säteen kohteessa, ja aseen on latauduttava laukausten välillä.\n\nToimii avaruudessa. Gravitaatioaluksessa voi olla enintään neljä faseritykkiä.</StarshipWeapons_PhaserArray.description>
+  <StarshipWeapons_PhaserEmitter.label>faserisäteilijä</StarshipWeapons_PhaserEmitter.label>
+  <StarshipWeapons_PhaserEmitter.description>Faseritykin säteilijä.</StarshipWeapons_PhaserEmitter.description>
+  <StarshipWeapons_PhotonLauncher.label>fotoniheitin</StarshipWeapons_PhotonLauncher.label>
+  <StarshipWeapons_PhotonLauncher.description>Kuusiputkinen torpedonheitin gravitaatioaluksille. Se sijaitsee rungon sisällä ja ampuu ylös aluksen yli, joten se toimii myös katon alla. Se ampuu fotonitorpedoja tai mitä tahansa kranaatinheittimen kranaatteja yli kaksi kertaa niin tarkasti kuin kranaatinheitin.\n\nKuljettajat lataavat putket etukäteen, eikä se tarvitse käyttäjää. Osoita kohde, niin se ampuu yhden yhteislaukauksen. Se ei koskaan ammu itsestään. Kranaatinheittimen tavoin se ei voi osua mihinkään, mikä on lähellä tai vuoren alla.\n\nToimii avaruudessa. Gravitaatioaluksessa voi olla enintään kaksi fotoniheitintä.</StarshipWeapons_PhotonLauncher.description>
+  <StarshipWeapons_PhotonTubes.label>fotoniputket</StarshipWeapons_PhotonTubes.label>
+  <StarshipWeapons_PhotonTubes.description>Fotoniheittimen laukaisuputket.</StarshipWeapons_PhotonTubes.description>
+  <StarshipWeapons_PhotonTorpedo.label>fotonitorpedo</StarshipWeapons_PhotonTorpedo.label>
+  <StarshipWeapons_PhotonTorpedo.description>Ohjautuva torpedo, jossa on pieni antimateriataistelukärki. Se iskee kovempaa kuin räjähdyskranaatti ja laajemmalle alueelle. Sen voi laukaista vain aluksen torpedonheittimellä. Räjähtää vaurioituessaan.</StarshipWeapons_PhotonTorpedo.description>
+  <StarshipWeapons_Bullet_PhotonTorpedo.label>fotonitorpedo</StarshipWeapons_Bullet_PhotonTorpedo.label>
+
+</LanguageData>

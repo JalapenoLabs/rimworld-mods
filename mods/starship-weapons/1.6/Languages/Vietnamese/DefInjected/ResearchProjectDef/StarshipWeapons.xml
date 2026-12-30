@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <StarshipWeapons_PhotonTorpedoes.label>ngư lôi photon</StarshipWeapons_PhotonTorpedoes.label>
+  <StarshipWeapons_PhotonTorpedoes.description>Xây bệ phóng ngư lôi bên trong tàu trọng lực và chế tạo ngư lôi photon cho nó.</StarshipWeapons_PhotonTorpedoes.description>
+  <StarshipWeapons_Phasers.label>phaser</StarshipWeapons_Phasers.label>
+  <StarshipWeapons_Phasers.description>Xây vũ khí chùm tia có người điều khiển, bắn từ bên trong tàu trọng lực.</StarshipWeapons_Phasers.description>
+
+</LanguageData>

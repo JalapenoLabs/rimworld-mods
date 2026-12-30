@@ -64,6 +64,17 @@ public abstract class Building_ShipWeapon : Building_TurretGun {
         base.OrderAttack(target);
     }
 
+    /// Called as the gravship takes off. A target is a place on this map and would be somewhere random on the next, so
+    /// the order is dropped, along with any shot that was partway through.
+    public override void PreSwapMap() {
+        base.PreSwapMap();
+        forcedTarget = LocalTargetInfo.Invalid;
+
+        // Resetting a verb also forgets who to tell when a burst ends, and without that the weapon never recharges.
+        AttackVerb.Reset();
+        AttackVerb.castCompleteCallback = BurstComplete;
+    }
+
     protected override void BeginBurst() {
         // While the weapon warmed up, the target may have boarded the ship or come inside the minimum range.
         if (!AttackVerb.CanHitTarget(CurrentTarget)) {

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <StarshipWeapons.TargetOnOwnShip>Non puoi sparare alla tua stessa nave.</StarshipWeapons.TargetOnOwnShip>
+
+  <!-- Photon launcher -->
+  <StarshipWeapons.Fire>Lancia siluri</StarshipWeapons.Fire>
+  <StarshipWeapons.FireDesc>Scegli un bersaglio e lanciagli contro una salva.</StarshipWeapons.FireDesc>
+  <StarshipWeapons.Salvo>Salva: {0}</StarshipWeapons.Salvo>
+  <StarshipWeapons.SalvoDesc>Quanti siluri lanciare a ogni tiro. Se ne sono stati caricati di meno, lancia quelli.</StarshipWeapons.SalvoDesc>
+  <StarshipWeapons.Loaded>Siluri: {0} / {1}</StarshipWeapons.Loaded>
+  <StarshipWeapons.Unload>Svuota tubi</StarshipWeapons.Unload>
+  <StarshipWeapons.UnloadDesc>Rimuove tutto dai tubi e lo lascia accanto al lanciasiluri. I trasportatori lo ricaricano, a meno che tu non cambi ciò che il lanciasiluri accetta.</StarshipWeapons.UnloadDesc>
+  <StarshipWeapons.TubesEmpty>{0} non ha munizioni caricate.</StarshipWeapons.TubesEmpty>
+  <StarshipWeapons.TubesFull>i tubi sono pieni</StarshipWeapons.TubesFull>
+  <StarshipWeapons.NoShells>nessuna bomba che accetti</StarshipWeapons.NoShells>
+
+  <!-- Shown by Hard Burn after "Not ready:" -->
+  <StarshipWeapons.NoGunner>serve un artigliere</StarshipWeapons.NoGunner>
+</LanguageData>
