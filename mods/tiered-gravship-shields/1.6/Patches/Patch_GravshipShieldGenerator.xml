@@ -2,11 +2,54 @@
 <Patch>
 
   <!-- Rename the vanilla shield generator to "tier 1" so all three tiers are clearly distinct. -->
-
   <Operation Class="PatchOperationReplace">
     <xpath>Defs/ThingDef[defName="GravshipShieldGenerator"]/label</xpath>
     <value>
       <label>gravship shield generator (tier 1)</label>
+    </value>
+  </Operation>
+
+  <!-- A grav engine only links to the parts it lists, and an unlinked shield can't charge or activate. Matching on the
+       list instead of on GravEngine also covers engines from other mods. -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef/comps/li/linkableFacilities[li="GravshipShieldGenerator"]</xpath>
+    <value>
+      <li>GravshipShieldGeneratorT2</li>
+      <li>GravshipShieldGeneratorT3</li>
+    </value>
+  </Operation>
+
+  <!-- The gravship upgrade reward, from quests and from the sealed upgrade containers on orbital platforms and in
+       ancient reactors. Vanilla's options weigh 1, 1, 1 and 0.75, so tier 2 is about 9% and tier 3 about 3.5%. -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingSetMakerDef[defName="Reward_GravshipUpgrade"]/root/options</xpath>
+    <value>
+      <li>
+        <weight>0.4</weight>
+        <thingSetMaker Class="ThingSetMaker_StackCount">
+          <fixedParams>
+            <filter>
+              <thingDefs>
+                <li>GravshipShieldGeneratorT2</li>
+              </thingDefs>
+            </filter>
+            <countRange>1</countRange>
+          </fixedParams>
+        </thingSetMaker>
+      </li>
+      <li>
+        <weight>0.15</weight>
+        <thingSetMaker Class="ThingSetMaker_StackCount">
+          <fixedParams>
+            <filter>
+              <thingDefs>
+                <li>GravshipShieldGeneratorT3</li>
+              </thingDefs>
+            </filter>
+            <countRange>1</countRange>
+          </fixedParams>
+        </thingSetMaker>
+      </li>
     </value>
   </Operation>
 

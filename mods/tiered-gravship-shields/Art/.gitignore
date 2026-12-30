@@ -1,0 +1,6 @@
+# The vanilla sprite is copyrighted, so it stays local. Review sheets rebuild from the SVGs plus that reference.
+# Kept here rather than in the mod's root .gitignore, which CI requires to match .github/templates/mod.gitignore.
+/style-samples/
+/references/
+/review/
+/assets/*/revisions/

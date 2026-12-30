@@ -94,6 +94,15 @@ a parallel folder (`1.7/`) only when a version needs different content.
 
 ---
 
+## Neb's Tiered Gravship Shields
+
+`mods/tiered-gravship-shields/` is an XML-only Odyssey mod. The vanilla shield generator is tier 1.
+Tiers 2 and 3 have 2 and 4 times its shield points and power draw. They are found as gravship
+upgrades and can't be built. Every tier charges from empty in about 7.5 in-game hours, and a
+gravship supports two generators of each tier. Art rules are in its `Art/style-guide.md`.
+
+---
+
 ## Build system
 
 ### Tool chain

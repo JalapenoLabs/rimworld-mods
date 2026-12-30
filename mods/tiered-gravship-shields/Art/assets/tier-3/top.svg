@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Gravship shield generator, tier 3. One top-down view: the building does not rotate.
+     Palette: outline #0a0b0a | chassis #4b5154 #66666a #3b3e40 | armour #9b9996 #726f6c #43413f
+              gold #c9ae70 #987c48 #5c4928 | glow #ffeec4 #efb552 #bf7a22 #4a2c0c -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 192 192">
+  <defs>
+    <linearGradient id="plate" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#4b5154"/>
+      <stop offset="1" stop-color="#66666a"/>
+    </linearGradient>
+    <radialGradient id="shell" cx="0.56" cy="0.3" r="0.75">
+      <stop offset="0" stop-color="#9b9996"/>
+      <stop offset="0.5" stop-color="#726f6c"/>
+      <stop offset="1" stop-color="#43413f"/>
+    </radialGradient>
+    <radialGradient id="lens" cx="0.5" cy="0.45" r="0.55">
+      <stop offset="0" stop-color="#ffeec4"/>
+      <stop offset="0.35" stop-color="#efb552"/>
+      <stop offset="0.75" stop-color="#bf7a22"/>
+      <stop offset="1" stop-color="#4a2c0c"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c9ae70"/>
+      <stop offset="0.6" stop-color="#987c48"/>
+      <stop offset="1" stop-color="#5c4928"/>
+    </linearGradient>
+    <clipPath id="domeClip"><path d="M96 5C141 5 170 36 170 74V114C160 141 132 160 96 160C60 160 32 141 22 114V74C22 36 51 5 96 5Z"/></clipPath>
+    <g id="pylon">
+      <path d="M3.5 7L7 3.5H38V15L15 38H3.5Z" fill="url(#gold)" stroke="#1d1a14" stroke-width="1.3"/>
+      <path d="M11 25L25 11" stroke="#1d1a14" stroke-width="7" stroke-linecap="round"/>
+      <path d="M11 25L25 11" stroke="#efb552" stroke-width="3" stroke-linecap="round"/>
+      <path d="M8 8H13V13H8Z" fill="#4a3c22"/>
+    </g>
+    <g id="buttress">
+      <path d="M5 70H26V122H5Z" fill="#35332f" stroke="#1d1a14" stroke-width="1.5"/>
+      <path d="M8 76H26V88H8ZM8 104H26V116H8Z" fill="url(#gold)" stroke="#1d1a14" stroke-width="1.2"/>
+      <path d="M12 96H24" stroke="#efb552" stroke-width="4" stroke-linecap="round"/>
+    </g>
+  </defs>
+
+  <g id="chassis">
+    <path d="M6 0H186L192 6V186L186 192H6L0 186V6Z" fill="#0a0b0a"/>
+    <path d="M7 3.5H185L188.5 7V185L185 188.5H7L3.5 185V7Z" fill="url(#plate)"/>
+    <path d="M3.5 179H188.5V185L185 188.5H7L3.5 185Z" fill="#3a3d3f"/>
+    <path d="M3.5 178.3H188.5V180.3H3.5Z" fill="#7d8182"/>
+    <path id="recess" d="M56 11H136V22L164 51H176V133H164L136 162V173H56V162L28 133H16V51H28L56 22Z" fill="#3b3e40"/>
+  </g>
+  <g id="brackets">
+    <g transform="translate(96 96) scale(1 1) translate(-96 -96)">
+      <path d="M3.5 7L7 3.5H37V14H15V35H3.5Z" fill="#a4a8ac" stroke="#26282a" stroke-width="1.2"/>
+      <path d="M21 3.5V14M3.5 24H15" stroke="#55585a" stroke-width="1.6"/>
+      <path d="M25 8.7H33" stroke="#4a2c0c" stroke-width="4" stroke-linecap="round"/>
+      <path d="M25 8.7H33" stroke="#efb552" stroke-width="1.8" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(96 96) scale(-1 1) translate(-96 -96)">
+      <path d="M3.5 7L7 3.5H37V14H15V35H3.5Z" fill="#a4a8ac" stroke="#26282a" stroke-width="1.2"/>
+      <path d="M21 3.5V14M3.5 24H15" stroke="#55585a" stroke-width="1.6"/>
+      <path d="M25 8.7H33" stroke="#4a2c0c" stroke-width="4" stroke-linecap="round"/>
+      <path d="M25 8.7H33" stroke="#efb552" stroke-width="1.8" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(96 96) scale(1 -1) translate(-96 -96)">
+      <path d="M3.5 7L7 3.5H37V14H15V35H3.5Z" fill="#8b8f93" stroke="#26282a" stroke-width="1.2"/>
+      <path d="M21 3.5V14M3.5 24H15" stroke="#55585a" stroke-width="1.6"/>
+      <path d="M25 8.7H33" stroke="#4a2c0c" stroke-width="4" stroke-linecap="round"/>
+      <path d="M25 8.7H33" stroke="#efb552" stroke-width="1.8" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(96 96) scale(-1 -1) translate(-96 -96)">
+      <path d="M3.5 7L7 3.5H37V14H15V35H3.5Z" fill="#8b8f93" stroke="#26282a" stroke-width="1.2"/>
+      <path d="M21 3.5V14M3.5 24H15" stroke="#55585a" stroke-width="1.6"/>
+      <path d="M25 8.7H33" stroke="#4a2c0c" stroke-width="4" stroke-linecap="round"/>
+      <path d="M25 8.7H33" stroke="#efb552" stroke-width="1.8" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g id="buttresses">
+    <use xlink:href="#buttress"/>
+    <use xlink:href="#buttress" transform="translate(192 0) scale(-1 1)"/>
+  </g>
+  <g id="dome">
+    <path d="M96 5C141 5 170 36 170 74V114C160 141 132 160 96 160C60 160 32 141 22 114V74C22 36 51 5 96 5Z"
+          fill="url(#shell)" stroke="#262320" stroke-width="1.3"/>
+    <g clip-path="url(#domeClip)">
+      <path id="seams" d="M57 20C30 48 30 102 64 156M135 20C162 48 162 102 128 156M84 66L90 122M108 66L102 122"
+            fill="none" stroke="#2b2927" stroke-width="1.4"/>
+      <path id="ribs" d="M68 52C54 76 58 116 80 150M124 52C138 76 134 116 112 150M62 32C36 44 24 76 30 122M130 32C156 44 168 76 162 122"
+            fill="none" stroke="#1d1a14" stroke-width="9.6"/>
+      <path d="M68 52C54 76 58 116 80 150M124 52C138 76 134 116 112 150M62 32C36 44 24 76 30 122M130 32C156 44 168 76 162 122"
+            fill="none" stroke="#987c48" stroke-width="7.4"/>
+      <path d="M66 54C53 78 57 116 78 149M126 54C139 78 135 116 114 149" fill="none" stroke="#c9ae70" stroke-width="1.5"/>
+      <g id="belt">
+        <path d="M16 104Q96 146 176 104V118Q96 160 16 118Z" fill="#4c4946" stroke="#1d1a14" stroke-width="1.5"/>
+        <path d="M48 125.3L56 127.5M136 127.5L144 125.3" fill="none" stroke="#4a2c0c" stroke-width="5" stroke-linecap="round"/>
+        <path d="M48 125.3L56 127.5M136 127.5L144 125.3" fill="none" stroke="#efb552" stroke-width="2.6" stroke-linecap="round"/>
+      </g>
+    </g>
+  </g>
+  <g id="emitter">
+    <ellipse cx="96" cy="42" rx="43" ry="33" fill="#1d1a14"/>
+    <ellipse cx="96" cy="41" rx="39.5" ry="30" fill="none" stroke="url(#gold)" stroke-width="5"/>
+    <ellipse cx="96" cy="41" rx="33" ry="24.5" fill="#35332f"/>
+    <ellipse cx="96" cy="41" rx="26" ry="19" fill="url(#lens)" stroke="#1d1a14" stroke-width="2"/>
+    <path id="prongs" d="M96 9V25M96 57V73M54 41H72M120 41H138" stroke="#1d1a14" stroke-width="11"/>
+    <path d="M96 10V24M96 58V72M55 41H71M121 41H137" stroke="#c9ae70" stroke-width="7.5"/>
+    <circle cx="96" cy="41" r="7" fill="#ffeec4"/>
+  </g>
+  <g id="door">
+    <path d="M73 170V136Q73 117 96 117Q119 117 119 136V170Z" fill="url(#gold)" stroke="#1d1a14" stroke-width="1.8"/>
+    <path d="M80 170V138Q80 124 96 124Q112 124 112 138V170Z" fill="#24221f"/>
+    <path d="M87 163H105" stroke="#efb552" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g id="pylons">
+    <use xlink:href="#pylon"/>
+    <use xlink:href="#pylon" transform="translate(192 0) scale(-1 1)"/>
+    <use xlink:href="#pylon" transform="translate(0 192) scale(1 -1)"/>
+    <use xlink:href="#pylon" transform="translate(192 192) scale(-1 -1)"/>
+  </g>
+</svg>
